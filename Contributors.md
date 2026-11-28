@@ -9093,3 +9093,4 @@ Ajay
 - [Ilyas Osman] (https://github.com/Ilyas17111) - Hi, this is my first contribution.
 - [Yash Pratap Singh](https://github.com/yashpratapsingh775-hue) - hi, this is the gangster paradise
 - [Ayush Umrao](https://github.com/buildwithayush) - Backend & Mobile Developer building scalable APIs with FastAPI & Flutter.
+- [Sujoy](https://github.com/Kingjoy7) - My first open-source contribution for demo purpose!
