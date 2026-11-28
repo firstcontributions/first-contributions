@@ -1,5 +1,5 @@
-- [Bbq]
-- [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
+- [Hina](https://github.com) Hii I'm Hina and this is my first contributon.
+- [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!https://github.com)
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
 - [Joyanta Ghosh](https://github.com/joyantaghosh) - Hi, I'm joyanta and this is my first contribution to open source.
