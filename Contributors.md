@@ -3709,6 +3709,7 @@ Jim Bollinger
 - [Snehan S](https://github.com/snehanofficial)
 - [MissBombastic](https://github.com/MissBombastic)
 - Tanvi
+- khaled abbassi
 - [Thejas Shetty](https://github.com/thejasshetty05)
 - [Suman Kumari](https://github.com/suman1902)
 - [Vedant S. Kadam](https://github.com/vedant331)
