@@ -144,6 +144,7 @@ David Dorian
 - [alazarr15] (https://github.com/alazarr15)
 - [zb1225](https://github.com/zb1225)
 - [Theophlina Roslynd](https://github.com/theophlinaroslynd-dot)
+- [Ege Topçu](https://github.com/egetopcu)
   [Yashraj Miyatra](https://github.com/YashrajMiyatra)
 - [Yee Chern](https://github.com/yeechern10
 - [SABIR Anas](https://github.com/AnasSabirx008) - Let's go , first open source contribution  
