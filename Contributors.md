@@ -9117,3 +9117,4 @@ Ajay
 - [Vikas](https://github.com/vebro12)
 - [Sebastião Paulino](https://github.com/cebaspc-coder)
 - [suraj-systems](https://github.com/suraj-embedded) - This is my first open-source contribution.
+- [EduForgeLabs](https://github.com/EduForgeLabs) - Contributing to open source.
