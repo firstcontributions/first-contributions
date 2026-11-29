@@ -28,6 +28,7 @@
 - [Ehsanullah Farhan](https://github.com/ehsanullahfarhan45-cloud)
 - [Hugo García](https://github.com/albarakas)
  -[Anish_Basnet](https://github.com/anish07353)
+ -[Ezekielg123](https://github.com/Ezekielg123)
 -[bebra-cheremsha](https://github.com/gecktore/first-contributions.git)
 -[Dharakaaram T](https://github.com/Dharakaaram/first-contributions.git)- happy to start my open source journey. 
 -[krishrestha-codeo](https://github.com/krishrestha-codeo.git)
