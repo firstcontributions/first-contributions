@@ -1262,6 +1262,7 @@ John Doe 2026
 - [Renan Verissimo](https://github.com/ReVerissimo) - This is my first contribution to open source.
 - [Kaustav5505g](https://github.com/Kaustav5505g)
 - - this is the beggining of my open source journey!
+- [Kevin Tepeque Lagunas](https://github.com/Ayanokouji435)
 - [Aradhys](https://github.com/aradhys/)
 - [Anmol Gupta](https://github.com/AnmolGupta912) - Finally my first contributio lets goo :) ! 
 - [jubiarahmed](https://github.com/jubiarahmed) - My first open-source contribution!
