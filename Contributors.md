@@ -1,4 +1,5 @@
 - [Bbq]
+- [Jonathan Quinteros](https://github.com)
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
@@ -12,6 +13,7 @@
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
 - [Ayush](https://github.com/ItsHardikSoni) - Hey folks, I am Ayush and this is my first contribution!
 - [Semih Han](https://github.com/semiihhan)
+- [Ghala](https://github.com/ghalaalsuhaimy-cs)- Hi, I am Ghala this is my first contribution!
 - [Root Hunter](https://github.com)
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 - [MOKRANE Amel](https://github.com/Amel2004M) -I like it here
@@ -9094,3 +9096,5 @@ Ajay
 - [Yash Pratap Singh](https://github.com/yashpratapsingh775-hue) - hi, this is the gangster paradise
 - [Ayush Umrao](https://github.com/buildwithayush) - Backend & Mobile Developer building scalable APIs with FastAPI & Flutter.
 - [Sujoy](https://github.com/Kingjoy7) - My first open-source contribution for demo purpose!
+- [Ehsan Kaykhah](https://github.com/ehsankaykhah-cell) - Hi everyone, I'm Ehsan Kaykhah and this is my first contribution. Good luck and enjoy teamwork!
+- [Mitra Zaimi](https://github.com/mitrazaimi-cmd)
