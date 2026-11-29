@@ -9116,4 +9116,5 @@ Ajay
 - [Sri Harsha Nunna](http://github.com/Sriharsha216)  
 - [Vikas](https://github.com/vebro12)
 - [Sebastião Paulino](https://github.com/cebaspc-coder)
+- [Satyakam Mohanty](https://github.com/Satya-1818-afk) - My first open-source contribution!
 - [suraj-systems](https://github.com/suraj-embedded) - This is my first open-source contribution.
