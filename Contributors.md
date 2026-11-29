@@ -9097,3 +9097,4 @@ Ajay
 - [Ayush Umrao](https://github.com/buildwithayush) - Backend & Mobile Developer building scalable APIs with FastAPI & Flutter.
 - [Sujoy](https://github.com/Kingjoy7) - My first open-source contribution for demo purpose!
 - [Ehsan Kaykhah](https://github.com/ehsankaykhah-cell) - Hi everyone, I'm Ehsan Kaykhah and this is my first contribution. Good luck and enjoy teamwork!
+- [Mitra Zaimi](https://github.com/mitrazaimi-cmd)
