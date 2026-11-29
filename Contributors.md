@@ -22,7 +22,7 @@
 - [Shashank Reddy Dachani](https://github.com/dachani2008-source)
 - [Semih Han](https://github.com/semiihhan)
 - [Ghala](https://github.com/ghalaalsuhaimy-cs)- Hi, I am Ghala this is my first contribution!
-- [Akaig] Interessant
+- [Akaig] Intressant
 - [Root Hunter](https://github.com)
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 - [MOKRANE Amel](https://github.com/Amel2004M) -I like it here
