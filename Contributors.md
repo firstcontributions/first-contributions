@@ -9140,3 +9140,4 @@ Ajay
 - [Sumit Kumar](https://github.com/sumitknic2006-wq) - Hi, I'm Sumit. This is my first open-source contribution!
 
 git clone (https://github.com/mohammedatif23) - Not my first open source contribution but my first contribution to this project.
+- [EduForgeLabs](https://github.com/EduForgeLabs) - Contributing to open source.
