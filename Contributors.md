@@ -9143,4 +9143,6 @@ Ajay
 - [EduForgeLabs](https://github.com/EduForgeLabs) - Contributing to open source.
 git clone (https://github.com/mohammedatif23) - Not my first open source contribution but my first contribution to this project.
 
+- [uthmanexe](https://github.com/uthmanexe) - first open source contribution hehe 12:40 on the 30-11-26
+
 Sneha Kanne
