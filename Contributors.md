@@ -1213,6 +1213,7 @@ Migeen Magar - let'sss gooooooo
 - [CloaRK](https://github.com/CloaRK) - 你好！这是我的第一个开源贡献！
 - [bharat karnik]
 - [SaKi-AYaSe555](https://github.com/SaKi-AYaSe555)
+Muhammad Amjad Maqbool
 - [cxl92](https://github.com/cxl92) - My first open-source contribution!!!
 - [ssarode1410](https://github.com/ssarode1410) - My first open source contribution, Let's go !!!
 - [Tyler M] - Hi!
