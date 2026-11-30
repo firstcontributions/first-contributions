@@ -18,6 +18,7 @@
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
+- [Yibo Zhao](https://github.com/zyb0618)
 - [Ayush](https://github.com/ItsHardikSoni) - Hey folks, I am Ayush and this is my first contribution!
 - [Shashank Reddy Dachani](https://github.com/dachani2008-source)
 - [Semih Han](https://github.com/semiihhan)
