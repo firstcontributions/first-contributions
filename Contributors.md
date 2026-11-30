@@ -1,4 +1,6 @@
-- [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
+- .[Light Ogbogho (https://gitHub.com/light2198). - Hi Light here,this is my first open-source contribution on github
+
+-  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
 -  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
