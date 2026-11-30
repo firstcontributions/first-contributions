@@ -1,4 +1,5 @@
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
+- [Uzorndu Hephzibah](https://github.com/okezibauzorndu-rgb) - This is my first open source contribution on github
 -  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
@@ -303,6 +304,7 @@ Just - [Affan Ahmed](https://github.com/Affanasrar)
 changing a few things...
 -[Renfred](https://github.com/renfred2306)
 - [grexgi](https://github.com/grexgi) - First step on open-source contribution journey!
+- [Uzorndu Hephzibah](https://github.com/okezibauzorndu-rgb) - My first open source contribution
 - [Juan](https://github.com/4sapp)
 - [Sohana Kasarla](https://github.com/Sohana-018)- Hi, I'm Sohana and this is my first open-source contribution
 - [Parth Vishwakarma](https://github.com/vishiparth)- Firt step towards freedom
