@@ -105,6 +105,7 @@ Alliance Ngoy Muya
 - [Suhaan Khan](https://github.com/suhaankhan) - HI lol
 - [Kuldeep-Sharma](https://github.com/Kuldeep-Sharmaa) - console.log("Hello World");
 - [Logendra Prabhu](https://github.com/Logendra-07)
+- [Nithin G J](https://github.com/NithinGJ2005)
 - Hurray my first pull request - hope i  contribute to open source in this holidays.. 
 - echo "lets hope for the best"
 - [Seshmania](https://github.com/Seshmania) My First Contribution!!!
