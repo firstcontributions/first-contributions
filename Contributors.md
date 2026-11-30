@@ -9159,3 +9159,6 @@ Sneha Kanne
 
 - [sour-source](https://github.com/sour-source) - Hey there! This is my first contribution! Hello world!
 Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step into open source, but definitely not my last!" 🥹💻
+
+- [JVALERIO](https://github.com/Josue11VR) - My first contribution to this project.
+
