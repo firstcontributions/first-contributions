@@ -1,5 +1,5 @@
 -[Kushal](https://github.com/kushal0792) - learin something new daily!
-
+- [Rithvik](https://github.com/your-github-chinna999t) - Hi, this is my first open-source contribution!
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
