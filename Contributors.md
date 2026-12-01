@@ -241,6 +241,7 @@ David Dorian
 - [Shaik Subhan Basha ](https://github.com/subhan-bashaa)
 - [Dhruv Dinesh Soni](https://github.com/soni-dhruv)
 - [Pawan Nanaware](https://github.com/PWN-N/first-contributions.git)
+- [Mamatha m](https://github.com/mamatha-m308/first-contribution.git)
 - [Himanshu](https://github.com/himanshu040107) - My first open source contribution...
 - [AdityaYadav](https://github.com/adityay04) - Ya'll can do it, trust the process!
 - [AnshuKumariMehta](https://github.com/Anshu-K-Mehta) -  Trust the process!
