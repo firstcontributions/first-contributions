@@ -31,6 +31,7 @@
 - [Akaig] Intressant
 - [Root Hunter](https://github.com)
 - [Jasmitha] (https://github.com/Jasmitha-12) - heyy,I am new to contribution
+- [ATSR](https://github.com/atsr_sl)
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 - [MOKRANE Amel](https://github.com/Amel2004M) -I like it here
 - [Gauri Ojha](https://github.com/gauri212) - Hi, I am Gauri and this is my first contribution
@@ -369,7 +370,6 @@ kyle-xa
 - [Sourajyoti Karmakar](https://github.com/SourajyotiKarmakar25) - Starting my Open Source journey
 - [Sneha Gursale](https://github.com/AhensArch) - Checking out open source PR.
 - [Jashnoor Singh](https://github.com/Jashnoor2206) - Starting my Open Source Journey let's go
-- [ATSR](https://github.com/atsr_sl)
 - [kubespace42](https://github.com/kubespace42/) -  Hello World!!! 
 - [1507kaushik-kk](https://github.com/1507kaushik-kk) - My first open-source contribution!-
 - [Pratik Kr Sinha](https://github.com/pratiksinha20) - My first Contribution (10-11-26)
