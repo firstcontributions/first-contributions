@@ -1,11 +1,25 @@
+-RV ABHINAV- HELLOO!
+- [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
+- [adam](https://github.com/adamINKA) - Hello World :>
+-[Kushal](https://github.com/kushal0792) - learning something new daily!
+- [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
+[Louis Paul](/github.com/sirPP) Digitalization of systems 
+- [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
-- [Francisco Macías](https://github.com/Dodompau)
+- [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
+- [Aditya Prakash](https://github.com/aditya2806406) - Hi, this is my first open-source contribution!
 - [Peculiar Faremi](https://github.com/Peculiar-Faremi) - So this is my first ever open-source contribution on github, more to come
 -  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
+[Vidyashree G S](https://github.com/Vidyashreegsm) - hi Vidyashree here, this is my first open-source contribution on github, more to come! 
 - [Nagam Sai Pavan Kumar] - Hello All
+- [Karen Brown] - Added my comments
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
+Yo, I'm Samriddhya and this is my first open-source contribution!!
+- [ANILanil1234](https://github.com/ANILanil1234) - My first open-source contribution!
+- [Rithvik](https://github.com/chinna999t) - Hi, this is my first open-source contribution!
+
 [Yash kumar](https://github.com/yashkumar8218-pixel) - Hello Yash here.
 - [Jonathan Quinteros](https://github.com)
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
@@ -13,14 +27,18 @@
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
 - [Joyanta Ghosh](https://github.com/joyantaghosh) - Hi, I'm joyanta and this is my first contribution to open source.
+- [ck-cim](https://github.com/ck-cim) - Hi, this is my first open-source contribution..........!
 - [Krushil Modi](https://github.com/Krushilmodi1)
 - [Samiullah](https://github.com/Md-Samiullah01) - Hi, I'm Sami.
+- [Jatin Goyal](https://github.com/jatin-goyal1407) - My first open-source contribution!
 - Srinitha Venkat
 - JJ - Frist Contribution. Exited to do many more!
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
+- [Spandana Ponna](https://github.com/Spandanaponna)
 - [Parinita](https://github.com/parinita1005)
+- [Francisco Macías](https://github.com/Dodompau)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
@@ -30,6 +48,7 @@
 - [Semih Han](https://github.com/semiihhan)
 - [Ghala](https://github.com/ghalaalsuhaimy-cs)- Hi, I am Ghala this is my first contribution!
 - [Akaig] Intressant
+- [Pritam] First contribution - excited :)
 - [Root Hunter](https://github.com)
 - [Jasmitha] (https://github.com/Jasmitha-12) - heyy,I am new to contribution
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
@@ -47,6 +66,7 @@
 - [Madisetty Sai Likitha](https://github.com/Sai-Likitha-Madisetty/)
 - [Donatien Byakombe](https://github.com/1donatien0)
 - [Padam Bhandari](https://github.com/Padam Bhandari)
+- [Samar-2303](https://github.com/Samar-2303)
 - [asradadashi810-bit](https://github.com/asradadashi810-bit)
 - [Ved_aryan](https://github.com/vedaryan-28fx/StudentApp.git)
 - [basant_khadka](https://github.com/basantkhadka103-ship-it/first-contributions)
@@ -54,6 +74,7 @@
 - [Aashika shrestha](https://github.com/Aashikashrestha22)
 - [Sanjana S](https://github.com/sanjanashapur)
 - [Arya Shah](https://github.com/shahmanager)
+Juan Cordoba
 - [Aditya](https://github.com/adityadwialfiant1595-commits)
 - [Bhumika pandey] (https://github.com/Bhumikapandey67)
 - [Pragya Solanki](https://github.com/solankipragya128)
@@ -81,6 +102,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 Alliance Ngoy Muya
 - This will be my first open source contribution, such a great guide! YAAAAAAAAAAAAAAAAYYYYYYYYYYYYYYYYY!!!!!!!!!!!!l
 - [Smriti Tamang ](https://github.com/Ismrititmg)-yayyy first contribution
+- [Álvaro Hernández](https://github.com/WeelJak)-first contribution, hooray!
 - [Nishanth reddy].(https://github.com/nishanthreddy-23)-
 - [Clément Baudry].(https://github.com/Clement-Baudry)
 - [Gaurav Gupta]  Hello Everyone. This side, Gaurav is here. Let's build something great!
@@ -140,6 +162,7 @@ Alliance Ngoy Muya
 - [Mispox](https://github.com/Mispox) - My first contribution!
 - [Hariharan K.S](https://github.com/Hariharan18092006) - My first contribution!
 - [Bipin Dehariya](https://github.com/Bipin2005-dev) - Hellooo!!
+- [OIH62](https://github.com/OIH62)
 - [Pavan](https://github.co,/pavansivarmakrishnan)
 - [tizidelbi](https://github.com/tizianodelbianco)
 - [Trisha Khajuria](https://github.com/ohathena)
@@ -239,6 +262,7 @@ David Dorian
 - [Shaik Subhan Basha ](https://github.com/subhan-bashaa)
 - [Dhruv Dinesh Soni](https://github.com/soni-dhruv)
 - [Pawan Nanaware](https://github.com/PWN-N/first-contributions.git)
+- [Mamatha m](https://github.com/mamatha-m308/first-contribution.git)
 - [Himanshu](https://github.com/himanshu040107) - My first open source contribution...
 - [AdityaYadav](https://github.com/adityay04) - Ya'll can do it, trust the process!
 - [AnshuKumariMehta](https://github.com/Anshu-K-Mehta) -  Trust the process!
@@ -395,6 +419,7 @@ kyle-xa
 - [Kailash](https://github.com/kailash71869-code) - My first open source contribution!
 - [Anurag Bhandary](https://github.com/AnuragBhandary) - My first contribution
 - [Om Ojha](https://github.com/ojhaom967-netizen)
+- [Akash Yadav](https://github.com/akashyadav1284)-This is my first contribution with open source .
 - [Varshith Julakanti](https://github.com/Varshith0105) - This is my profile vist this!
 - [Bilel Bouzaiane](https://github.com/bilelbouz)
 - [Andrew D'Amico](https://github.com/Rocket-Sandrew) - Here goes, my first open-source contribution!
@@ -737,6 +762,7 @@ dehdlhl
 -[NT](https://github.com/c1-001)
 -[yasin shaikh](https://github.com/Yasin152-sketch)
 -[Ashok G] (https://github.com/USERASHOKG) - Ever since the decade Engineers
+-[Samriddhi Sinha](https://github.com/samriddhi34) - First Contribution
 - [Mohammed Huzaifa Khan](https://github.com/Huzaifacode-dot) - Glad to say, it's my first contribution
 -[Rijul Kathpal](https://github.com/rijulkathpalnitw-sys)
 - [Baljit Panda](https://github.com/olympus-mons26)
@@ -4499,6 +4525,7 @@ andrewcodess
 - [LEMON-TANGERINE] ✌️
 - [John Robert](https://github.com/okarin-sama)
 - [Dor Cohen](https://github.com/Dor11126)
+- [Christian Douka](https://github.com/christiandouka-blip)
 - [Bryce Walsh](https://github.com/bryce-walshh)
 - [Dorcas Adebayor](https://github.com/dokipure)
 - [VV](https://github.com/vv-duan)
@@ -4559,6 +4586,7 @@ andrewcodess
 - [Faizan Siddiqui](https://github.com/erfaizan2001)
 - [Fan Yuhang](https://github.com/escapefyh)
 - [Fardeen Riaz Ahamed](https://github.com/Fardeen0-0)
+- [Sanjay Kulkarni](https://github.com/sanjaycoder01) — My first open-source contribution!
 - [Faslu Olassery](https://github.com/fasluolassery)
 - [Fathima Manal](https://github.com/FathimaManal)
 - [Arbaz Ferdiansah](https://github.com/ArbazFerdiansah)
@@ -4587,6 +4615,7 @@ andrewcodess
 - [H07-yl](https://github.com/H07-yl) - My first open source contribution!
 - [Kazuki Oka](https://github.com/kazuki-oka)
 - [Francesco Pirazzini](https://github.com/177Frenk)
+- [yash00097](https://github.com/yash00097) - This is my first contribution!
 - [Francisco Lopes](https://github.com/Francisc0Lopes)
 - [Frankie Liu](https://github.com/FrankieLiuF)
 - [Frederick2313072](https://github.com/Frederick2313072)
@@ -9157,6 +9186,18 @@ git clone (https://github.com/mohammedatif23) - Not my first open source contrib
 - [uthmanexe](https://github.com/uthmanexe) - first open source contribution hehe 12:40 on the 30-11-26
 
 Sneha Kanne
-
+- [Vinay Prasad](https://github.com/vinay121314)
 - [sour-source](https://github.com/sour-source) - Hey there! This is my first contribution! Hello world!
+- [Abdulla Bintaryam](https://github.com/Bintaryam) - Hello World!
 Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step into open source, but definitely not my last!" 🥹💻
+
+- Hi All, Kanika here! let's connect : https://www.linkedin.com/in/kanika-jain-a52ab0202/
+-S.Bharath Ram this is my first open source contribution (https://github.com/BR2005/)
+- Payal Pal - Curious, that's why I'm collecting skills
+- [N.Ganitha](https://github.com/Ganitha-N)
+
+- [Venkat](https://github.com/venkat-2006) - My first contribution to this project.
+hi yogi was hear.
+- [Kanishka](https://github.com/kanishka283) - Learning and growing!
+- [Surya](https://github.com/isuryaprakashh) - My contribution to this project!
+- [Ahmed Khalid Elshamy](https://github.com/AK-Elshamy) - Java Backend Developer, excited to start contributing to open source!
