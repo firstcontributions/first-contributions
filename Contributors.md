@@ -397,6 +397,7 @@ kyle-xa
 - [Kailash](https://github.com/kailash71869-code) - My first open source contribution!
 - [Anurag Bhandary](https://github.com/AnuragBhandary) - My first contribution
 - [Om Ojha](https://github.com/ojhaom967-netizen)
+- [Akash Yadav](https://github.com/akashyadav1284)-This is my first contribution with open source .
 - [Varshith Julakanti](https://github.com/Varshith0105) - This is my profile vist this!
 - [Bilel Bouzaiane](https://github.com/bilelbouz)
 - [Andrew D'Amico](https://github.com/Rocket-Sandrew) - Here goes, my first open-source contribution!
