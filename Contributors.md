@@ -100,6 +100,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 Alliance Ngoy Muya
 - This will be my first open source contribution, such a great guide! YAAAAAAAAAAAAAAAAYYYYYYYYYYYYYYYYY!!!!!!!!!!!!l
 - [Smriti Tamang ](https://github.com/Ismrititmg)-yayyy first contribution
+- [Álvaro Hernández](https://github.com/WeelJak)-first contribution, hooray!
 - [Nishanth reddy].(https://github.com/nishanthreddy-23)-
 - [Clément Baudry].(https://github.com/Clement-Baudry)
 - [Gaurav Gupta]  Hello Everyone. This side, Gaurav is here. Let's build something great!
