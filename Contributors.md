@@ -1,3 +1,5 @@
+-[Kushal](https://github.com/kushal0792) - learin something new daily!
+
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
