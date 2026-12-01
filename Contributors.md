@@ -4598,6 +4598,7 @@ andrewcodess
 - [H07-yl](https://github.com/H07-yl) - My first open source contribution!
 - [Kazuki Oka](https://github.com/kazuki-oka)
 - [Francesco Pirazzini](https://github.com/177Frenk)
+- [yash00097](https://github.com/yash00097) - This is my first contribution!
 - [Francisco Lopes](https://github.com/Francisc0Lopes)
 - [Frankie Liu](https://github.com/FrankieLiuF)
 - [Frederick2313072](https://github.com/Frederick2313072)
