@@ -9188,5 +9188,6 @@ Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step 
 - Payal Pal - Curious, that's why I'm collecting skills
 - [N.Ganitha](https://github.com/Ganitha-N)
 
+- [Venkat](https://github.com/venkat-2006) - My first contribution to this project.
 
 
