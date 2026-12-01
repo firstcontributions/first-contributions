@@ -53,6 +53,7 @@
 - [Aashika shrestha](https://github.com/Aashikashrestha22)
 - [Sanjana S](https://github.com/sanjanashapur)
 - [Arya Shah](https://github.com/shahmanager)
+Juan Cordoba
 - [Aditya](https://github.com/adityadwialfiant1595-commits)
 - [Bhumika pandey] (https://github.com/Bhumikapandey67)
 - [Pragya Solanki](https://github.com/solankipragya128)
