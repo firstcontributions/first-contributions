@@ -9201,6 +9201,7 @@ Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step 
 - [Venkat](https://github.com/venkat-2006) - My first contribution to this project.
 hi yogi was hear.
 - [Kanishka](https://github.com/kanishka283) - Learning and growing!
+- [Harshit](https://github.com/Harsh-544444444) - Let's gooooo!!
 - [Surya](https://github.com/isuryaprakashh) - My contribution to this project!
 - [Ahmed Khalid Elshamy](https://github.com/AK-Elshamy) - Java Backend Developer, excited to start contributing to open source!
 - [Oren Ongil](https://github.com/OrenOngil1) - First time!
