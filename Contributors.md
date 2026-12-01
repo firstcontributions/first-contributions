@@ -1,10 +1,12 @@
 -RV ABHINAV- HELLOO!
+- [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
 - [adam](https://github.com/adamINKA) - Hello World :>
--[Kushal](https://github.com/kushal0792) - learin something new daily!
+-[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 [Louis Paul](/github.com/sirPP) Digitalization of systems 
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
+- [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
@@ -37,6 +39,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
 - [Spandana Ponna](https://github.com/Spandanaponna)
 - [Parinita](https://github.com/parinita1005)
+- [Francisco Macías](https://github.com/Dodompau)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
@@ -160,6 +163,7 @@ Alliance Ngoy Muya
 - [Mispox](https://github.com/Mispox) - My first contribution!
 - [Hariharan K.S](https://github.com/Hariharan18092006) - My first contribution!
 - [Bipin Dehariya](https://github.com/Bipin2005-dev) - Hellooo!!
+- [OIH62](https://github.com/OIH62)
 - [Pavan](https://github.co,/pavansivarmakrishnan)
 - [tizidelbi](https://github.com/tizianodelbianco)
 - [Trisha Khajuria](https://github.com/ohathena)
@@ -4583,6 +4587,7 @@ andrewcodess
 - [Faizan Siddiqui](https://github.com/erfaizan2001)
 - [Fan Yuhang](https://github.com/escapefyh)
 - [Fardeen Riaz Ahamed](https://github.com/Fardeen0-0)
+- [Sanjay Kulkarni](https://github.com/sanjaycoder01) — My first open-source contribution!
 - [Faslu Olassery](https://github.com/fasluolassery)
 - [Fathima Manal](https://github.com/FathimaManal)
 - [Arbaz Ferdiansah](https://github.com/ArbazFerdiansah)
@@ -9196,3 +9201,9 @@ Safura Nishat | [GitHub](https://github.com/safuranishat) | 🎉 "My first step 
 hi yogi was hear.
 - [Kanishka](https://github.com/kanishka283) - Learning and growing!
 - [Harshit](https://github.com/Harsh-544444444) - Let's gooooo!!
+- [Surya](https://github.com/isuryaprakashh) - My contribution to this project!
+- [Ahmed Khalid Elshamy](https://github.com/AK-Elshamy) - Java Backend Developer, excited to start contributing to open source!
+- [Oren Ongil](https://github.com/OrenOngil1) - First time!
+- [skabdulrauf](https://github.com/skabdulrauf)
+- [sayeema-11](https://github.com/sayeema-11)
+
