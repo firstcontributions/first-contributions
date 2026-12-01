@@ -3,6 +3,7 @@
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
 - [adam](https://github.com/adamINKA) - Hello World :>
+- [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 [Louis Paul](/github.com/sirPP) Digitalization of systems 
