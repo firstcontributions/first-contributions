@@ -29,6 +29,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
 - [Parinita](https://github.com/parinita1005)
+[Ali hamza](https://github.com/batman-design-786)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
