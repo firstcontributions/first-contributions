@@ -463,7 +463,7 @@ kyle-xa
 -[Vibha J](https://github.com/Vibhaj20)
 - [Vansh Chaudhary](https://github.com/vanshchaudharyx) - This is my first open source contribution!
 -[Kritika Namdev](https://github.com/Kritika-Namdev) - This is my fist contribution and exited to learn more in open source contributions.
-<img width="4032" height="1694" alt="image" src="https://github.com/user-attachments/assets/436e01a9-1d1f-4922-9784-3b6d6fe16928" />
+img width="4032" height="1694" alt="image" src="https://github.com/user-attachments/assets/436e01a9-1d1f-4922-9784-3b6d6fe16928" 
 - [Sakith Wijesinghe](https://github.com/sakithw) This is my first open source contribution!
 - [Aisha Senkubuge] (https://github.com/AishaS992) This is my first open source contribution :)!
 - [Siyam](https://github.com/siyam-io) - Starting my open source journey!
@@ -706,7 +706,7 @@ dehdlhl
 - [Shreya Viraktamath](https://github.com/shreyavx) - first contribution
 - [Shane] (https://github.com/Shane-cs-dev) - first contribution
 - | [Abhishek Singh](https://github.com/iabhishek765) That's pretty cool :)
-- [Saathvika Gottimukkula](https://github.com/Saathvika29) - My first Open Source Contribution <3 24/10
+- [Saathvika Gottimukkula](https://github.com/Saathvika29) - My first Open Source Contribution 3 24/10
 - first contribuiton 78
 - [Dashwanth Katakam](https://github.com/katakamdashwanth14-arch) - my first contribution 
 - [Cherry-uu](https://github.com/Cherry-uu)-First Contribution Yayyyy.
@@ -760,7 +760,7 @@ dehdlhl
 - [Abhijeet](https://github.com/kapseabhijeet20-stack)"lets start with hope"
 - [Priyanshu Singh](https://github.com/priyanshu2838)"my first contribution"
 - [Jaya Chandra Vennam](https://github.com/jayachandra2003)"This is my first open source contribution on github"
-- [Priyadharshini K](https://github.com/Priya117K) "This's my very first contribution , really excited :>"
+- [Priyadharshini K](https://github.com/Priya117K) "This's my very first contribution , really excited "
 - [Prasanna](https://github.com/prasanna456186) - Excited to make my first open-source contribution!
 - [Dilli Prasad Mogarala](https://github.com/dilliprasadm)
 - [Champ](https://github.com/Htut-7) "This is my first contribution"
@@ -790,10 +790,7 @@ dehdlhl
 - [Jadab Lal Sarkar](https://github.com/jadab691)
 - [Sambhav Sharma](https://github.com/sambhavsharma0) - "My First"
 -[Neelam Kumari] (295577420+neelamnk2112-spec@users.noreply.github.com)
-
 -[Saif Miskin](https://github.com/SaifOver9000) - "Big things are happening"
-
-
 CXvxcvcxvcxv
 -[Udit Shrivastava](https://github.com/Udit-Shrivastava01)
 -[Isha Bilu](https://github.com/ivantagedev-code)
@@ -8861,7 +8858,6 @@ Kunal Khallar - Learning to contribute :)
 - [lilangyun](https://github.com/lilangyun) - My first open-source contributions, I's so happy!
 -[Biswajit Khatik](https://github.com/bisw201) - My First open-source contribution, too excited for the journey!!
 - [Dinara Bilal](https://github.com/Dinara-Bilal) - My first open source contribution
-
 - [Melvin García](https://github.com/MelvinGGS) - Passionate Software Engineering Student & Full-Stack Developer.
 - [Kaniska](https://github.com/snkaniska37-lang) - My first open source contribution
 - [Laiba Sarwar](https://github.com/laiba-sarwar-87) - My first open source contribution
@@ -8882,7 +8878,6 @@ Kunal Khallar - Learning to contribute :)
 - [Martin Parushev](https://github.com/martinmp03) - My first open source contribution.
 - CDGXR
 - [Pritesh Beladiya](https://github.com/priteshbeladiya07) - My first PR request
-
 - [romagnolli2](https://github.com/romagnolli2)
 - [Ann-2008](https://github.com/Ann-2008)
 - [oudd43](https://github.com/oudd43)-My first open source contribution!
@@ -8920,7 +8915,6 @@ Kunal Khallar - Learning to contribute :)
 - [Reza Katanchi](https://github.com/visuRezaK) - My first open-source contribution!
 - [Roya Vosoughi](https://github.com/RoyaVosoughi)
 - [Ejiabor Rita](https://github.com/reeta-042) - Learning open source contribution!
-
 - [Ilyas Berkani](https://github.com/IlyasDev-Quest) - My first OSS contribution.
 -[binglumeijiabing](https://github.com/binglumeijiabing) -Let's check back in a year!
 - [Akanksha Kedia](https://github.com/Akanksha-kedia) - My first open source contribution!
@@ -8959,13 +8953,11 @@ Kunal Khallar - Learning to contribute :)
 -[Mahendran]_(https://github.com/Mahi170717)
 -[Thirugnanasambanthan R](https://github.com/Thiru-gnanasambanthan)- My first Open Source Contribution
 - [Junaid Alam](https://github.com/Junaid933-cpu) - My first open source contribution
-
 - [vinayakudale2-web](https://github.com/vinayakudale2-web) - My first open-source contribution!
 - Parvin Zadehtahmasebi (https://github.com/ptahmasebi110-source) - My first open source contribution
 -[Mayuri Jadhav](https://github.com/Mayurij81/first-contributions) - My first open source contribution!
 - [odykyi](https://github.com/odykyi) - My first open source contribution, from the Flisk team (https://flisk.sh)
 - [kamal](https://github.com/KamalPrashanth21)
-
 - [flisk-sh](https://github.com/flisk-sh) - My first open source contribution
 - [Abu](https://github.com/abucyberlearning-netizen) - My first open source contribution
 - [Kirtan Patel](https://github.com/Kirtanpatel2326)
