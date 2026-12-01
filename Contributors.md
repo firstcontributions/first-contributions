@@ -12,6 +12,7 @@
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [ANILanil1234](https://github.com/ANILanil1234) - My first open-source contribution!
+- [Rithvik](https://github.com/chinna999t) - Hi, this is my first open-source contribution!
 
 [Yash kumar](https://github.com/yashkumar8218-pixel) - Hello Yash here.
 - [Jonathan Quinteros](https://github.com)
