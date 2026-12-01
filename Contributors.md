@@ -751,6 +751,7 @@ dehdlhl
 -[NT](https://github.com/c1-001)
 -[yasin shaikh](https://github.com/Yasin152-sketch)
 -[Ashok G] (https://github.com/USERASHOKG) - Ever since the decade Engineers
+-[Samriddhi Sinha](https://github.com/samriddhi34) - First Contribution
 - [Mohammed Huzaifa Khan](https://github.com/Huzaifacode-dot) - Glad to say, it's my first contribution
 -[Rijul Kathpal](https://github.com/rijulkathpalnitw-sys)
 - [Baljit Panda](https://github.com/olympus-mons26)
