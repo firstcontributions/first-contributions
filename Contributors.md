@@ -9225,3 +9225,4 @@ hi yogi was hear.
 
 [Om Mehta](https://github.com/omji48)
 - [Lee](https://github.com/naranguia11) - My first contribution!
+-  [K.Harshitha](https://github.com/HARSHITHA579-pixel) - My first contribution! Curious and excited to surf into Ai tech world !!
