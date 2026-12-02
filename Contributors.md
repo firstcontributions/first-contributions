@@ -9233,4 +9233,5 @@ hi yogi was hear.
 - [Lee](https://github.com/naranguia11) - My first contribution!
 -  [K.Harshitha](https://github.com/HARSHITHA579-pixel) - My first contribution! Curious and excited to surf into Ai tech world !!
 - [atreu089](https://github.com/atreu089) - atreu was here
+- [Ty Hecht](https://github.com/Tyler-Hector) - Hector was here!!
 - [Igwechima Grace Chiamaka](https://github.com/Amazing-pen-cyb) - first open source contribution.
