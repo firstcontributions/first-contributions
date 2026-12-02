@@ -8,6 +8,7 @@
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
+- [Kristina](https://github.com/kristinaaleksiuk) - Hi, this is my first open-source contribution!
 - [adam](https://github.com/adamINKA) - Hello World :>
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
