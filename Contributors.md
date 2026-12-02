@@ -9224,7 +9224,7 @@ hi yogi was hear.
 - [AlexBell](https://github.com/AlexanderMBell) - 12/1/2026
 - [gagann1] - build to scale
 - [aaryann](https://github.com/rnnoob) - My first open source contribution!
-
+- [yashverma-cyber](https://github.com/yashverma-cyber) - Starting of a new Journey in OSC!
 [Om Mehta](https://github.com/omji48)
 - [Lee](https://github.com/naranguia11) - My first contribution!
 -  [K.Harshitha](https://github.com/HARSHITHA579-pixel) - My first contribution! Curious and excited to surf into Ai tech world !!
