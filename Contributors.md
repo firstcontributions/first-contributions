@@ -66,6 +66,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 -[Irfan md] (https://github.com/irfanmohamed07) - Hello world :
 - [Pritam] First contribution - excited :)
 - [Root Hunter](https://github.com)
+- [Anjali](https://github.com)
 - [Jasmitha] (https://github.com/Jasmitha-12) - heyy,I am new to contribution
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 - [MOKRANE Amel](https://github.com/Amel2004M) -I like it here
