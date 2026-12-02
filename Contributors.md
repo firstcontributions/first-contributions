@@ -8,7 +8,8 @@
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
-[Louis Paul](/github.com/sirPP) Digitalization of systems 
+[Louis Paul](/github.com/sirPP) Digitalization of systems
+- Farhan Riaz 
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
