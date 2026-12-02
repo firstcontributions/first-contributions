@@ -1,5 +1,6 @@
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
+- [Avinash singh](https://github.com/avinsio) - hii!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
