@@ -1,4 +1,4 @@
-- [Hina](https://github.com) Hii I'm Hina and this is my first contribution.
+- [Hina](https://github.com/Hina-A-K) Hii I'm Hina and this is my first contribution.
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!https://github.com)
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
