@@ -93,6 +93,7 @@ Juan Cordoba
 - [Leun Hammi](https://github.com/leun-hammi)
 hi my name is sufiyan and this my first contribution.i hope i will continue it until i am perfect
 Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Hard! Good Luck guys...
+- [Sans!!](https://github.com/sanskriti08-tech)nice to be here<3
 - [Mathias Collin](https://github.com/Mathias-Collin)
 - [Muhammadyor Avazbekov](https://github.com/mukarit-po) hehe, my first contribution
 - [Susan Jati](https://github.com/jatisusan)
