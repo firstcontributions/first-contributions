@@ -1,3 +1,4 @@
+- [krayYuki](https://github.com/krayYuki) - Hello, my first contribution! :wave:
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
