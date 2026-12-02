@@ -9216,3 +9216,4 @@ hi yogi was hear.
 - [aoyawale](https://github.com/aoyawale) - Hola!
 - [AlexBell](https://github.com/AlexanderMBell) - 12/1/2026
 - [gagann1] - build to scale
+- [aaryann](https://github.com/rnnoob) - My first open source contribution!
