@@ -1,3 +1,11 @@
+
+
+
+
+
+
+
+
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
@@ -9240,6 +9248,7 @@ hi yogi was hear.
 - [yashverma-cyber](https://github.com/yashverma-cyber) - Starting of a new Journey in OSC!
 [Om Mehta](https://github.com/omji48)
 - [Lee](https://github.com/naranguia11) - My first contribution!
+
 -  [K.Harshitha](https://github.com/HARSHITHA579-pixel) - My first contribution! Curious and excited to surf into Ai tech world !!
 - [atreu089](https://github.com/atreu089) - atreu was here
 - [Ty Hecht](https://github.com/Tyler-Hector) - Hector was here!!
@@ -9248,3 +9257,7 @@ hi yogi was hear.
 - [gangotri wani]
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
+- [Brenda Chela](https://github.com/Chela-brenda)
+
+
+
