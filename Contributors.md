@@ -53,6 +53,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Joyanta Ghosh](https://github.com/joyantaghosh) - Hi, I'm joyanta and this is my first contribution to open source.
 - [ck-cim](https://github.com/ck-cim) - Hi, this is my first open-source contribution..........!
 - [Krushil Modi](https://github.com/Krushilmodi1)
+  [Sriraksha](https://github.com/hgsriraksha)-Hi, i am sriraksha this is my first contribution to open source...!
 - [Samiullah](https://github.com/Md-Samiullah01) - Hi, I'm Sami.
 - [Jatin Goyal](https://github.com/jatin-goyal1407) - My first open-source contribution!
 - [Aryan](https://github.com/Shonty266) - Hi, this is my first open-source contribution!
@@ -62,6 +63,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
 - [Spandana Ponna](https://github.com/Spandanaponna)
+
 - [Parinita](https://github.com/parinita1005)
 - [Francisco Macías](https://github.com/Dodompau)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
