@@ -9247,4 +9247,5 @@ hi yogi was hear.
 - [Shubh](https://github.com/shsharma-work) - Let's build together!
 - [gangotri wani]
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
+- [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
