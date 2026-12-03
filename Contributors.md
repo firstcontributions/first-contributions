@@ -125,6 +125,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 - [Muhammadyor Avazbekov](https://github.com/mukarit-po) hehe, my first contribution
 - [Susan Jati](https://github.com/jatisusan)
 - [Tudor Lapadat](https://github.com/Ttudy)
+
 - [Timeo Pasquier](https://github.com/Tim3volink)
 - [Kaan Kavak]
 - [James](https://github.com/JamesZ1177) - I am excited to make the first open source contribution! 
@@ -1597,6 +1598,7 @@ Arc hie Boswelll
 [2HB25CS128] (https://github.com/2HB25CS128)
 - [zuhaattar30](https://github.com/zuhaattar30)
 - [jtarsenault86](https://github.com/jtarsenault86)
+- [sharon2065](https:/GitHub.com/sharon2065)
 -[shifakotwal](https://github.com/shifakotwal)
 - [Luffy](https://github.com/shivanand20072007)
 - [2HB25CS088](https://github.com/2HB25CS088)
