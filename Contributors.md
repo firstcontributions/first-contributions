@@ -9248,4 +9248,4 @@ hi yogi was hear.
 - [gangotri wani]
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
-  [44awa] (https://github.com/44awa) -My first contribution!
+- [44awa] (https://github.com/44awa) -My first contribution!
