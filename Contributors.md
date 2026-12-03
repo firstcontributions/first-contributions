@@ -4,6 +4,7 @@
 #op-bolthe-gmkr
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
+- [Tushar Kanti Ray](https://github.com/tushar-k-ray)
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
