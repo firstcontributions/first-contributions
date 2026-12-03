@@ -9,6 +9,7 @@
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
+- [Pallavi Nawander](https://github.com/PallaviNawander) - I guess this is my welcome into the world of open source
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
 - [adam](https://github.com/adamINKA) - Hello World :>
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
