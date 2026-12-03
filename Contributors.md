@@ -259,7 +259,7 @@ David Dorian
 - [Prakasam S](https://github.com/Prakasam001)
 - [Léo Ducruet](https://github.com/ducruetl) - The first contribution of many, I hope!
 - [Shyamsundar] (https://github.com/Shyamsundar1421-xlv)
-- [Ramla Hussain](https://github.com/RamlaHussain458) - My first open-source contribution! Super Excited!
+- [Solate Tamunowari](https://github.com/carmellesolate-jpg) - My first open-source contribution! Super Excited!
 - [Carmela Bejerano](https://github.com/CBD2806)
 - [Ian NTF](https://github.com/iantf)
 - [SpenStars](https://github.com/spenstars1) - A small step for humanity, but a giant leap for me!
