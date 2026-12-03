@@ -53,6 +53,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
 - [Spandana Ponna](https://github.com/Spandanaponna)
+  [H G Sriraksha](https://github.com/hgsriraksha)- hi this is my first open-source contribution!
 - [Parinita](https://github.com/parinita1005)
 - [Francisco Macías](https://github.com/Dodompau)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
