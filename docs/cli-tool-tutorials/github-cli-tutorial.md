@@ -9,7 +9,7 @@
 
 This is a guide for us, the terminal nerds, who want to do everything in the terminal, and thanks to [Github-CLI](https://cli.github.com/), we can achieve it, remembering your first contribution should be fun, rewarding and a motivator to keep on going!
 
-This guide is a bit more challenging since we are not using any graphical interface at all, but it's still really fun and you can definitely follow it!
+This guide is a bit more challenging since we are not using any graphical interface at all, but it's still really fun and you can definitely follow it !
 
 The first requisite is to have:
 
