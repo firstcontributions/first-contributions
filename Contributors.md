@@ -331,6 +331,7 @@ dudpatil07 i am so happy for my first contribution
  [Rahul Upadhyay](https://github.com/RahulUpadhyaay) - i am doing this in 4th year and i am already placed.
 - [chen-xiao-yuan] Akash Pandharpurkar(https://github.com/chen-xiao-yuan)
 - [Dinesh Moorthy](https://github.com/DineshMoorthy007) - Stay Cool 😎 | My First Contribution guys !
+- [kushi32](https://github.com/kushi32) -first contribution!
 - [iniya-27](https://github.com/iniya-27) - Added Python contributions!
 - [vijay achari](https://github.com/vijayachari565-droid/first-contributions
 - [ARYAN-DUTT](https://github.com/ARYAN-DUTT) - One small step for a developer..One giant leap for open source contribution!
