@@ -133,6 +133,7 @@ Alliance Ngoy Muya
 - [Vaibhav C](https://github.com/vaibhavc-coder) Jai Balayya!
 - [Jules Thomas](https://github.com/JulesT-SI) - Hello!!! im new to github and this is my first contribution! :3
 - [Isaiah Adepegba](https://github.com/sensi012) - Hello! This is my first open source contribution.
+- [Praise Ekekwe](https://github.com/danny096778/first-contributions)
 - [Ramim Miah](https://github.com/iramim) - My first open-source contribution!
 - [Himanshu Raj Giri](https://github.com/HimanshuRajGiri) - My first contribution!
 - [Ranjeet Kumar Gupta](https://github.com/ranjeetkumarguptabro-maker)
