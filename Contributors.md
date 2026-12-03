@@ -68,6 +68,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
 - [Yibo Zhao](https://github.com/zyb0618)
 - [Ayush](https://github.com/ItsHardikSoni) - Hey folks, I am Ayush and this is my first contribution!
+- [Nallins](https://github.com/Nallins) - Haiiiiii, this is my first contribution. Muahhhhhhhh
 - [Shashank Reddy Dachani](https://github.com/dachani2008-source)
 - [Semih Han](https://github.com/semiihhan)
 - [Ghala](https://github.com/ghalaalsuhaimy-cs)- Hi, I am Ghala this is my first contribution!
