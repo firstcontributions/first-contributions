@@ -15,6 +15,7 @@
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 [Louis Paul](/github.com/sirPP) Digitalization of systems
+- [Gustavo Santos](https://github.com/GustaFocado) - Oi Mundo!
 - Farhan Riaz 
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
