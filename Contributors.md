@@ -93,6 +93,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Aashika shrestha](https://github.com/Aashikashrestha22)
 - [Sanjana S](https://github.com/sanjanashapur)
 - [Arya Shah](https://github.com/shahmanager)
+- [Arpit Gaurav Rath](https://github.com/AGR-0311)-My first contribution
 Juan Cordoba
 - [Aditya](https://github.com/adityadwialfiant1595-commits)
 - [Bhumika pandey] (https://github.com/Bhumikapandey67)
