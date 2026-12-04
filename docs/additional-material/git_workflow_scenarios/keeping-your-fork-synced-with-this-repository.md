@@ -18,7 +18,7 @@ if you are not already on main:
 git checkout main
 ```
 
-Then you should add my public repo to your git with `add upstream remote-url`:
+Then you should add my public repo to your git with `add upstream remote-url` (run this from the root of your local clone, in the branch and working directory where you first cloned the fork):
 ```
 git remote add upstream https://github.com/firstcontributions/first-contributions.git
 ```
