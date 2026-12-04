@@ -226,6 +226,7 @@ David Dorian
 - [Theophlina Roslynd](https://github.com/theophlinaroslynd-dot)
 - [Ege Topçu](https://github.com/egetopcu)
   [Yashraj Miyatra](https://github.com/YashrajMiyatra)
+  [Yashraj](https://github.com/ShivamNotfound) - Hello, have a good day!
 - [Yee Chern](https://github.com/yeechern10
 - [SABIR Anas](https://github.com/AnasSabirx008) - Let's go , first open source contribution  
 - [Lakshya](https://github.com/lakshya-chourasia) - My first open-source contribution!
