@@ -743,6 +743,7 @@ Aditya Oraon
 - [Yash Gatkal] (https://github.com/yashgatkal22/first-contributions.git) -> Very 1st step of learning open source contribution
 <<<<<<< HEAD
 [Niyati Aggarwal](https://github.com/niyati2912) helloo! first contribution
+[Fredrick Onyango](https://github.com/FredOguya) Holla! Open source journey
 =======
 <<<<HEAD
 [AradhyPS] (https://github.com/AradhyPS) -> Learning How to contribute in GitHub
