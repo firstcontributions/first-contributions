@@ -22,6 +22,7 @@
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 - Glenn-G in the house!!
 [Louis Paul](/github.com/sirPP) Digitalization of systems
+- [Agniv Kar](https://github.com/Dotcom37) - Agniv here, my first open source contribution
 - [Gustavo Santos](https://github.com/GustaFocado) - Oi Mundo!
 - Farhan Riaz 
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
