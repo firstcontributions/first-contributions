@@ -106,6 +106,7 @@ Great!!
 - [Arya Shah](https://github.com/shahmanager)
 - [Arpit Gaurav Rath](https://github.com/AGR-0311)-My first contribution
 Juan Cordoba
+- [Juttu Thirupathi](https://github.com/Thirupathi-830) - My first contribution.
 - [Aditya](https://github.com/adityadwialfiant1595-commits)
 - [Bhumika pandey] (https://github.com/Bhumikapandey67)
 - [Pragya Solanki](https://github.com/solankipragya128)
