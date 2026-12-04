@@ -126,6 +126,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 - [Susan Jati](https://github.com/jatisusan)
 - [Tudor Lapadat](https://github.com/Ttudy)
 
+Asiri Abayakoon - MeRpHiE
 - [Timeo Pasquier](https://github.com/Tim3volink)
 - [Kaan Kavak]
 - [James](https://github.com/JamesZ1177) - I am excited to make the first open source contribution! 
