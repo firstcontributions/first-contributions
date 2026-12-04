@@ -1861,6 +1861,7 @@ https://github.com/Decoded-Visuals/first-contributions.git
 - [Shreehari Sudarshan Joshi](https://github.com/shreeharijoshi)
 - [Kuba Slowikowski](https://github.com/JhonMerchan)
 - [Alejandro Merchan]
+- [Alexis Pintor](https://github.com/Alexis-Pintor) - Hello, this is my first contribution 
 - [Aaryan C Gole](https://github.com/)
 - [DSVG Pranay](https://github.com/dsvgpranay-alt)
 - [Aditya](https://github.com/ADITYA-2005-LANG)
