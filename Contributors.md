@@ -6050,6 +6050,7 @@ andrewcodess
 - [Ayushi Kaul](https://github.com/ayushikaul02)
 - [Andre Avancini](https://github.com/andre-avancini)
 - Yakshitha Reddy
+  [mainicom](https://github.com/mainicom) minha primeira contribuição, boa sorte e que deus abençõe todos daqui
 - [Kinder522](https://github.com/Kinder522)
 - [Giridharan Sivakumar](https://github.com/S-GIRI)
 - [Kinder522](https://github.com/Kinder522)
