@@ -700,6 +700,7 @@ Aditya Oraon
 - [pranvasoni] -my first contribution 
 - [Krishna Kaushal] - This is my contribution
 - Pierre Duffaut - Hello theres
+- [Gourav Kar ] - Hii everyone, thankyou for my first Contribution
 - [piyush kumar] - jai hind
 - [Lomingo Grace-ange]
 - [Lakshya Saxena] - lakshyak
