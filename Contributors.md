@@ -6787,6 +6787,7 @@ bhumika
 - [Shashank Mishra](https://github.com/Shashank726-mishra40)
 - [Shashank Shekhar](https://github.com/Shashank05-87) - My first open-source contribution!
 - [Anisha Garg](https://github.com/anishagarg327)
+- [Sai Kanuparthi](https://github.com/sakanupa)
 - [Ujwal M](https://github.com/itache2002)
 - [Navya Vashishth](https://github.com/Navya2057)
 - [Farhan Primaditya](https://github.com/farprima)
