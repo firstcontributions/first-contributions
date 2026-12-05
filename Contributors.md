@@ -4,6 +4,7 @@
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
+- [TARUN Y] (https://github.com/FabulousTarun8) - Any fool can write code that a computer can understand. Good programmers write code that humans can understand!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
