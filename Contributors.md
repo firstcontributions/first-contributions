@@ -154,6 +154,7 @@ Alliance Ngoy Muya
 - [Rushil Shah] (https://github.com/RShah033) - First open-source contribution!
 - [kookie] (https://github.com/sravanthi7246) 
 - [Miguel Anducho](https://github.com/manduchor) - Hello!!
+- [Sai](https://github.com/saikulkarni2501)
 - [Hajra Khan] (https://github.com/hajraa21)- Hey.
 - [Cammy-83](https://github.com/cammy-83) - My first contribution!
 - [Hannan Mudassar](https://github.com/h7ncode) - want to build something useful
