@@ -64,7 +64,7 @@ After staging all resolved files, use:
 git commit -m "Resolved merge conflicts"
 ```
 
-🎉 This finalizes the merge process. 🎉
+This finalizes the merge process.
 
 ---
 
@@ -104,6 +104,4 @@ git checkout -b feature-branch
 
 - [GitHub: Resolving Merge Conflicts via Command Line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
 - [Atlassian: Git Merge Conflicts Tutorial](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts)
-- [FreeCodeCamp: Practical Guide to Merge Conflicts](https://www.freecodecamp.org/news/how-to-resolve-merge-conflicts-in-git/)
-
 By following this guide, you'll be well-equipped to handle merge conflicts confidently, ensuring a smoother contribution process to any open-source project!
