@@ -38,4 +38,13 @@ or you can also decide to customize the message to your liking.
 *   Return to the command line.
 *   Run ```git push origin <branch-name>``` to push the reverted changes to Github.
 
-And that is it, the change would be undone. In this case,  my repository would be reverted to how it looked like in ```c1b9fc1```
+And that is it, the specific change introduced in ```389004d``` would be undone. Note that ```git revert``` adds a **new commit** on top of the existing history — it does not remove ```389004d``` or restore the repository to the exact state of ```c1b9fc1```. All intermediate commits remain intact. After pushing, your log would look similar to:
+```
+git log --oneline
+```
+```
+<new hash> Revert "added spacing in title"
+389004d added spacing in title
+c1b9fc1 Merge branch 'master' into tutorials
+77eaafd added tutorial for reverting a commit
+```
