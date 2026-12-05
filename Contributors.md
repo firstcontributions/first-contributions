@@ -1550,6 +1550,7 @@ B.Saikumar
 Arc hie Boswelll
 - Arpi Katona
 - Jesus Guillen
+- # TARUN Y - (https://github.com/FabulousTarun8) - Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
 - Lucy B
 - Moksh :
 - Jorge Fuentes
