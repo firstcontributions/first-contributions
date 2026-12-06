@@ -2,6 +2,7 @@
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
+-[harshinichoda](https://github.com/chodaharshini-oss/first-contributions.git)
 #op-bolthe-gmkr
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
