@@ -1,3 +1,4 @@
+- [Vasco Al Ghazi](https://github.com/vascostack)
 - [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
