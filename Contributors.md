@@ -78,6 +78,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Pritam] First contribution - excited :)
 - [Root Hunter](https://github.com)
 - [Anjali](https://github.com)
+- [DangTu](https://github.com/2512716757-source) - Hi, newbie here
 - [Jasmitha] (https://github.com/Jasmitha-12) - heyy,I am new to contribution
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 Great!!
