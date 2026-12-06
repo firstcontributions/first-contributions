@@ -3,7 +3,8 @@
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
--[Bhalachandara-Reddy-Munakala] - (https://github.com/Balu-Munakala) - Computer Science was my parents' choice, but giving up will never be mine.
+
+- [Bhalachandara-Reddy-Munakala] - (https://github.com/Balu-Munakala) - Computer Science was my parents' choice, but giving up will never be mine.
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
