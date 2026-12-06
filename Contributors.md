@@ -325,6 +325,7 @@ David Dorian
 - [Lawrence](https://github.com/lawrence259) - My first open source contribution.....
 - [Jyothi Sri](https://github.com/Jyothichavakula) - Lets start contributing from now..
 - [Sharon Mashai](https://github.com/Sharon-Mashai) - My first open source contribution
+- [Jonathan Lee](https://github.com/jonathancklee1) - Adding my first open source contribution!
 - [RickyAustin J](https://github.com/rickyaustin456) - NEVER EVER GIVE UP 👺
 - [Luke VC](https://github.com/LukeVCGit) - Hope for the best, prepare for the worst.
 - [Ganeshwari](https://github.com/ganeshwarirciet) - dudpatil07
