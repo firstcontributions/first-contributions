@@ -4628,7 +4628,8 @@ andrewcodess
 - [Sean Cajigal](https://github.com/versean)
 - [Lokesh M](https://github.com/lokeshpuma) - ನನ್ನ ಮೊದಲ ಕೊಡುಗೆ
 - [Fadel Bantan](https://github.com/fadelbantan)
-- [Asif Shah](https://github.com/asifshah-Dev)
+- [Asif Shah](https://github.com/asifshah-
+- Dev)
 - [Asif Shah](https://github.com/asifshah-Dev)
 - [Fahmiajik](https://github.com/fahmiajik12)
 - [Faisal Al Ramahi](https://github.com/Rama7ii)
@@ -4636,6 +4637,7 @@ andrewcodess
 - [Fan Yuhang](https://github.com/escapefyh)
 - [Fardeen Riaz Ahamed](https://github.com/Fardeen0-0)
 - [Sanjay Kulkarni](https://github.com/sanjaycoder01) — My first open-source contribution!
+ - [Fernando Alonzo Ramirez Gutierrez](https://github.com/efrabajiosur-gif)
 - [Faslu Olassery](https://github.com/fasluolassery)
 - [Fathima Manal](https://github.com/FathimaManal)
 - [Arbaz Ferdiansah](https://github.com/ArbazFerdiansah)
