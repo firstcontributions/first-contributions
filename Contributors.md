@@ -10,6 +10,7 @@
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
+- [Misari] (https://github.com/Misari-Vadalia-13) - Hello ! welcome to the open source world !!!!
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
