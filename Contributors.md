@@ -74,6 +74,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Semih Han](https://github.com/semiihhan)
 - [Ghala](https://github.com/ghalaalsuhaimy-cs)- Hi, I am Ghala this is my first contribution!
 - [Akaig] Intressant
+- [BlackThunderqb](https://github.com/BlackThunderqb) - Hey Everyone!
 -[Irfan md] (https://github.com/irfanmohamed07) - Hello world :
 - [Pritam] First contribution - excited :)
 - [Root Hunter](https://github.com)
