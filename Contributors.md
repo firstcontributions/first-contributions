@@ -50,6 +50,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Shiva Shoja](https://github.com/shivashoja) - This is my first open-source contribution!
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
 - [Daniel Enakpodia](https://github.com/danielenakpodia) - Hi, I'm Daniel and this is my first contribution to open source.
+- [Swetha Konkott](https://github.com/Swetha-36) - Hiii Guyss,Learning open source.....!!! 
 - [Joyanta Ghosh](https://github.com/joyantaghosh) - Hi, I'm joyanta and this is my first contribution to open source.
 - [ck-cim](https://github.com/ck-cim) - Hi, this is my first open-source contribution..........!
 - [Krushil Modi](https://github.com/Krushilmodi1)
