@@ -146,6 +146,7 @@ Alliance Ngoy Muya
 - [ZuzJK](https://github.com/ZuzJK) Jenta sov i den behagelige sengen. Kattunge spiste laks. 
 - [Vaibhav C](https://github.com/vaibhavc-coder) Jai Balayya!
 - [Jules Thomas](https://github.com/JulesT-SI) - Hello!!! im new to github and this is my first contribution! :3
+- [Aishwarya Raj Sinha] (https://github.com/lostlotus333) - Hi! This is my very first open source contribution! :D
 - [Isaiah Adepegba](https://github.com/sensi012) - Hello! This is my first open source contribution.
 - [Praise Ekekwe](https://github.com/danny096778/first-contributions)
 - [Ramim Miah](https://github.com/iramim) - My first open-source contribution!
