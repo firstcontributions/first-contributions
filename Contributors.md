@@ -4638,6 +4638,7 @@ andrewcodess
 - [Sanjay Kulkarni](https://github.com/sanjaycoder01) — My first open-source contribution!
 - [Faslu Olassery](https://github.com/fasluolassery)
 - [Fathima Manal](https://github.com/FathimaManal)
+- [Lalit Singhal](https://github.com/lalit-code) - Hello, this is my first open-source contribution!
 - [Arbaz Ferdiansah](https://github.com/ArbazFerdiansah)
 - [Fathima Siyad](https://github.com/FATHIMALEARNS)
 - [Fawaz Bello](https://github.com/Phawazz)
