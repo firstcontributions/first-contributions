@@ -1,4 +1,5 @@
 - [Chanel Benard](https://github.com/chanelbenard)
+- [Bhalachandara-Reddy-Munakala](https://github.com/Balu-Munakala) - Computer Science was my parents' choice, but giving up will never be mine.
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
