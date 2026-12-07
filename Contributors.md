@@ -4517,6 +4517,7 @@ ooo
 - [Dewanshi Baghel](https://github.com/dewanshi-txt)
 - [Dhakshith S](https://github.com/Dhakshith)
 - [Dhanush](https://github.com/imdhanukulkarni)
+- [Dhruvvv](https://github.com/DhruvPatil123)
 - [Dharani Eswaramurthi](https://github.com/Dharani-Eswaramurthi)
 - [Dharshan Sai Kalavakunta](https://github.com/Dharshansai-k)
 - [Dharun R](https://github.com/dharun36)
