@@ -153,6 +153,7 @@ Alliance Ngoy Muya
 - [Ranjeet Kumar Gupta](https://github.com/ranjeetkumarguptabro-maker)
 - [Rushil Shah] (https://github.com/RShah033) - First open-source contribution!
 - [kookie] (https://github.com/sravanthi7246) 
+- [Shrikant Desai](https://github.com/Shrikant-Desai) - Hey folks ! I hope you are all doing good . This is my first contribution .
 - [Miguel Anducho](https://github.com/manduchor) - Hello!!
 - [Hajra Khan] (https://github.com/hajraa21)- Hey.
 - [Cammy-83](https://github.com/cammy-83) - My first contribution!
