@@ -26,6 +26,7 @@
 - Farhan Riaz 
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
+- [IamPiligrim](https://github.com/IamPiligrim) - Chat we are cooking
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Pranav Anbarasan](https://github.com/Pranavanbu28) - First one here, on to more!!
 - [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
