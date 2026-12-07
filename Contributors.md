@@ -97,6 +97,7 @@ Great!!
 - [Donatien Byakombe](https://github.com/1donatien0)
 - [Padam Bhandari](https://github.com/Padam Bhandari)
 - [Samar-2303](https://github.com/Samar-2303)
+- [Alexxfromgit](https://github.com/Alexxfromgit) - Hello everyone!
 - [asradadashi810-bit](https://github.com/asradadashi810-bit)
 - [Ved_aryan](https://github.com/vedaryan-28fx/StudentApp.git)
 - [basant_khadka](https://github.com/basantkhadka103-ship-it/first-contributions)
