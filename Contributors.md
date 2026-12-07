@@ -15,6 +15,7 @@
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
 - [Pallavi Nawander](https://github.com/PallaviNawander) - I guess this is my welcome into the world of open source
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
+- [vardhineeditharak](https://github.com/vardhineeditharak) - My first contribution. Hoping to do many more ^_^
 - [png-party](https://github.com/png-party) - pngparty was here to add to your open source project...
 - [adam](https://github.com/adamINKA) - Hello World :>
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
