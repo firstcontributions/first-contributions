@@ -10,6 +10,7 @@
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
+- - [Sorbojit (Jeet) Dasgupta](https://github.com/whysoseriouswhy1234) - Hello from Mumbai! Marketer by trade, learning to build.
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
