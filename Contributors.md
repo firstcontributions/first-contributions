@@ -4611,6 +4611,7 @@ andrewcodess
 - [Eren Kahyaoglu](https://github.com/EKahyaoglu)
 - [Eros Yap](https://github.com/Stonksers)
 - [Homayun Kabir](https://github.com/homayungit)
+- [شیدا](https://github.com/sheyda-savari)
 - [Eshaan Krishna Ojha](https://github.com/EshaanOjha)
 - [Esteban-Monroy](https://github.com/Esteban-Monroy)
 - [Ethan Kinch](https://github.com/epkinch)
