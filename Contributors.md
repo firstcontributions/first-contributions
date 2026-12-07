@@ -2,6 +2,7 @@
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
+
 #op-bolthe-gmkr
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
@@ -38,6 +39,7 @@
 [Vidyashree G S](https://github.com/Vidyashreegsm) - hi Vidyashree here, this is my first open-source contribution on github, more to come! 
 - [Ishwar Harinivas Soma](https://github.com/Ishwar2227) -Hello , this is my second contribution !!
 - [Nagam Sai Pavan Kumar] - Hello All
+- [Kaushal Pandey] - Hello, I am aspiring computer engineer.(https://github.com/kaushal-pandey-18)
 - [Karen Brown] - Added my comments
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 Yo, I'm Samriddhya and this is my first open-source contribution!!
