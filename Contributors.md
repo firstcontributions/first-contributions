@@ -4718,6 +4718,7 @@ andrewcodess
 - [Harash Poriya](https://github.com/Harashporiya)
 - [Georgia Pennington](https://github.com/gpenn4)
 - [German Morelli](https://github.com/GermanMorelli)
+- [Janhvesh Patil](https://github.com/Janhvesh-Patil) - My first open-source contribution!
 - [Ghosty33](https://github.com/ghostyaq)
 - [Giorgio Bellia](https://github.com/GiorgioBellia)
 - [Leo Carroll](https://github.com/Leo-Carroll)
