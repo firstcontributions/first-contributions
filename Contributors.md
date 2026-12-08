@@ -727,6 +727,7 @@ Aditya Oraon
 - [Shihab Ahmed](https://github.com/sahmed73) - "Trying something different by contributing to open source, and this is my first step!"
 - [Riya Gupta](https://github.com/riyaRG04) - Hey! This is my first contribution.
 - [Swetha Priya](https://github.com/DamarlaSwetha) - My First Open Source Contribution!
+- [Dividh Vijay](https://github.com/lazinWolf) - trying to get familiar with git and open source :]
 <<<<<<< HEAD 
 =======
 <<<<<<< HEAD
