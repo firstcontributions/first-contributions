@@ -46,6 +46,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [PRANAV](https://github.com/PranavChaudhari009) --it's me pranav.
 [Yash kumar](https://github.com/yashkumar8218-pixel) - Hello Yash here.
 - [Jonathan Quinteros](https://github.com)
+- [Adya Kumari](https://github.com/by-adya)
 - [Andrew Chen](https://github.com/seek3wl) - Hey, I'm Andrew. This is my first contribution to open source!
 - [Shiva Shoja](https://github.com/shivashoja) - This is my first open-source contribution!
 - [David](https://github.com/Adirahu) - Hi, I'm David and this is my first contribution to open source.
