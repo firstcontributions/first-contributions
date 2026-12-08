@@ -3489,6 +3489,8 @@ kalyani
 niceshowmini
 - [Aman Rathore](https://github.com/AmanRathore-1
 
+- [Samuel Tomaz](https://github.com/samuelidn) My first open-source contribution! Looking forward for more.
+
 - [Muhammad Bilal Saeed](https://github.com/mbsaharan)
 - [CodeNecromancer](https://github.com/jdzjfdbq2k-tech)
 - [doorwell](https://github.com/doorwell)
