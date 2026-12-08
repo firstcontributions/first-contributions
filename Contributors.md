@@ -1,5 +1,5 @@
 - [Saiful Islam](https://github.com/saiful-aj18)
-- - [Chanel Benard](https://github.com/chanelbenard)
+- [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
