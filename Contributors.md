@@ -41,6 +41,7 @@
 - [Karen Brown] - Added my comments
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 Yo, I'm Samriddhya and this is my first open-source contribution!!
+- [Ricardo] (git@github.com:rickyascanio/first-contributions.git) - My first contribution exercise!
 - [ANILanil1234](https://github.com/ANILanil1234) - My first open-source contribution!
 - [Rithvik](https://github.com/chinna999t) - Hi, this is my first open-source contribution!
 - [PRANAV](https://github.com/PranavChaudhari009) --it's me pranav.
