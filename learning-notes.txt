@@ -9,3 +9,4 @@ My Git Learning Notes
 7. Pull downloads and integrates remote changes.
 8. Git status shows the current state of the working directory.
 9. Git log displays the history of commits.
+10. Git branch shows the available branches in a repository.
