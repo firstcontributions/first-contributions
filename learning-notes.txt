@@ -7,3 +7,4 @@ My Git Learning Notes
 5. Pull Request means requesting to merge changes.
 6. Fetch downloads information about remote updates.
 7. Pull downloads and integrates remote changes.
+8. Git status shows the current state of the working directory.
