@@ -5,3 +5,5 @@ My Git Learning Notes
 3. Commit means saving a snapshot of changes.
 4. Push means uploading changes to GitHub.
 5. Pull Request means requesting to merge changes.
+6. Fetch downloads information about remote updates.
+7. Pull downloads and integrates remote changes.
