@@ -8,3 +8,4 @@ My Git Learning Notes
 6. Fetch downloads information about remote updates.
 7. Pull downloads and integrates remote changes.
 8. Git status shows the current state of the working directory.
+9. Git log displays the history of commits.
