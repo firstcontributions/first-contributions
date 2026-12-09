@@ -13,6 +13,7 @@
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
+- [Mayan Okul](https://github.com/Mayan-Okul) - First of many!
 - [Pallavi Nawander](https://github.com/PallaviNawander) - I guess this is my welcome into the world of open source
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
 - [png-party](https://github.com/png-party) - pngparty was here to add to your open source project...
