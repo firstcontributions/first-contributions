@@ -81,7 +81,7 @@
 | <img title="Af-soomaali" alt="Somalia" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/so.svg" width="22"> |[Af-soomaali](README.so.md)
 | <img title="አማርኛ" alt="አማርኛ" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/et.svg" width="22"> |[አማርኛ(Ethiopia)](README.am.md)
 | <img title="සිංහල" alt="සිංහල" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/lk.svg" width="22"> | [සිංහල(Sri Lanka)](README.si.md)
-| <img alt="Tükmençe" title="Türkmençe" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/tm.svg" width="22">                                                                                                                                                   | [Türkmençe](README.tm.md) |
+| <img alt="Tükmençe" title="Türkmençe" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/tm.svg" width="22">                                                                                                                                                   | [Türkmençe](README.tk.md) |
 | <img alt="հայերեն" title="հայերեն" src="https://cdn.jsdelivr.net/gh/hampusborgos/country-flags@main/svg/am.svg" width="22">                                                                                                                                                 | [հայերեն](README.arm.md)                                                  |
 | <img alt="Kurdî" title="Kurdî (Kurdish)" src="https://upload.wikimedia.org/wikipedia/commons/3/35/Flag_of_Kurdistan.svg" width="22"> | [Kurdî](README.kr.md) |
 | <img alt="Javanese" title="Javanese" src="https://flagcdn.com/id.svg" width="22"> | [Javanese](README.jv.md) |
