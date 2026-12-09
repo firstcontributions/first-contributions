@@ -1,0 +1,7 @@
+My Git Learning Notes
+
+1. Repository means a project managed by Git.
+2. Branch means a separate line of development.
+3. Commit means saving a snapshot of changes.
+4. Push means uploading changes to GitHub.
+5. Pull Request means requesting to merge changes.
