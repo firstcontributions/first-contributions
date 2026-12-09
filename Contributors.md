@@ -9272,4 +9272,5 @@ hi yogi was hear.
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
-- [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+- [Kartik Mathur](https://github.com/kartik200731mm-hue) MY FIRST OPEN SOURCE CONTRIBUTION
+
