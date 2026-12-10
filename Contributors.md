@@ -4636,6 +4636,7 @@ andrewcodess
 - [Fan Yuhang](https://github.com/escapefyh)
 - [Fardeen Riaz Ahamed](https://github.com/Fardeen0-0)
 - [Sanjay Kulkarni](https://github.com/sanjaycoder01) — My first open-source contribution!
+- [Antaricksh Dev](https://github.com/mard69)
 - [Faslu Olassery](https://github.com/fasluolassery)
 - [Fathima Manal](https://github.com/FathimaManal)
 - [Arbaz Ferdiansah](https://github.com/ArbazFerdiansah)
