@@ -36,6 +36,7 @@
 - [Peculiar Faremi](https://github.com/Peculiar-Faremi) - So this is my first ever open-source contribution on github, more to come
 -  [Adil](https://github.com/adilmansoori085) - Hi Adil here, this is my first open-source contribution on github
 [Vidyashree G S](https://github.com/Vidyashreegsm) - hi Vidyashree here, this is my first open-source contribution on github, more to come! 
+- [Sneha](https://github.com/sneha-bangera) - hii
 - [Ishwar Harinivas Soma](https://github.com/Ishwar2227) -Hello , this is my second contribution !!
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Karen Brown] - Added my comments
