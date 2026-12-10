@@ -297,6 +297,7 @@ David Dorian
 - [Denis Ergöçmen](https://github.com/Denisergocmen924) You're my first, baby.
 - [Guthal Basumatary](https://github.com/gokubasumatary-web)
 - [BanuSha05](https://github.com/BanuSha05)
+- [Adonai Castro] (https://github.com/adonaaai) - Look mom, your son made his first contribution!
 - [Ankita Tiwari](https://github.com/ankita-code05)
 - [HuskeyXO](https://github.com/HuskeyXO) TRUST
 - [Shaik Subhan Basha ](https://github.com/subhan-bashaa)
