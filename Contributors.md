@@ -141,6 +141,7 @@ Alliance Ngoy Muya
 - [Clément Baudry].(https://github.com/Clement-Baudry)
 - [Gaurav Gupta]  Hello Everyone. This side, Gaurav is here. Let's build something great!
 - [Aditya Gupta](https://github.com/Adityagupta6393) - Hey folks ! I hope you are all doing good . This is my first contribution .
+- [Daniel Rivera](https://github.com/DRivera341) - Testing out the first contribution to Open Source projects repo.
 - [Shashikant Kumar](https://github.com/shashikant2003m) Hi, There
 - [Kritika Aggarwal](https://github.com/kritikaaggarwal05)
 - [ZuzJK](https://github.com/ZuzJK) Jenta sov i den behagelige sengen. Kattunge spiste laks. 
