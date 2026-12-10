@@ -266,6 +266,7 @@ David Dorian
 - [Carmela Bejerano](https://github.com/CBD2806)
 - [Ian NTF](https://github.com/iantf)
 - [SpenStars](https://github.com/spenstars1) - A small step for humanity, but a giant leap for me!
+- [Neha Niphade](https://github.com/Neha-Niphade)
 - [Binacas](https://github.com/Binacas) - My first open-source contribution!
 - [Shailesh Kumar](https://github.com/codeshailesh18)
 - [Diksha Jain](https://github.com/dikshajain07)
