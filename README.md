@@ -226,6 +226,81 @@ Now submit the pull request.
 
 Soon I'll be merging all your changes into the main branch of this project. You will get a notification email once the changes have been merged.
 
+## Common Errors and Fixes
+
+If you encounter an error while following the steps above, check the message and try the corresponding fix.
+
+- **A branch with the same name already exists**
+
+  Switch to the existing branch, or choose a different name:
+
+  ```bash
+  git switch your-branch-name
+  ```
+
+  To create a branch with a different name:
+
+  ```bash
+  git switch -c another-branch-name
+  ```
+
+- **Nothing to commit**
+
+  Make sure you saved your changes to `Contributors.md`. Then check the repository status:
+
+  ```bash
+  git status
+  ```
+
+  If the file is listed as modified, stage it and commit again:
+
+  ```bash
+  git add Contributors.md
+  git commit -m "Add your-name to Contributors list"
+  ```
+
+- **Push rejected because the remote contains changes you don't have**
+
+  Fetch the latest changes and rebase your branch on the remote branch:
+
+  ```bash
+  git pull --rebase origin main
+  git push -u origin your-branch-name
+  ```
+
+  If your repository uses a branch other than `main`, replace `main` with that branch name.
+
+- **The repository URL or remote is incorrect**
+
+  Check your remote URL:
+
+  ```bash
+  git remote -v
+  ```
+
+  If needed, update it to the URL of your fork:
+
+  ```bash
+  git remote set-url origin https://github.com/your-username/first-contributions.git
+  ```
+
+  Replace `your-username` with your GitHub username.
+
+- **Merge or rebase conflict**
+
+  Git will show which files have conflicts. Open those files, resolve the conflict markers, save the changes, and then continue the rebase:
+
+  ```bash
+  git add <file-with-conflict>
+  git rebase --continue
+  ```
+
+  If you want to cancel the rebase and return to the state before it started:
+
+  ```bash
+  git rebase --abort
+  ```
+
 ## Where to go from here?
 
 Congrats! You just completed the standard _fork -> clone -> edit -> pull request_ workflow that you'll often encounter as a contributor!
