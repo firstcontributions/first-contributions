@@ -19,6 +19,7 @@
 - [adam](https://github.com/adamINKA) - Hello World :>
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
+- [Josue Audor](https://github.com/Cronna-soft) - Hola, este es mi primera colaboración en un proyecto Open Source
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 - Glenn-G in the house!!
 [Louis Paul](/github.com/sirPP) Digitalization of systems
