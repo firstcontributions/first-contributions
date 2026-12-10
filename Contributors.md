@@ -9054,6 +9054,7 @@ Kunal Khallar - Learning to contribute :)
 - [Mumathi](https://github.com/Mumathi07)
 - [Hamid Soleimani](https://github.com/hamidsoleimani2022-sudo) - My first open source contribution
 - [Farideh Irankhah](https://github.com/FIrankhah) 🤖 My first open source contribution 🌸
+- [Vishal Mehta] (https://github.com/Vishal4316) - let's move
 - [Arghyadeep Hazra](https://github.com/ArghyadeepHazra) - My First Contribution✌️
 - Mona Pourghanad (Monameta7@gmail.com) - My first open source contribution!
 - [Nikita](https://github.com/Nikita-ist)
@@ -9273,4 +9274,3 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
-- [Vishal Mehta] (https://github.com/Vishal4316) - let's move
