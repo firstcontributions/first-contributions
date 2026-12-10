@@ -570,6 +570,7 @@ jean-francois LHOMME
 - [Nguyen Minh Chien](https://github.com/nguyen-mc0) - First open source contribution!
 -  [Abhijith K S](https://github.com/iabhijithks) - Not my first PR, but wanted to add my name to the contributors' list!
 - This is Rohit starting my open-source contribution from here
+- [James Sun](https://github.com/SpiralPixel) - yoyoyo
 - [Dhanushkumar T](https://github.com/Dhanushkumar0) - my first PR, so excited.
 -  [ShanonZ](https://github.com/shannon333best)
 - [Anurag Dubey](https://github.com/anuragdubey2004) - My open source journey begins now.
