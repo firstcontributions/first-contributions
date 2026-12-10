@@ -1114,6 +1114,7 @@ Arise
 -[Kishore Sirikonda](https://github.com/Kishoresirikonda)------my Second contribution
 -[Kishore Sirikonda](https://github.com/Kishoresirikonda)------my third contribution
 -[bmscomp](https://bmscomp.github.io)
+-[Shanmuga Nadhan](https://github.com/Grewmaker23)
 -[Chaitanya](https://github.com/chaitanya103103/first-contributions) - Hello from Ambajogai...
 -[Azwa32]https://github.com/Azwa32/first-contributions ---Hello everyone---
 -[iamvaibhav37] - Namaskar from Ambajogai!
