@@ -7,6 +7,7 @@
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
+- [Resego](https://github.com/resego-mmolawa-777) - Konichiwagwan
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
