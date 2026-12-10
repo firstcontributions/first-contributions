@@ -5,14 +5,21 @@ However, the question is, why don't we just delete the base branch and checkout 
 
 ## The Command
 
-Its very easy to execute a git reset for branch.
+Its very easy to execute a git reset for branch. First, switch to the base branch, then reset it to the origin branch:
 ```
-git reset <base_branch> <origin_branch>
+git checkout <base_branch>
+git reset --hard <origin_branch>
 ```
 
 An example could be:
 ```
-git reset stage master --hard
+git checkout stage
+git reset --hard master
 ```
-The above command will reset the `stage` branch with `master` and therefore make `stage` exactly same as `master`.
-You must be wondering about why `--hard` flag is used? This is to ignore all the changes which are or will be staged before/after the reset.
+The above commands will reset the `stage` branch with `master` and therefore make `stage` exactly same as `master`.
+You must be wondering about why `--hard` flag is used? This resets both the staging area and the working directory to match `master`, which means any uncommitted changes will be discarded.
+
+If the `stage` branch has already been pushed to a remote, you will also need to force push the reset branch:
+```
+git push --force-with-lease origin stage
+```
