@@ -25,6 +25,7 @@
 - [Gustavo Santos](https://github.com/GustaFocado) - Oi Mundo!
 - Farhan Riaz 
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
+- [Durgesh Kumar](https://github.com/cooldurgeshkumar2007-web)
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Pranav Anbarasan](https://github.com/Pranavanbu28) - First one here, on to more!!
