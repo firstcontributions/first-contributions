@@ -28,6 +28,7 @@
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
 - [Pranav Anbarasan](https://github.com/Pranavanbu28) - First one here, on to more!!
+- [InFlameTr](https://github.com/InFlameTr) - First of many I hope!
 - [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
