@@ -9273,3 +9273,4 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+-[DevClinton] (https://github.com/adclintoncodes) - I guess my grand entry into the world of Open Source! Cheers to upcoming impact. Connect Let's Build Together!
