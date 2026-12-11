@@ -6530,6 +6530,7 @@ Twan Star
 - [Shatanik Chatterjee](https://github.com/ShatanikC/)
 - Yashika Sharma (https://github.com/yashika48)
 - [Zorathe](https://github.com/Zorathe)
+- [yujook](https://github.com/yx-l147)
 - - [Pooja Sri Vanum](https://github.com/poojasrivanum)
 - [Ryan Xue](https://github.com/AresLicy)
 - [Larissa Fernandez](https://github.com/larissafernandez-dev)
