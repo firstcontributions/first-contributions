@@ -66,6 +66,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Francisco Macías](https://github.com/Dodompau)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
+- [Tejas Joisa] (https://github.com/Tejas-1738) - Hello everyone! I'm Tejas and this is my first contribution to open source
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
 - [Yibo Zhao](https://github.com/zyb0618)
 - [Ayush](https://github.com/ItsHardikSoni) - Hey folks, I am Ayush and this is my first contribution!
