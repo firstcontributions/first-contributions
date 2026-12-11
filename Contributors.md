@@ -159,6 +159,7 @@ Alliance Ngoy Muya
 - [Hannan Mudassar](https://github.com/h7ncode) - want to build something useful
 - [atsr](https//github.com/atsr) finally
 - [KarthikVarma19](https://github.com/KarthikVarma19) - System.out.println("Let's Go!, Small Step Every Day");
+- [Krishnakant Sharma](https://github.com/KrishnaKant333) - My first open source contribution. Let's goooo!
 - [Lokesh Khodke](https://github.com/Lokesh0652H)
 - [Christian](https://github.com/ch-block-314) - Hi, this is my first contribution!
 - [Ezekiel Matthew Abana](https://github.com/devFiend)
