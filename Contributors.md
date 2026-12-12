@@ -82,6 +82,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Sachin Deuba](https://github.com/sachindeuba480-lab) - hey folks, i am sachin deuba and this is my first contribu
 Great!!
 - [MOKRANE Amel](https://github.com/Amel2004M) -I like it here
+- [Aditi] (https://github.com/aditi-Saini31) - hello, new world!
 - [Gauri Ojha](https://github.com/gauri212) - Hi, I am Gauri and this is my first contribution
 - [Illegible Smudge](https://github.com/illegible-smudge) Hi, this is my first contribution
 - [Ehsanullah Farhan](https://github.com/ehsanullahfarhan45-cloud)
