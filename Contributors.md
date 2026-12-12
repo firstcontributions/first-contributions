@@ -125,6 +125,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 - [Muhammadyor Avazbekov](https://github.com/mukarit-po) hehe, my first contribution
 - [Susan Jati](https://github.com/jatisusan)
 - [Tudor Lapadat](https://github.com/Ttudy)
+- [Akshat vaiishnav](https://github.com/AKSGIT2025) - looking for great oppurtunities and pretty excited for open source contribution.
 
 - [Timeo Pasquier](https://github.com/Tim3volink)
 - [Kaan Kavak]
