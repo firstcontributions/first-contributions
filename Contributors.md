@@ -1,4 +1,4 @@
-- [Ayush](https://github.com/Aayushkd08)
+- [Ayush](https://github.com/Aayushkd08)- hi i am ayush kumar
 - [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
