@@ -7170,6 +7170,7 @@ Nici30067
 - [Enrique Cala] (https://github.com/ecalar)
 - [Dani Torralba](https://github.com/danitorralba)
 - [fernandoromero-ship-it](https://github.com/fernandoromero-ship-it)
+- [Davi Schelesky](https://github.com/davi-schelesky)
 - [wdnspost](https://github.com/wdnspost)
 - [Abdelrahman Yehia](https://github.com/AbdelrahmanYehiaGharib23)
 - [almaghariz](https://github.com/almaghariz)
