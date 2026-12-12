@@ -30,6 +30,7 @@
 - [Pranav Anbarasan](https://github.com/Pranavanbu28) - First one here, on to more!!
 - [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
+- [Ansh Gupta](https://github.com/anshg25067-creator) - Hi, this is my first contribution.
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
 - [Aditya Prakash](https://github.com/aditya2806406) - Hi, this is my first open-source contribution!
