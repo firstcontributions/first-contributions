@@ -888,6 +888,7 @@ i-[Adeia](https://github.com/AdeiaSaif/)
 -shivam (github.com/shivm44)
 -[Silas](https://github.com/Silas-gha) "First Contribution kinda nervous"
 altamash7014
+-[loyiso](http://github.com/loyisoqubuta-oss) " first time doing this "
 [Abdul Haq](https://github.com/Haque-98)
 -[bhanu](https://github.com/samudralabhanuteja65-ctrl)"This is my first open souece contribution"
 [Yash]will become great
