@@ -6793,6 +6793,7 @@ bhumika
 - [Azeen Ehsan](https://github.com/azeenehsan09-afk)
 - [Asomoh18](https://github.com/Asomoh18/)
 - [Praneeth Sai](https://github.com/PraneethSai1810)
+- [Pawan Shrivas](https://github.com/pawanshrivas7)
 - [victorrobertopiovesan-ui](https://github.com/victorrobertopiovesan-ui)
 - [Long Le] (https://github.com/longle7)
 - [Kavinsharvesh](https://github.com/kavinsharvesh)
