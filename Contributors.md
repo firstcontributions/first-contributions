@@ -1,6 +1,7 @@
 - [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
+- [Kishan Vardhan](https://github.com/dalabrondog)-first contribution
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
