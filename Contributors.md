@@ -4598,6 +4598,7 @@ andrewcodess
 - [EGBO NNAEMEKA CYPRIAN](https://github.com/chiefEGBO)
 - [ETAModder](https://github.com/ETAModder)
 - [Edepoir](https://github.com/Edepoir)
+- [Barath Krishnamurthi](https://github.com/barath-krishnamurthi-s) - My first open-source contribution!
 - [Edgar Mireles](https://github.com/edgarmb14)
 - [Eesha Bhargava](https://github.com/eesha05)
 - [Anurag Deol](https://github.com/anuragDeol)
