@@ -716,6 +716,7 @@ Aditya Oraon
 - [Flexxy-07] - [https://github.com/flexxy-07] - First Contribution to OS.
 - [Aayush Kumar Singh] - New lines to be added
 - [Alex Cochrane] (https://github.com/shell0shock) - "first contribution"
+   [Sonika] (https://github.com/Sonika1510)-"first Contribution"
 - [pravin k] (https://github.com/pravinkumbhar) - "Contribution"
 - [sayan kabiraj] - this is first contribution
 - [Atticus Beard](https://github.com/Atticus-Beard)
