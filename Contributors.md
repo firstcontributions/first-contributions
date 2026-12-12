@@ -4592,6 +4592,7 @@ andrewcodess
 - [Dzmitry Mukhin](https://github.com/divmone)
 - [EAyinomba](https://github.com/Jxt-Eli)
 - [EB](https://github.com/boranj)
+- [Ertuğrul Kurt](https://github.com/ertugrulkrtofficiall-ai)
 - [Eddie L.](https://github.com/eddielin978)
 - [Eddie Fernandez]
 - [Esther-ww](https://github.com/Esther-ww)
