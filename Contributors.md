@@ -9273,3 +9273,4 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+- [genesis0614](https://github.com/genesis0614) - Hi! GitHub community! I want to work in DevOps, and This is my first PR! :D ty!
