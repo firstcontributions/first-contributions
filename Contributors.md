@@ -9261,6 +9261,7 @@ hi yogi was hear.
 - [gagann1] - build to scale
 - [aaryann](https://github.com/rnnoob) - My first open source contribution!
 - [yashverma-cyber](https://github.com/yashverma-cyber) - Starting of a new Journey in OSC!
+- [Dyaneshwar](https://github.com/dyani368) - My first open-source contribution :0
 [Om Mehta](https://github.com/omji48)
 - [Lee](https://github.com/naranguia11) - My first contribution!
 -  [K.Harshitha](https://github.com/HARSHITHA579-pixel) - My first contribution! Curious and excited to surf into Ai tech world !!
