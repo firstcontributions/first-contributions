@@ -4774,7 +4774,7 @@ andrewcodess
 - [luckwan43](https://github.com/luckwan43)
 - [Hatef kHORRASHAHI](https://github.com/hatefinfo)
 - [Heidy Gallardo](https://github.com/heidygallardo)
-- [Nikhil Upadhyay](https://github.com/nikhilupadhyay-one-by-one) - My first open-source contribution!
+- [Nikhil Upadhyay](https://github.com/nikhilupadhyay-one-by-one)
 - [Henrique](https://github.com/roberto0906)
 - [Herald Fortunato](https://github.com/Fortunato-Herald)
 - [AmadeyM111](https://github.com/AmadeyM111)
