@@ -216,6 +216,7 @@ David Dorian
 - [Sai Gajmal](https://github.com/Sai-0101)-My first open source contribution
 - [vikas] (https://github.com/VikasVeluvolu/first-contributions.git)
 - [wongdhesoo3](https://github.com/wongdhesoo3)
+- [tometo12] (https://github.com/tometo12) - My first open source contribution! :D
 - [blackeyed]Happy to contribute
 - [Anoop Kumar Singh](https://github.com/Anoopsingh023) - My first open-source contribution.
 - [Jateen1234](https://github.com/Jateen1234)
