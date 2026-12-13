@@ -208,6 +208,7 @@ Alliance Ngoy Muya
 David Dorian
 - [Abhay Raut](https://github.com/Abhaii11) - My first open source contribution! box
 - [Chiranjith SV](https://github.com/ChiranjithSV) - My first open-source contribution!
+- [Ritik Kumar Singh](https://github.com/ritiktig) - My first open source contribution.Hope for Best
 [Prince Kumar](https://github.com/princeizhere) - My first open-source contribution.
 - [Kapil Poddar](https://github.com/XxkapilxX)
 - [Jamel Edine Mrad](https://github.com/Zamoula) - sorry i'm late , i got lost in the path of life ^_^
