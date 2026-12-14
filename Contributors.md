@@ -61,6 +61,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
+- [Tobias](https://github.com/tobias-reinhard)
 - [Spandana Ponna](https://github.com/Spandanaponna)
 - [Parinita](https://github.com/parinita1005)
 - [Francisco Macías](https://github.com/Dodompau)
