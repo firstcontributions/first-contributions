@@ -1976,6 +1976,7 @@ vijyot silare
 - [nikhil singh](https://github.com/nikhilnirwan97)
 - [sabarees](https://github.com/sabarees19)
 - [TaeHo Lee](https://github.com/anton061311)
+- [Charvi](https://github.com/Charvi274)
 - [Justin Meier](https://github.com/jpm435)
 - [Max Meijer](https://github.com/MaxMeijer-beep)
 - [İbrahim Alp Ulas](https://github.com/Ibrahim-Ulas)
