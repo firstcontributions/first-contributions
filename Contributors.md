@@ -4498,6 +4498,7 @@ ooo
 - [Deepa Choudhary](https://github.com/Deepachoudhary24)
 - [Deepak Saini](https://github.com/deepaksaini7344-web)
 - [Deepanshu Singh](https://github.com/deep-xu)
+- [Salar Amini](https://github.com/salaraminii) - My first open source contribution
 - [Deepika](https://github.com/deepikagithub-07)
 - [Deepsikha Dash](https://github.com/deepsikha-dash)
 - [Joyel Dsouza](https://github.com/Joyel15)
