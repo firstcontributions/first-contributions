@@ -206,7 +206,7 @@ Alliance Ngoy Muya
 - [tizidelbi](https://github.com/tizianodelbianco)
 - [Trisha Khajuria](https://github.com/ohathena)
 David Dorian
-- Liana
+- Liana m
 - [Abhay Raut](https://github.com/Abhaii11) - My first open source contribution! box
 - [Chiranjith SV](https://github.com/ChiranjithSV) - My first open-source contribution!
 [Prince Kumar](https://github.com/princeizhere) - My first open-source contribution.
