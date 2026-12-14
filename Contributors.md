@@ -132,6 +132,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 - [Shahar Asher](https://github.com/ShaharAshe)
 - [Aayushma Bhandari](https://github.com/aayushmab717-del)
 - [Sandeep Kalathoki](https://github.com/Seshmania) 
+- [Rohit R]([Link](http://github.com/Rohitrajashekhar22)) Hello guys.. Nice to meet you'all!! 
 - [Sai Ganesh](https://github.com/gitdevelopers007) - Building, learning, and contributing to open source, one step at a time!
 Alliance Ngoy Muya
 - This will be my first open source contribution, such a great guide! YAAAAAAAAAAAAAAAAYYYYYYYYYYYYYYYYY!!!!!!!!!!!!l
@@ -139,6 +140,7 @@ Alliance Ngoy Muya
 - [Álvaro Hernández](https://github.com/WeelJak)-first contribution, hooray!
 - [Nishanth reddy].(https://github.com/nishanthreddy-23)-
 - [Clément Baudry].(https://github.com/Clement-Baudry)
+
 - [Gaurav Gupta]  Hello Everyone. This side, Gaurav is here. Let's build something great!
 - [Aditya Gupta](https://github.com/Adityagupta6393) - Hey folks ! I hope you are all doing good . This is my first contribution .
 - [Shashikant Kumar](https://github.com/shashikant2003m) Hi, There
