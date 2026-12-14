@@ -2139,6 +2139,7 @@ vijyot silare
 - Steven Churchill (https://github.com/StevenChurchill671) Hey everyone.
 - [Sagnik Saha](https://github.com/Sagnik143)
 - Julia Nogueira
+- [GabrielTBattisti] (https://https://github.com/GabrielTBattisti) - Minha primeira contribuição, porém não a ultima skskks
 - [Utkarsh Arya](https://github.com/Utkarsh3725)
 - [Adarsh Singh](https://github.com/adarshsingh2109)
 - [Rafael Pioto](https://github.com/piotogomes)
@@ -9273,3 +9274,4 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+
