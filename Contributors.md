@@ -474,6 +474,7 @@ kyle-xa
 - Arun!
 - tortik karamel
 - Milo
+- Joaquim
 - [mishtiiikrishnaa](https://github.com/mishtiiikrishnaa) – overstimulated & undercaffeinated!
 - Carlos Buque
 - Sanchit Sharma
