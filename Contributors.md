@@ -106,7 +106,7 @@ Great!!
 - [Arya Shah](https://github.com/shahmanager)
 - [Arpit Gaurav Rath](https://github.com/AGR-0311)-My first contribution
 Juan Cordoba
-- [Pau Morillas Huerta](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
+- [Pau Morillas Huerta](https://github.com/PauMorillas) - Hello, this is my first open-source contribution!
 Hey, I'm Pau and this is my first open-source contribution!!
 - [Aditya](https://github.com/adityadwialfiant1595-commits)
 - [Bhumika pandey] (https://github.com/Bhumikapandey67)
