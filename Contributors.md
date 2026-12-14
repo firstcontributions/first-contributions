@@ -4864,6 +4864,7 @@ andrewcodess
 - [James M](https://github.com/jdm3981)
 - [Shaunish Sharma](https://github.com/Shaunish123)
 - [Janobourian](https://github.com/janobourian)
+- [Ryan Murray](https://github.com/rmurray-461)
 - [Aryan Navin](https://github.com/aryann4)
 - [Adnaan Osman](https://github.com/Adnaan-Osman)
 - [JanosNagy](https://github.com/JaniITmer)
