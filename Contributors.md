@@ -316,6 +316,7 @@ David Dorian
 - [Tomas Tesfay](https://github.com/TomasTesfay)
 - [Leila Noori](https://github.com/l2nouri)
 - [Rashi Arora](https://github.com/Rashi-4)
+- [Suhail Aliyu Said](https://github.com/Suhailll47) - Alhamdulillah, this is my first contribution
 - [Himesh Thakur](https://github.com/himesh-07/first-contributions) - my first contribution 🔗
 - [Kenna Getachew](https://github.com/kennaget)
 - [JuanMiguel02](https://github.com/JuanMiguel02) - i'm a leech i'm a leech i'm a leech i'm a leech i'm a leech 
