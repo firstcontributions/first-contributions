@@ -187,6 +187,7 @@ Alliance Ngoy Muya
 - [Ezra Magagane](https://github.com/kingezra02 ) Hello, on a road to being an AI Engineer
 - [shaurya_saxena](https://github.com/saxenashaurya17-dotcom )my first contribution
 - [Tanay Agarwal] (https://github.com/TanayAg53)- Hi, This Is My First Contribution!!
+- [Neha Rathi] (https://github.com/RathiNeha24) - Hey! This is my first contribution.
 - [Vaibhav Shivam](https://github.com/Vaibhav-Shivam) - My first contribution!
 - [Abhinaba Das](https://github.com/abhinaba75) - Hi, there connect me at https://e075.com 👀
 - [Bibek Roy](https://github.com/bibekbrg)
