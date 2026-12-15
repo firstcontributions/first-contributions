@@ -180,7 +180,7 @@ Now commit those changes using the `git commit` command:
 git commit -m "Add your-name to Contributors list"
 ```
 
-replacing `your-name` with your name.
+replacing `saumil` with your name.
 
 ## Push changes to GitHub
 
