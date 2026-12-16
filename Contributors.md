@@ -111,6 +111,7 @@ Juan Cordoba
 - [Pragya Solanki](https://github.com/solankipragya128)
 - [Yahya Hasan] (https://github.com/MicrosoftvsApple) - My first contribution. Hoping to do many more :)
 - [Aung Khine](https://github.com/aungkhineh)
+- [Omkar Jadhao](https://github.com/omkar628)
 - [Diya Rojasara](https://github.com/Diya-Rojasara)
 - [Mahya Abbaszadeh](https://github.com/mahyaabbaszadeh)
 - [Odulapalli Hitesh](https://github.com/odulapalli1414)
