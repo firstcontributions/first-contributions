@@ -885,6 +885,7 @@ CXvxcvcxvcxv
 -[Rudraksh Agarwal](https://github.com/rudrakshagarwal4200-ai)
 i-[Adeia](https://github.com/AdeiaSaif/)
 -[laxmiram](https://github.com/balukota9494-sudo)
+- [Laxmipriya Mishra](https://github.com/Laxmipriya-coder)
 -shivam (github.com/shivm44)
 -[Silas](https://github.com/Silas-gha) "First Contribution kinda nervous"
 altamash7014
