@@ -1890,6 +1890,7 @@ https://github.com/Decoded-Visuals/first-contributions.git
 - [Yang Lu](https://github.com/yanglucisco) I am yanglucisco
 - [Venkata Sri Sai Surya Mandava](https://github.com/VenkataSriSaiSuryaMandava)
 - [Anand Kumar]
+- [Micheal Lungu](https://github.com/micheallungu)
 github.com/zeeshan2266
 - [Baoxing Lu](https://github.com/lubaoxing3-alt)
 - [Gibran Castillo](https://github.com/gibrancastillo)
