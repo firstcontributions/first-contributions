@@ -349,6 +349,7 @@ dudpatil07 i am so happy for my first contribution
 - [Myzen](https://github.com/yassquirie)
 - [Lithika](https://github.com/lithi0804-byte) - Open Source Developer
 - [Lithika Sri](https://github.com/lithi0804-byte) - Contributing to open source projects
+Getting started to open source contributions
 - [Khrus Vaghasia](https://github.com/Khrusk) - Getting started to open source contributions
 - [Lithika](https://github.com/lithi0804-byte) - Python, C, SQL Enthusiast
 - [Lithika Sri](https://github.com/lithi0804-byte) - B.Tech Student & Open Source Contributor
