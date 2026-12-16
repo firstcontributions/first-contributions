@@ -98,6 +98,7 @@ Great!!
 - [Padam Bhandari](https://github.com/Padam Bhandari)
 - [Samar-2303](https://github.com/Samar-2303)
 - [asradadashi810-bit](https://github.com/asradadashi810-bit)
+- [Deep Aditya](https://github.com/adityadeep119-spec)
 - [Ved_aryan](https://github.com/vedaryan-28fx/StudentApp.git)
 - [basant_khadka](https://github.com/basantkhadka103-ship-it/first-contributions)
 - [kris patel](https://github.com/patel-kris)- hi i am kris from zenith and  this is my first contribution.
