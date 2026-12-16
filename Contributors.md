@@ -9268,8 +9268,10 @@ hi yogi was hear.
 - [Ty Hecht](https://github.com/Tyler-Hector) - Hector was here!!
 - [Igwechima Grace Chiamaka](https://github.com/Amazing-pen-cyb) - first open source contribution.
 - [Shubh](https://github.com/shsharma-work) - Let's build together!
+[Rima](https://github.com/Rima200512)
 - [gangotri wani]
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+
