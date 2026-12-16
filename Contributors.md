@@ -576,6 +576,7 @@ jean-francois LHOMME
 -[VachanShetty](https://github.com/vachan-max)-My open source contribution
 - [Mohd Khatab](https://github.com/mohdkhatab) - This is my first open source contribution!
 - [Abhiram Kosuru](https://github.com/abhiram274) - Be kind, Curious, Explore.
+- [kavya Tanigadapa](https://github.com/kavyatanigadapa) - Happy to contribute
 - [solace](https://github.com/thomas-delro) - first time 
 - [Hemanth Kumar] - First Contrib!
 - [Tiago](https://github.com/tiagonleal) - Just testing!
