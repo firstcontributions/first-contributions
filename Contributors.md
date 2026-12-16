@@ -9272,4 +9272,5 @@ hi yogi was hear.
 - [Jhon Emerson Calua Teran](https://github.com/emerson940) -making my first contribution
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
+- [Silly](https://github.com/sillyisafk) - ahh!! this silly world t-t, btw first open-source-contri -> 16 Dec 2026 -> Yeeeyaaayyyy 
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
