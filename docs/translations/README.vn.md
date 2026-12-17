@@ -6,15 +6,15 @@
 
 Lần đầu tiên bạn làm điều gì đó có thể gặp nhiều trở ngại. Đặc biệt khi bạn đang cộng tác, sai lầm là điều rất khó tránh khỏi. 
 
-Việc đọc hướng dẫn có tác dụng, nhưng có gì tốt hơn là thực sự đóng góp trong môi trường thực tiễn? Dự án này là nhằm mục đích cung cấp sự hướng dẫn và đơn giản hóa cách thức những người mới tham gia đóng góp. Nếu bạn mong muốn thực hiện việc đóng góp đầu tiên của mình, chỉ cần làm theo các bước đơn giản bên dưới.
+Việc đọc hướng dẫn có tác dụng, nhưng có gì tốt hơn là thực sự đóng góp trong môi trường thực tiễn? Mục đích của dự án này là nhằm hướng dẫn và đơn giản hóa các cách để những người mới tham gia có thể đóng góp. Nếu bạn muốn thực hiện việc đóng góp đầu tiên của mình, chỉ cần làm theo các bước đơn giản bên dưới.
 
-#### *Nếu bạn không thoải mái khi làm việc với dòng lệnh, [đây là các hướng dẫn sử dụng các công cụ có giao diện đồ họa (GUI).]( #Hướng-dẫn-sử-dụng-các-công-cụ-khác )*
+#### *Nếu bạn không quen làm việc với các dòng lệnh, [đây là hướng dẫn sử dụng các công cụ có giao diện đồ họa (GUI).]( #Hướng-dẫn-sử-dụng-các-công-cụ-khác )*
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/fork.png" alt="Rẽ nhánh kho lưu trữ" />
 
-Nếu bạn không có git trên máy tính của bạn, [cài đặt git](https://help.github.com/articles/set-up-git/).
+Nếu bạn không có git trên máy tính của bạn, [cài đặt git tại đây](https://help.github.com/articles/set-up-git/).
 
-## Rẽ nhánh kho lưu trữ (Fork)
+## Rẽ nhánh kho lưu trữ (fork)
 
 Rẽ nhánh kho lưu trữ mã nguồn (repository) này bằng cách nhấn vào nút `Fork` trên đầu trang này. Một bản sao kho lưu trữ này sẽ được tạo ra trong tài khoản của bạn.
 
@@ -22,14 +22,14 @@ Rẽ nhánh kho lưu trữ mã nguồn (repository) này bằng cách nhấn và
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/clone.png" alt="Tạo bản lưu nội bộ của kho lưu trữ" />
 
-Bây giờ, hãy sao chép, tạo bản lưu nội bộ của kho lưu trữ này vào máy của bạn. Để thực hiện thao tác này, truy xuất vào tài khoản GitHub của bạn, mở kho lưu trữ đã tạo nhánh rồi nhấn vào nút `Code`, và sau đó nhấn vào biểu tượng *copy to clipboard*
+Bây giờ, hãy sao chép, tạo bản lưu nội bộ của kho lưu trữ này vào máy của bạn. Để thực hiện thao tác này, truy xuất vào tài khoản GitHub của bạn, mở kho lưu trữ đã tạo nhánh rồi nhấn vào nút `Code`, và sau đó nhấn vào biểu tượng *copy to clipboard*.
 
 Mở một cửa sổ terminal và chạy lệnh git sau đây:
 
 ```bash
 git clone "url bạn vừa sao chép"
 ```
-Trong đó `"url bạn vừa sao chép"` (không có dấu ngoặc kép) là url dẫn vào kho lưu trữ mà bạn đã tạo ra trong tài khoản của bạn). Xem các bước trước đó để có được url.
+Trong đó `"url bạn vừa sao chép"` (không có dấu ngoặc kép) là url dẫn vào kho lưu trữ mà bạn đã tạo ra trong tài khoản của bạn. Xem các bước trước đó để có được url.
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/copy-to-clipboard.png" alt="sao chép URL vào clipboard" />
 
@@ -37,7 +37,7 @@ Ví dụ:
 ```bash
 git clone https://github.com/tên-bạn/first-contributions.git
 ```
-Trong đó `tên-bạn` là tên người dùng (username) tài khoản GitHub của bạn. Ở đây bạn đang sao chép nội dung của kho mã nguồn "first-contributions" trên GitHub vào máy tính của bạn
+Trong đó `tên-bạn` là tên người dùng (username) tài khoản GitHub của bạn. Ở đây bạn đang sao chép nội dung của kho mã nguồn "first-contributions" trên GitHub vào máy tính của bạn.
 
 ## Tạo nhánh (branch)
 
