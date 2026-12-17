@@ -1131,6 +1131,7 @@ Im Fabio Uvinha
 - [Kaustubh](https://github.com/KaustubhChattar)
 -[Ajay Kumar](https://github.com/AjRana09/first-contributions-demo)
 -[Mohammed Zain Ateeq](https://github.com/instinctone7/first-contributions)
+-[SHEJIN M](https://github.com/SHEJIN08)- My first open source contribution!
 -[Abdishakur](https://github.com/abdishakur700/first-contributions.git)
 -[Praveen gandikota](https://github.com/PraveenGandikota/first-contributions)
 - [Slfgm-z](https://github.com/Slfgm-z)
