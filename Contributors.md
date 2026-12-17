@@ -8603,8 +8603,7 @@ https://github.com/divyagunda0717/first-contributions.git-[divya]
 
 - [Sakib Raza](https://github.com/sakibraza-dev) — My first contribution
 - [Abhinav-Pathak](https://github.com/abhinavkumarpathak1-coder) - my first contribution,many more to come.
-https://github.com/Bonnie-rs/first-contributions/edit/add-Bonnie-rs/Contributors.md
-
+- [Bonnie](https://github.com/Bonnie-rs)
 - [xdsky](https://github.com/xdsky)
 - [Samiullah Yousufi](https://github.com/Samiullah-deve)
 - [Mayank Jaglan](http://github.com/mayank5-cmd)
