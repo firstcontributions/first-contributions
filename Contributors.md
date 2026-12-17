@@ -9226,7 +9226,7 @@ Ajay
 - XavierRicard - Lets gooo
 - [Tanmay Nikhare]( https://github.com/tanmaynikhare45)-  ohh yes this is my first commit letsss goo...!
 - [Ricardo Perez Hernandez](https://github.com/ricardoperez1-netizen)
-
+- [Douglas Lopez Mena](https://github.com/DouglasPapu) - This is my first contribution, i'm happy!
 - [Sumit Kumar](https://github.com/sumitknic2006-wq) - Hi, I'm Sumit. This is my first open-source contribution!
 
 - [EduForgeLabs](https://github.com/EduForgeLabs) - Contributing to open source.
@@ -9273,3 +9273,4 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+
