@@ -9624,3 +9624,4 @@ Study Things to Acquire Knowledge.
 - [Muhammad Faizan](https://github.com/mfaizanminhas20-prog)
 - [Allen Bersho](https://github.com/allenbersho) - First open source contribution!! HI GITHUB i have officially landed here!! 
 - [Palak Ahuja] - Hi
+- [reidctl] (https://github.com/reidctl) - Learning the ropes!
