@@ -9874,3 +9874,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Xavi RDC](https://github.com/javi-reyes) - Hello, I am Xavi and this is my firts contribution here.
 - [Nikhil Upadhyay](https://github.com/nikhilupadhyay-one-by-one)
 - [Ritik Kumar Singh](https://github.com/ritiktig) - My first open source contribution.Hope for Best
+- [gold-kaur](https://github.com/gold-kaur) - My first open source contribution!
