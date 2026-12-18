@@ -9857,3 +9857,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Divyanshu Juneja](https://github.com/divyanshujuneja19-dotcom) - Hi, this is my first open-source contribution!
 - [Pihu Ojha](https://github.com/YOUR-USERNAME)
 - [Kishan Vardhan](https://github.com/dalabrondog)-first contribution
+- [Mayank Verma](https://github.com/mayankver008) -This is my first contribution and my first step in this field.
