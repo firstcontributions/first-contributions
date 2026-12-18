@@ -9932,3 +9932,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - Liana m
 - [Marco De Vincentiis](https://github.com/Marco-MDV) - Hi, this is my first open-source contribution!
 - [ConstFoL] (https://github.com/C0nstFoL) - 欢迎来到开源世界！
+- [HungryTiger](https://github.com/HungryTiger4312)
