@@ -9655,3 +9655,4 @@ Study Things to Acquire Knowledge.
 - [Shrikant Desai](https://github.com/Shrikant-Desai) - Hey folks ! I hope you are all doing good . This is my first contribution .
 - [compu-TEE](https://github.com/compu-TEE) - hello wrold!
 - [xIFenris Andy]- Hi, this is my first open-source contribution! Have a great Time!
+- [Rohit Tanger](https://github.com/Rohit-tanger)
