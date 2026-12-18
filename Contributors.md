@@ -9310,3 +9310,4 @@ Dmytro Petruniw
 - [Laith ](https://github.com/Abush1hada)
 - [Ahmad Bilal](https://github.com/AhmadBilalDSA)
 - [Allyson Maristela](https://github.com/ashthecat610)
+- [Samuel Chacon](https://github.com/SamuelCh25)
