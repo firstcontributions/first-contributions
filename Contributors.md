@@ -9541,3 +9541,4 @@ aaaaa
 - [Izrick](https://github.com/izrick) - Hello! A contribution from a professional 3D modeler. 
 Asiri Abayakoon - MeRpHiE
 - [Anshika Jain](https://github.com/anshikajain19) - hey there!!
+- [Juttu Thirupathi](https://github.com/Thirupathi-830) - My first contribution.
