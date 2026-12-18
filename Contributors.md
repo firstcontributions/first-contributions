@@ -9930,3 +9930,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - Joaquim
 - [Tobias](https://github.com/tobias-reinhard)
 - Liana m
+- [Marco De Vincentiis](https://github.com/Marco-MDV) - Hi, this is my first open-source contribution!
