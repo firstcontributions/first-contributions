@@ -9589,3 +9589,4 @@ Study Things to Acquire Knowledge.
 - [Shivam Parmar](https://github.com/shivamparmar007)
 -[Anvitha Rao] (https://github.com/Anvitha-Rao-1) - Hello open source!
 - [Sagar Mandal](https://github.com/sagar88826)
+- Kanchan Uikey[@kanchan06309](https://github.com/kanchan06309) - Hi, this is my first open-source contribution!
