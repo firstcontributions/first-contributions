@@ -9838,3 +9838,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Akshat vaiishnav](https://github.com/AKSGIT2025) - looking for great oppurtunities and pretty excited for open source contribution.
 - [Hatice Kübra Çalışkan](https://github.com/haticeekubraa)
 - [Calvin Konyana](https://github.com/Calvin-Reinc)
+- [Shreyan Gopinathan](https://github.com/stickero-07)- Hello Open source!!
