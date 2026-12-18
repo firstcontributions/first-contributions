@@ -9683,3 +9683,5 @@ hii this is tanu!!
 -[Janvi] (https://github.com/janvitagadiya) - Hi!this is my first open-source contribution!
 - [Alston Liow](https://github.com/alstonliow) - My first open-source contribution! Fighting ！
 - [Adya Kumari](https://github.com/by-adya)
+- [Joshitha](https://github.com/Joshitha-123-spec) - This is my first open-source contribution!
+small contribution towards my lerning
