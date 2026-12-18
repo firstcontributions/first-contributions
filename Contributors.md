@@ -9656,3 +9656,4 @@ Study Things to Acquire Knowledge.
 - [compu-TEE](https://github.com/compu-TEE) - hello wrold!
 - [xIFenris Andy]- Hi, this is my first open-source contribution! Have a great Time!
 - [Rohit Tanger](https://github.com/Rohit-tanger)
+- [Alexxfromgit](https://github.com/Alexxfromgit) - Hello everyone!
