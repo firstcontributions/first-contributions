@@ -9976,3 +9976,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [Anant Jindal 2] (https://github.com/anantjindaltsdps-lang!) - Making contribution in real world for first time.
 - [Kostiantyn Zhmaka](https://github.com/vi0810)
 - [Hunt Zhang](https://huntzhang.com) - does life ever give you lemons?
+- [Khan Mehtab Alam](https://github.com/khanmehtab276) - Hello, this is my first open-source contribution!
