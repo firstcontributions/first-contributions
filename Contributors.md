@@ -9936,3 +9936,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [Dong Chunming](https://github.com/dongchunming1314)
 - [Martins-Fred](https://github.com/Martins-Fred)
 -[Alejandra] Hi Ale from Costa Rica.
+- [Kolli Sanyasi Rao](https://github.com/kolliSanyasirao) - My first open source contribution!
