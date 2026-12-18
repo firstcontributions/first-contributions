@@ -9528,3 +9528,4 @@ aaaaa
   [Yashraj](https://github.com/ShivamNotfound) - Hello, have a good day!
 - [Meg Alarcon](https://github.com/miguella5230) - Hello! First contribution! Many more to come!
 - Kaushal (https://github.com/kshlsharma46) - First contribution
+  [mainicom](https://github.com/mainicom) minha primeira contribuição, boa sorte e que deus abençõe todos daqui
