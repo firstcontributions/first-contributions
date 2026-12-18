@@ -9598,3 +9598,4 @@ Study Things to Acquire Knowledge.
 - [Sarvesh Tiwari](https://github.com/sarveshh31) - First Contribution!
 - [Sakthi S](https://github.com/sakthi192007)
 -[Surajit]-First contribution
+- [Tejasyaa](https://github.com) - Hi!
