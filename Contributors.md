@@ -9972,3 +9972,5 @@ Hey, I'm Pau and this is my first open-source contribution!!
 [Ajmera Ashrith](https://github.com/Ashrith04c) - Hello! 
 - [Lovepreet Singh] (https://github.com/itslovepreet1212-stack) - first opensource contribution on tue 15 dec 2026
 - [sri](https://github.com/quanzsri1)
+- [Anant Jindal] (https://github.com/anantjindaltsdps-lang!) - Making contribution in real world for first time.
+- [Anant Jindal 2] (https://github.com/anantjindaltsdps-lang!) - Making contribution in real world for first time.
