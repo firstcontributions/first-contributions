@@ -9590,3 +9590,4 @@ Study Things to Acquire Knowledge.
 -[Anvitha Rao] (https://github.com/Anvitha-Rao-1) - Hello open source!
 - [Sagar Mandal](https://github.com/sagar88826)
 - Kanchan Uikey[@kanchan06309](https://github.com/kanchan06309) - Hi, this is my first open-source contribution!
+ - [Fernando Alonzo Ramirez Gutierrez](https://github.com/efrabajiosur-gif)
