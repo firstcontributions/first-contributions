@@ -9785,3 +9785,4 @@ Brad Nye
 - [Neha Niphade](https://github.com/Neha-Niphade)
 - [Josue Audor](https://github.com/Cronna-soft) - Hola, este es mi primera colaboración en un proyecto Open Source
 [Dan T](https://github.com/DanThurlbeck) 
+- [Durgesh Kumar](https://github.com/cooldurgeshkumar2007-web)
