@@ -9460,3 +9460,5 @@ Lakshay Kumar
 -[devv12](https://github.com/devv12-hub) -This is my first open source contribution i am Gujarati gang
 - [Shota Sotiris Oniani](https://shotaoniani.ge) - Check out my website ;
 - [ Sparsh ] This is my first contribution
+- [ No One ] - This is No ones first step to learning open source.
+- [ Aman ] - This is my first step to learning open source.
