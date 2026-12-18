@@ -9796,3 +9796,4 @@ Brad Nye
 - [Bhavesh Vadnere](https://github.com/BhaveshVadnere2365) - Hello! This is my first open-source contribution!
 - [Regan Jesuraju](https://github.com/ItzMeBeasT) - My first open-source contribution! Excited to begin my journey.
 - [Kaushik Ram](https://github.com/Crabrave-234) - Hi, this is my first open source contribution!
+- [Harshita](https://github.com/harshita-exe) - starting my journey!
