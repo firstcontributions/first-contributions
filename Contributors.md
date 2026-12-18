@@ -9872,3 +9872,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Oluwatobi Obafemi](https://github.com/ICARUSTUDIO) - My first open source contribution!
 - [krishna Siddardha](https://github.com/Krishna-SiddardhaA)
 - [Xavi RDC](https://github.com/javi-reyes) - Hello, I am Xavi and this is my firts contribution here.
+- [Nikhil Upadhyay](https://github.com/nikhilupadhyay-one-by-one)
