@@ -9522,3 +9522,4 @@ aaaaa
 - [Mavuri Vinay Kumar Reddy](https://github.com/MavuriVinayKumarReddy) - My First Contribution
 - [pyb](https://github.com/yubin0714) - Hello!
 - [Abdul Rehman](https://github.com/C0ding-Craze) - Stepping into the world of open source with my first contribution!
+- [Julian Dorado](https://github.com/jdpdev8) - Hola, first contribution ever!
