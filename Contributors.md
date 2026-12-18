@@ -10009,3 +10009,4 @@ Getting started to open source contributions
 - [purrrotocol](https://github.com/purrrotocol)
 - [Omkar Jadhao](https://github.com/omkar628)
 - [gurjarutkarsh](https://github.com/gurjarutkarsh) - Namaste!
+- [Snehlata](https://github.com/Snehlata1111) - Open-source contribution!
