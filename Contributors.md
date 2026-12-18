@@ -1125,6 +1125,7 @@ Arise
 -[Sampreeti Ghosh](https://github.com/sampreetialive/first-contributions.git)- My first contribution to the open source world
 -[jahnavi murari](https://github.com/jahnavimurari/first-contributions)
 Im in rajam
+am shruti
 I'm Deepika K("https://github.com/deepika19-byte")
 -[Saanvi Jonnalagadda](https://github.com/saanvi-jy6318)
 Im Fabio Uvinha
@@ -9885,7 +9886,7 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | ðŸŽ‰ "My first step into open source, but definitely not my last!"
-- [Marcos Jesús Ríos Durán](https://github.com/Marcos-Jesus-Rios-Duran)
+- [Marcos Jesï¿½s Rï¿½os Durï¿½n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
