@@ -9399,3 +9399,5 @@ Lakshay Kumar
 -[raghu]-Added raghus name in  contribution.md
 -[Narru Dinesh Kumar]-Added my name in Contribution.md
 - [Praveen ] {https://github.com/praveengandikota/first-contributions}
+- [kalyan](https://github.com/kalyan08-hub)"this is my first project"
+- [aariz](https://github.com/khanaarizkhan008-spec)" check my projects and this is my 3rd contribution na na na na naa"
