@@ -9538,3 +9538,4 @@ aaaaa
 -- [Roshini](https://github.com/Roshini23-R)
 - [Agniv Kar](https://github.com/Dotcom37) - Agniv here, my first open source contribution
 [Jay] - hello
+- [Izrick](https://github.com/izrick) - Hello! A contribution from a professional 3D modeler. 
