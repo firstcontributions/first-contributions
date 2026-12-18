@@ -9952,3 +9952,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [M Hisham](https://github.com/hishamsal)
 - [Repkironca](https://github.com/Repkironca) - I have something I'd like to say - Lizard. Lizard. Lizard
 - [Aditya Anand](https://github.com/adityyanand)
+- [Arpita Ghatge](https://github.com/arpitaghatge28-collab) - India
