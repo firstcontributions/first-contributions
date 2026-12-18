@@ -9828,3 +9828,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Yeigal](https://github.com/Yeigal1345) - this my first contribution
 - [genesis0614](https://github.com/genesis0614) - Hi! GitHub community! I want to work in DevOps, and This is my first PR! :D ty!
 - [Luffy Natsu](https://github.com/Happy-Natsu) - Tsuyouitte nandeska?
+- [Liescake] (https://github.com/Liescake) - up to date.
