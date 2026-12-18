@@ -9895,3 +9895,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Bokang Kelebonye](https://github.com/60k4ng)
 - [nmapworld](https://github.com/nmapworld) - Let' do it!
 - [Gowtham] (https://github.com/gowtham0301) - first contribution
+- [Ska] (https://github.com/PalabraSka) - Yay :D
