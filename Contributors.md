@@ -9665,3 +9665,4 @@ Study Things to Acquire Knowledge.
 hii this is tanu!! 
 - [Lalit Singhal](https://github.com/lalit-code) - Hello, this is my first open-source contribution!
 [Oussama](https://github.com/oussamasa01) - excited to start contributing
+- [Sorbojit (Jeet) Dasgupta](https://github.com/whysoseriouswhy1234) - Hello from Mumbai! Marketer by trade, learning to build.
