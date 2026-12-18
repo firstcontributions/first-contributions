@@ -9663,3 +9663,4 @@ Study Things to Acquire Knowledge.
 - [AL MAHIN KHAN](https://github.com/MahinKhan1)
 - [HE] - FC
 hii this is tanu!! 
+- [Lalit Singhal](https://github.com/lalit-code) - Hello, this is my first open-source contribution!
