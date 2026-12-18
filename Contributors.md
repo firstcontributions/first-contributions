@@ -10066,3 +10066,4 @@ Getting started to open source contributions
 - [Welt] (https://github.com/W-2345) - hello, I'm here!!
 - [Aarohi] (https://github.com/Ruc-hi21) - I wanted to restart contributing to Open source
 - [Iván](https://github.com/iivv02MTB)
+- [Soumya](https://github.com/Soumya-205)
