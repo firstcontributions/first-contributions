@@ -9558,3 +9558,4 @@ Study Things to Acquire Knowledge.
 - [Muhammad Salman Khan](https://github.com/msalmankhan03) Hiii first contribution
 - [Karlapati Aalokhya](https://github.com/aalokhya) — First open-source contribution! Excited to learn, grow, and contribute more. 🚀
 - [Pouya Basiri](https://github.com/PouyaBasiri) - First contribution
+- [Mantrinay arbooj](https://github.com/mantrinay)
