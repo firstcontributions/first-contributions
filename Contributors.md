@@ -9657,3 +9657,4 @@ Study Things to Acquire Knowledge.
 - [xIFenris Andy]- Hi, this is my first open-source contribution! Have a great Time!
 - [Rohit Tanger](https://github.com/Rohit-tanger)
 - [Alexxfromgit](https://github.com/Alexxfromgit) - Hello everyone!
+- [Kaushal Pandey] - Hello, I am aspiring computer engineer.(https://github.com/kaushal-pandey-18)
