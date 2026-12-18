@@ -9642,3 +9642,4 @@ Study Things to Acquire Knowledge.
 - [carlo saia] (https://github.com/carlosaiaez26) - This is my first contribution
 -[Ayush Kurzadkar](https://github.com/AyushKurzadkar7)- Hello World!!!
 - [Mohammed Ali] (https://github.com/MoohammedAli) - Hi everyone, this is my first open-source contribution!
+- [Sahil Kar](https://github.com/sahilkar123)
