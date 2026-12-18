@@ -9612,3 +9612,4 @@ Study Things to Acquire Knowledge.
 - [Ayush Sahu](https://github.com/ayushsahus2007-commits) - Hannn jiii ki haal aaaa!!!!
 - [Prajwal Reddy](https://github.com/prajwalreddy77) - My first open-source contribution!
 - [Arjun Verma](https://github.com/arjun2066) - I am the :sparkles: 8,582nd contributor !!
+- Роман (oirt990)
