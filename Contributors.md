@@ -10047,3 +10047,4 @@ Getting started to open source contributions
 - [Anamitra] (https://github.com/a-b007) -  Hello! Nice to meet you. Hope you have a great day! :P ;
 - [Ansh Gupta](https://github.com/anshhhgupta) - Hello, this is my first open-source contribution!
 - [Ishika] (https://github.com/jainishika19) -My first open source contribution
+ [Navadeep](https://github.com/navadeep-karnakota) Hi  I am  Navadeep new to OpenSource
