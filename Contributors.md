@@ -9812,3 +9812,4 @@ Brad Nye
 - [Tejas Joisa] (https://github.com/Tejas-1738) - Hello everyone! I'm Tejas and this is my first contribution to open source
 - [amirplop](https://github.com/amirplop)
 -[DevClinton] (https://github.com/adclintoncodes) - I guess my grand entry into the world of Open Source! Cheers to upcoming impact. Connect Let's Build Together!
+- [madjid-54] (https://github.com/madjid-54) - Restarting my learning process
