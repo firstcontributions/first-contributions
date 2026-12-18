@@ -9641,3 +9641,4 @@ Study Things to Acquire Knowledge.
 - [Anurag Choudhary] (https://github.com/ansfrprob) - learning something new
 - [carlo saia] (https://github.com/carlosaiaez26) - This is my first contribution
 -[Ayush Kurzadkar](https://github.com/AyushKurzadkar7)- Hello World!!!
+- [Mohammed Ali] (https://github.com/MoohammedAli) - Hi everyone, this is my first open-source contribution!
