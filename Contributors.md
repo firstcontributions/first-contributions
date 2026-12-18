@@ -9826,3 +9826,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Blake] (https://github.com/Ng173) -my first contribution
 - [John Lee](https://github.com/iplanetcn) - Hi, this is my first open-source contribution!
 - [Yeigal](https://github.com/Yeigal1345) - this my first contribution
+- [genesis0614](https://github.com/genesis0614) - Hi! GitHub community! I want to work in DevOps, and This is my first PR! :D ty!
