@@ -9357,3 +9357,4 @@ Lakshay Kumar
 - [miuxuer](https://github.com/miuxuer)
 - [2HB25CS116](https://github.com/2HB25CS116)
 - [2HB25CS087] (https://github.com/2HB25CS087)
+- [Dinara Duthoit](https://github.com/Numinau)
