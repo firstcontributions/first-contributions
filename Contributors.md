@@ -1,4 +1,4 @@
-- [Chanel Benard](https://github.com/chanelbenard)
+[Ashay Deshpande](https://github.com/ashaydeshpande31)- [Chanel Benard](https://github.com/chanelbenard)
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
@@ -9885,7 +9885,7 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | 🎉 "My first step into open source, but definitely not my last!"
-- [Marcos Jes�s R�os Dur�n](https://github.com/Marcos-Jesus-Rios-Duran)
+- [Marcos Jes�s R�os Dur�n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
@@ -10073,3 +10073,4 @@ Getting started to open source contributions
 - [Girishwar Karthick V](https://github.com/girish-2207) - Hello World :>
 - [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
 - [Jagannath] (https://github.com/Jagann10) - It is my first contribution
+- [Ashay Deshpande](https://github.com/ashaydeshpande31)
