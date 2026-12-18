@@ -9813,3 +9813,6 @@ Brad Nye
 - [amirplop](https://github.com/amirplop)
 -[DevClinton] (https://github.com/adclintoncodes) - I guess my grand entry into the world of Open Source! Cheers to upcoming impact. Connect Let's Build Together!
 - [madjid-54] (https://github.com/madjid-54) - Restarting my learning process
+- [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First 
+contribution
+- [Lt8008] (https://github.com/Lt8008) - lets build together 
