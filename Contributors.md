@@ -9903,3 +9903,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [sigure-sizumiya] (https://github.com/sigure-sizumiya) - First contribution
 - [Rohit R]([Link](http://github.com/Rohitrajashekhar22)) Hello guys.. Nice to meet you'all!! 
 - Hi I am Praveenkumar from India
+- [Rishabh Sharma A](https://github.com/Rishabh2603-sus) - Hello everyone!!
