@@ -10015,3 +10015,4 @@ Getting started to open source contributions
 - [Patrick McL](https://github.com/patmclaugh)
 - [Nellie](https://github.com/mildly-automated) - Hey friends
 - [Yaman Kashyap] (https://github.com/yamankashyap2912) - first open source contribution! 
+- [Hardesh Agarwal](https://github.com/kinghardesh)
