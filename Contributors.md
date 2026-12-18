@@ -9919,3 +9919,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 -[Supraja](https://github.com/SUP-18)
 - [GabrielTBattisti] (https://https://github.com/GabrielTBattisti) - Minha primeira contribuição, porém não a ultima skskks
 - [Tanya](https://github.com/tanyyaaa33) - Hello, this is my first open-source contribution!
+- [-1] - frist contribution
