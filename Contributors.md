@@ -9644,3 +9644,4 @@ Study Things to Acquire Knowledge.
 - [Mohammed Ali] (https://github.com/MoohammedAli) - Hi everyone, this is my first open-source contribution!
 - [Sahil Kar](https://github.com/sahilkar123)
 - [Dhruvvv](https://github.com/DhruvPatil123)
+- [Jawad Erfani](https://github.com/jawad-erfani)
