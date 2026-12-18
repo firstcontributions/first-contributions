@@ -10062,3 +10062,4 @@ Getting started to open source contributions
 - [Lyhour] (https://github.com/1yhour) - First contribution
 - [Johnny](https://github.com/jshen130) - greetings
 - [Sumedh](https://github.com/Sumedhgohad) - learning open source
+- [Cedric Dela Cruz](https://github.com/Sugee0) LET'S GOOOOOO
