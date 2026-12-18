@@ -9423,3 +9423,6 @@ Lakshay Kumar
 - Ankit Patel0
 -[shankar](https://github.com/boradurgashankar2008-ui)"this is my first open contribution on gitgub
 -[Md_Saqib_Jani](https://github.com/MD-SAQIB-JANI/first-contributions.git) 
+-[Asiya](https://github.com/shaikasiya1209-rgb)"this is my first open source contribution on github"
+ -[Kiran](https://github.com/kalepuravikiran-ai/S-K-D.git)
+- [Preeti Singh](https://github.comgi/Pr241singh/first-contributions) - Hello! my first contribution.
