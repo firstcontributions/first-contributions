@@ -9403,3 +9403,5 @@ Lakshay Kumar
 - [aariz](https://github.com/khanaarizkhan008-spec)" check my projects and this is my 3rd contribution na na na na naa"
 -[Vyshnavi](https://github.com/Vyshnavi2026)''This is my first open source contribution on github
 -[Prasadh](https://github.com/prasadbogi584-web/first-contributions)"This is my first contribution for open ai"
+[sirinandini](https://github.com/sirinandinikancharla-beep/)"This is my first contribution on github"
+- [Kiran](https://github.com/kalepuravikiran-ai/S-K-D.git)- 
