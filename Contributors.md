@@ -10046,3 +10046,4 @@ Getting started to open source contributions
 - [Iheanyi Oziegbe](https://github.com/neoconstel) - Hi, I'm just getting a quick refresher after some period of low-profile activity.
 - [Anamitra] (https://github.com/a-b007) -  Hello! Nice to meet you. Hope you have a great day! :P ;
 - [Ansh Gupta](https://github.com/anshhhgupta) - Hello, this is my first open-source contribution!
+- [Ishika] (https://github.com/jainishika19) -My first open source contribution
