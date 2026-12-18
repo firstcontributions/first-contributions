@@ -9861,3 +9861,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Tejashvi Davda](https://github.com/dashboard) - Hi.
 - [rushyendrab](https://github.com/rushyendrab)
 - [Kanhaiya](https://github.com/CodeCraftedByKK)
+-[loyiso](http://github.com/loyisoqubuta-oss) " first time doing this "
