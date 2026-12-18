@@ -9699,3 +9699,4 @@ Brad Nye
 - [Mihir Shekhar Gupta](https://github.com/Kridha24)
 - [Dividh Vijay](https://github.com/lazinWolf) - trying to get familiar with git and open source :]
 - [Shubham Raj](https://github.com/shubhutf)
+- [Syed Farooq Usman Bukhari](https://github.com/Syed-Bukhari139)
