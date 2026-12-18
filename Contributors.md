@@ -9563,3 +9563,4 @@ Study Things to Acquire Knowledge.
 - [Prakhar](https://github.com/bitsofprakhar) - Hello, this is my first open-source contribution!
 - [lcarlosjr] (https://github.com/lcarlosjr) - Starting my learning process
 - [Gourav Kar ] - Hii everyone, thankyou for my first Contribution
+- [Rhutvik Hegde](https://github.com/RhutvikH) - contrib number 1 lesgooo!!!
