@@ -9626,3 +9626,5 @@ Study Things to Acquire Knowledge.
 - [Palak Ahuja] - Hi
 - [reidctl] (https://github.com/reidctl) - Learning the ropes!
 - [Baptiste Wolff](https://github.com/BaptisteWolff)
+- [Graziele Gomes de Macedo](https://github.com/Grazziel)
+- [Joselyne Dusabemungu](https://github.com/oselynedusabemungu)
