@@ -9556,3 +9556,4 @@ Study Things to Acquire Knowledge.
 - [TARUN Y] (https://github.com/FabulousTarun8) - Any fool can write code that a computer can understand. Good programmers write code that humans can understand!
 - [Harsh Kumar](https://github.com/harshkumarse92-ship-it) - First open source contribution.
 - [Muhammad Salman Khan](https://github.com/msalmankhan03) Hiii first contribution
+- [Karlapati Aalokhya](https://github.com/aalokhya) — First open-source contribution! Excited to learn, grow, and contribute more. 🚀
