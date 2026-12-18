@@ -9393,3 +9393,4 @@ Lakshay Kumar
 - [Ghost-lxc](https://github.com/Ghost-lxc) 
 - [John_Abhishek](https://github.com/johnabhishek002)HeyBuddy
 - [ritesh](https://github.com/rutehcody) My first contribution
+-[Seershika](https://github.com/siri29396-afk/first-contributions.git)
