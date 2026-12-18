@@ -9659,3 +9659,4 @@ Study Things to Acquire Knowledge.
 - [Alexxfromgit](https://github.com/Alexxfromgit) - Hello everyone!
 - [Kaushal Pandey] - Hello, I am aspiring computer engineer.(https://github.com/kaushal-pandey-18)
 - [Aishwarya Raj Sinha] (https://github.com/lostlotus333) - Hi! This is my very first open source contribution! :D
+- [Zanhyy06](https://github.com/Zanhyy06) - Making my first contribution
