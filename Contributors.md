@@ -9596,3 +9596,4 @@ Study Things to Acquire Knowledge.
 - [perarasu2713](https://github.com/perarasu2713) - My first open-source contribution!
 - [IrStrangee](https://github.com/IrStrangee) - Hello from Indonesia! My first open-source contribution 🇮🇩
 - [Sarvesh Tiwari](https://github.com/sarveshh31) - First Contribution!
+- [Sakthi S](https://github.com/sakthi192007)
