@@ -9428,3 +9428,4 @@ Lakshay Kumar
 - [Preeti Singh](https://github.comgi/Pr241singh/first-contributions) - Hello! my first contribution.
 -[Bhaskar](https://github.com/BhaskarPalivela)"This is my first open source contributation on github 
 - [paperstari](https://github.com/paperstari)
+- [Chandan Pandey](https://github.com/thepandey94)
