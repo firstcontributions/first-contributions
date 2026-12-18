@@ -9876,3 +9876,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Ritik Kumar Singh](https://github.com/ritiktig) - My first open source contribution.Hope for Best
 - [gold-kaur](https://github.com/gold-kaur) - My first open source contribution!
 - [Sannidhya Sinha](https://github.com/SannidhyaSinha1) - My first contribution (13-12-26)
+- [CodeByHaamza](https://github.com/CodeByHaamza)
