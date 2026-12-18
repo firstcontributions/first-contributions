@@ -9130,6 +9130,7 @@ Kunal Khallar - Learning to contribute :)
 Ajay
 - [Kári Ragnarsson](https://github.com/kariragnars) - Trying out github.
 - [whq](https://github.com/anwg-s) - My first open-source contribution!
+- [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
 
 - [Mohit Raj](https://github.com/Mohitraj072) - My first open-source contribution!
 - [Alireza Fatehi](https://github.com/fatehitony-dev) - My first open-source contribution!
