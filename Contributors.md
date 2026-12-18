@@ -9465,3 +9465,4 @@ Lakshay Kumar
 - [alien_44] - This is my first contribution in open source project.
 - [Udayan Saxena] - This is my first step of learning open source
 - [Utkarsh] - This is my first step of learning open source contribution
+- [Arushi Singh](https://github.com/ArushiSingh18)
