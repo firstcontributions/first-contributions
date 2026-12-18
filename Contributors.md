@@ -9524,3 +9524,4 @@ aaaaa
 - [Abdul Rehman](https://github.com/C0ding-Craze) - Stepping into the world of open source with my first contribution!
 - [Julian Dorado](https://github.com/jdpdev8) - Hola, first contribution ever!
 - [Himank Singh](https://github.com/himanksingh2024-svg)
+- [nijatyus] (https://github.com/nijatyus)
