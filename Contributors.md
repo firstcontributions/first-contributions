@@ -10071,3 +10071,4 @@ Getting started to open source contributions
 - [Jasdeep Singh](https://github.com/jasdeepsingh121207)
 - [Tejas Majgawali](https://github.com/TejasMajgawali) my second contribution to this repo...
 - [Girishwar Karthick V](https://github.com/girish-2207) - Hello World :>
+- [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
