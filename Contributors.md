@@ -9726,3 +9726,4 @@ Brad Nye
 - [Aadya](https://github.com/aadya-agro) - Hello, this is my first open source contribution!
 - [Rishav](https://github.com/rishavraj45) - Learning open source contribution
 - [Ritwik Raj](https://github.com/ritwikrajofficialll-stack)-Hi,This is Ritwik Raj,doing my first open source contribution. XD !!!
+- [Nischal Bheemaiah](https://github.com/nischalbheemaiah7) - Hello, this is my first open-source contribution!
