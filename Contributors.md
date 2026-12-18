@@ -9474,3 +9474,4 @@ Lakshay Kumar
 [Vansh] - This is my first contribution
 - [SATYA VIKRAM SINGH](https://github.com/satyasingh192008-pixel) - My first open-source contribution.
 - [Himagshu Yadav](https://github.com/Himanshu024-boop) - Hello from NIAT!
+- [Mahika Bommana](https://github.com/mahika74)
