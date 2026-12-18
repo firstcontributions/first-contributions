@@ -9724,3 +9724,4 @@ Brad Nye
 - [sakura-samada](https://github.com/sakura-samada)
 -[Himamshu] (https://github.com/HimamshuBhattarai) - Starting my open-source contribution as beginner
 - [Aadya](https://github.com/aadya-agro) - Hello, this is my first open source contribution!
+- [Rishav](https://github.com/rishavraj45) - Learning open source contribution
