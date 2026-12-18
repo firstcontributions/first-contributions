@@ -9664,3 +9664,4 @@ Study Things to Acquire Knowledge.
 - [HE] - FC
 hii this is tanu!! 
 - [Lalit Singhal](https://github.com/lalit-code) - Hello, this is my first open-source contribution!
+[Oussama](https://github.com/oussamasa01) - excited to start contributing
