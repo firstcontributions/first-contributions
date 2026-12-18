@@ -9583,3 +9583,4 @@ Study Things to Acquire Knowledge.
 - [Justine Ragaza](https://github.com/justinesestina) - Full-stack web developer from the Philippines.
 - [Yaşar Çelik](https://github.com/8zp7zkbk9m-cyber) - Hello, first open-source contribution!
 - [Vardhan](https://github.com/vardhan23v)
+- [ma74gm] (https://github.com/ma74gm-droid) - First contribution!
