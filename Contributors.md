@@ -9739,3 +9739,4 @@ Brad Nye
 - [Subikshan] (https://github.com/SubikshanS) - Hello there, Lets grow together
 - [Srilakshmi](https://github.com/sri-0908)
 - [Calvin Konyana](https://github.com/Calvin-Reinc) - Khalifa was here
+- [SAMIKSHA-git-tech](https://github.com/SAMIKSHA-git-tech) - My first open-source contribution!
