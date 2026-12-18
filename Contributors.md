@@ -9472,3 +9472,4 @@ Lakshay Kumar
 - [ Ayush ] - Very good lecture
 - [ Ojas Pandya ] - Very boring lecture
 [Vansh] - This is my first contribution
+- [SATYA VIKRAM SINGH](https://github.com/satyasingh192008-pixel) - My first open-source contribution.
