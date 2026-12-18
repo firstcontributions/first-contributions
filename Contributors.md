@@ -10004,3 +10004,4 @@ Getting started to open source contributions
 - [Priyanshu Raj](https://github.com/priyanshuraj27)
 - [Akul Narain](https://github.com/akulnarain18) - First contribution
 - Lola S
+  [Kratika] (https://github.com/Kratika-0612)
