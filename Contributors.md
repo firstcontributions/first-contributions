@@ -9581,3 +9581,4 @@ Study Things to Acquire Knowledge.
  Mahmoud Khaled 5 dec 2026 :
 - [Khatib Developer] (https://github.com/KhatibDeveloper)
 - [Justine Ragaza](https://github.com/justinesestina) - Full-stack web developer from the Philippines.
+- [Yaşar Çelik](https://github.com/8zp7zkbk9m-cyber) - Hello, first open-source contribution!
