@@ -9275,3 +9275,4 @@ hi yogi was hear.
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
 - [Victor Oliveira](https://github.com/victorolliveirazxc-ux)
 - [Harini Thiyagarajan](https://github.com/zzrah07)
+- [Jose Mendoza](https://github.com/jmendozarodriguez55-tech)
