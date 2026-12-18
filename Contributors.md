@@ -9755,3 +9755,4 @@ Brad Nye
 - [Dewansh Raj Sah](https://github.com/dewanshrajsah) - I'm going to take a potato chip, AND EAT IT !!!
 - [EarthanLuo] (https://github.com/EarthanLuo/) - First contribution ！
 - [Mithesh Makam](https://github.com/MitheshMakam) - hey, its my first contribution
+- [Francisco Ribeiro](https://github.com/Pardal24) - Olá pessoal! A minha consciência está presa neste ficheiro...
