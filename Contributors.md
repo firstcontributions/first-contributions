@@ -9773,3 +9773,4 @@ Brad Nye
 - [Resego](https://github.com/resego-mmolawa-777) - Konichiwagwan
 -[Frank Thiele](https://github.com/6zywzb8bv9-del) - my first entry
 - [Sneha](https://github.com/sneha-bangera) - hii
+- [Praneet Jena](https://github.com/praneetjena-prog) - Hello! This is first open-source contribution!
