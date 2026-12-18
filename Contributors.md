@@ -9889,3 +9889,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
+- [Arzou-Shamsi](https://github.com/Arzou-Shamsi) - Hello, this is my first open-source contribution!
