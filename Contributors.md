@@ -9417,3 +9417,4 @@ Lakshay Kumar
 -[k Deva harsha](https://github.com/kolladevaharsha-2108)"This is my first contribution on github"
 -[sathwik](https://github.com/SathwikGoud798)"This is my first open source contribution on git hub here"
 -[william](//github.com/jettiwilliams1-del) "this is my first open sources contribution on github here"
+-[avinashkukkala373-cyber](https://github.com/firstcontributions/first-contributions.git)-- Hello world! This is avinash - It's my first open-source contribution.I'm an aiml student learning software engineering, and this Project is my first step into open source. Looking forward to contributing more!
