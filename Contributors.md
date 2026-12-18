@@ -9912,3 +9912,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 Hey, I'm Pau and this is my first open-source contribution!!
 - [vichu-elangovan](https://github.com/vichu-elangovan) - My first open-source contribution!
 - [Abhilasha](https://github.com/avilasaa) - First open source contribution 
+- [Salar Amini](https://github.com/salaraminii) - My first open source contribution
