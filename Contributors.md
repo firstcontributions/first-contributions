@@ -9625,3 +9625,4 @@ Study Things to Acquire Knowledge.
 - [Allen Bersho](https://github.com/allenbersho) - First open source contribution!! HI GITHUB i have officially landed here!! 
 - [Palak Ahuja] - Hi
 - [reidctl] (https://github.com/reidctl) - Learning the ropes!
+- [Baptiste Wolff](https://github.com/BaptisteWolff)
