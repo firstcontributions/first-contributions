@@ -9509,3 +9509,4 @@ aaaaa
 - [Alex Nair](https://github.com/Alex-Nair) - First time contributing, excited to start doing more.
 - [olim-g] (https://github.com/olim-g) - First pull request
 -[Janhvi Gokhale] (https://github.com/Janhvig2) - making my first contribution
+[Fredrick Onyango](https://github.com/FredOguya) Holla! Open source journey
