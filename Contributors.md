@@ -9847,3 +9847,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Praveen](https://github.com/praveen2410-pk)
 - [Kathin-M](https://github.com/Kathin-M)
 - [Ertuğrul Kurt](https://github.com/ertugrulkrtofficiall-ai)
+-[Aditi Gupta](https://github.com/aditigupta2007)
