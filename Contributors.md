@@ -9789,3 +9789,4 @@ Brad Nye
 - [Tarun Kumar](https://github.com/btarunkumar) - Hey, It's  my first open-source contribution!
 - [Kishan Pratap Singh](https://github.com/kis-n01) - Hello! to other contributors.
 - [yujook](https://github.com/yx-l147)
+- [Gian](https://github.com/Ginksevi) - Buenas gente!, haciendo mis primeras contribuciones en Github
