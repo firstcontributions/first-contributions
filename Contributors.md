@@ -9829,3 +9829,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [genesis0614](https://github.com/genesis0614) - Hi! GitHub community! I want to work in DevOps, and This is my first PR! :D ty!
 - [Luffy Natsu](https://github.com/Happy-Natsu) - Tsuyouitte nandeska?
 - [Liescake] (https://github.com/Liescake) - up to date.
+- [Vani V](https://github.com/Vanigowdav) - Following Consistency and Discipline over motivation!
