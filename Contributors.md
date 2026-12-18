@@ -9792,3 +9792,4 @@ Brad Nye
 - [Gian](https://github.com/Ginksevi) - Buenas gente!, haciendo mis primeras contribuciones en Github
 - [Vaidik Agrawal](https://github.com/VaidikAgrawal26) - Yeahh! Boy it is the start of the world of open-source.
 - [Saumya] (https://github.com/saumya1singh) - welcome to class!
+-[Shweta Kumari](http://github.com/Shwetaa-coder)
