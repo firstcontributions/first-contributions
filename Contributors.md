@@ -9614,3 +9614,4 @@ Study Things to Acquire Knowledge.
 - [Arjun Verma](https://github.com/arjun2066) - I am the :sparkles: 8,582nd contributor !!
 - Роман (oirt990)
 - [Anjali Rai](https://github.com/Rai-Anjali) - Hello!
+- [Trijal Goel](https://github.com/trijalgoel216-ai) - making my first contribution
