@@ -9553,3 +9553,4 @@ Study Things to Acquire Knowledge.
 - [Md. Faihaj Alam Topu](https://github.com/FaIhAjAlAmToPu) - Faihaj was here
 - [Senthil455](https://github.com/Senthil455)
 - [Jay Em Fabro](https://github.com/jayemfabro) - making my first contribution
+- [TARUN Y] (https://github.com/FabulousTarun8) - Any fool can write code that a computer can understand. Good programmers write code that humans can understand!
