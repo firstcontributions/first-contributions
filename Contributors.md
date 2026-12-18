@@ -9776,3 +9776,4 @@ Brad Nye
 - [Praneet Jena](https://github.com/praneetjena-prog) - Hello! This is first open-source contribution!
 - [limo1020](https://github.com/limo1020) -Hi~ o(*￣▽￣*)ブ
 [Raghvendra](I am inevitable)
+- [Antaricksh Dev](https://github.com/mard69)
