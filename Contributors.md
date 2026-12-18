@@ -10013,3 +10013,4 @@ Getting started to open source contributions
 -[Payal](https://github.com/payalskharat-cmd)-making my first contribution
 - [Sasi Visvan C](https://github.com/Sasivisvan) - Hello, open source world!
 - [Patrick McL](https://github.com/patmclaugh)
+- [Nellie](https://github.com/mildly-automated) - Hey friends
