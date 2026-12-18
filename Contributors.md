@@ -9692,3 +9692,4 @@ small contribution towards my lerning
 - [Shivendra Singh](https://github.com/shivendra0735m) - Hello, This is Shivendra Singh
 - [Kashan](https://github.com/Kashan-dev) - First one
 - [Ben Endres](https://github.com/bendres1586-per) - Hello World!
+- [Samuel Tomaz](https://github.com/samuelidn) My first open-source contribution! Looking forward for more.
