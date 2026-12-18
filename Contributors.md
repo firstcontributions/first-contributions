@@ -9606,3 +9606,4 @@ Study Things to Acquire Knowledge.
 - 
 - [Om Muddapur](https://github.com/om-muddapur7) - Hi, this is my first open-source contribution!
 - [Sakshi Bansal](https://github.com/sakshibansal05) - Learning open source contributions
+-[Rishabh Onkar](https://github.com/onkarrishabh) - Hi im Rishabh Onkar !
