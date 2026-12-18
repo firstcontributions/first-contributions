@@ -9620,3 +9620,4 @@ Study Things to Acquire Knowledge.
 - [Sahil](https://github.com/sahil-bhandari)
 -[harshinichoda](https://github.com/chodaharshini-oss/first-contributions.git)
 - [Appknn2] (https://github.com/Appknn2) - Hello, first time for everything !
+- [Priyanshu Mehta]
