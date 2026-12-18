@@ -9996,3 +9996,5 @@ Getting started to open source contributions
 - [Suhail Aliyu Said](https://github.com/Suhailll47) - Alhamdulillah, this is my first contribution
 - [Talha Khan](https://github.com/talha578092-bit) - Hello, this is my first open-source contribution!
 - [Ishan Roy](https://github.com/ishan-codes)
+- [Aryan]() - Hi, this is my first open-source contribution!
+- [Hexwave8](https://github.com/hexwave8) - Hey folks, I'm Pratik. this is my first open-source contribution
