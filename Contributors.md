@@ -9821,3 +9821,4 @@ contribution
 - [Aslam]
 - [Adarsh Kumar Singh] (https://github.com/adarsh0044321) - Supp!!
 Piyush Upadhyay - I will be completeing DSA by 2027.
+- [Freddy González](https://github.com/frederit182) - Hola desde Medellín, Colombia!
