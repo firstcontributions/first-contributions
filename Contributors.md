@@ -9839,3 +9839,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Hatice Kübra Çalışkan](https://github.com/haticeekubraa)
 - [Calvin Konyana](https://github.com/Calvin-Reinc)
 - [Shreyan Gopinathan](https://github.com/stickero-07)- Hello Open source!!
+- [Aros]  (https://github.com/arosasosali)
