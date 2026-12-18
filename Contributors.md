@@ -10064,3 +10064,4 @@ Getting started to open source contributions
 - [Sumedh](https://github.com/Sumedhgohad) - learning open source
 - [Cedric Dela Cruz](https://github.com/Sugee0) LET'S GOOOOOO
 - [Welt] (https://github.com/W-2345) - hello, I'm here!!
+- [Aarohi] (https://github.com/Ruc-hi21) - I wanted to restart contributing to Open source
