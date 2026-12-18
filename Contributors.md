@@ -9653,3 +9653,4 @@ Study Things to Acquire Knowledge.
 - [Swetha Konkott](https://github.com/Swetha-36) - Hiii Guyss,Learning open source.....!!! 
 - [Matheus Machado](https://github.com/Matheus-Machado750) - My first open source contribution!
 - [Shrikant Desai](https://github.com/Shrikant-Desai) - Hey folks ! I hope you are all doing good . This is my first contribution .
+- [compu-TEE](https://github.com/compu-TEE) - hello wrold!
