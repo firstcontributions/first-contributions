@@ -9774,3 +9774,4 @@ Brad Nye
 -[Frank Thiele](https://github.com/6zywzb8bv9-del) - my first entry
 - [Sneha](https://github.com/sneha-bangera) - hii
 - [Praneet Jena](https://github.com/praneetjena-prog) - Hello! This is first open-source contribution!
+- [limo1020](https://github.com/limo1020) -Hi~ o(*￣▽￣*)ブ
