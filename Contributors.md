@@ -9943,3 +9943,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [wsdashuaigea](https://github.com/wsdashuaigea)
 - [Neha Rathi] (https://github.com/RathiNeha24) - Hey! This is my first contribution.
 -  [Abu Sufian](https://github.com/AbuSufian777) - CSE student at United International University, Dhaka, Bangladesh. Excited to make my first open-source contribution!
+- [Debojit Singha](https://github.com/Debojit291) - Excited to make my first open-source contribution!
