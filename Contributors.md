@@ -9571,3 +9571,4 @@ Study Things to Acquire Knowledge.
 - [Nicholas Yap](https://github.com/nic-0805) - Hello!
 - [Sai Kanuparthi](https://github.com/sakanupa)
 - [mohammedaliiiy](https://github.com) - First day on the internet, apparently.
+- [fazliddinovahilola](https://github.com/fazliddinovahilola) - Hello, this is my first open-source contribution!
