@@ -9613,3 +9613,4 @@ Study Things to Acquire Knowledge.
 - [Prajwal Reddy](https://github.com/prajwalreddy77) - My first open-source contribution!
 - [Arjun Verma](https://github.com/arjun2066) - I am the :sparkles: 8,582nd contributor !!
 - Роман (oirt990)
+- [Anjali Rai](https://github.com/Rai-Anjali) - Hello!
