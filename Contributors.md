@@ -9669,3 +9669,4 @@ hii this is tanu!!
 - [JMHP](https://github.com/harveyperron) - Trying to learn to contribute. Fun so far. Good night.
 - [Dulaj Dilrukshan](https://github.com/DulajDil) - hitman_47 was here
 - [Kiruthika K](https://github.com/Kiruthikak-01)- hello!!
+- [Priyanshu Maithani](https://github.com/priyanshumaithani-dev)
