@@ -9298,3 +9298,5 @@ tirth
 Dmytro Petruniw
 - [Rukayya Muhammad Auwal](https://github.com/muhammadawwalrukayya-ui)
 [karma911-dev](https://github.com/karma911-dev)
+- [Stefanut](https://github.com/stefanutc1) - Homelab and low-level Linux systems engineer.
+- [Mo-Haggag](https://github.com/haggag66)
