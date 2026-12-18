@@ -10014,3 +10014,4 @@ Getting started to open source contributions
 - [Sasi Visvan C](https://github.com/Sasivisvan) - Hello, open source world!
 - [Patrick McL](https://github.com/patmclaugh)
 - [Nellie](https://github.com/mildly-automated) - Hey friends
+- [Yaman Kashyap] (https://github.com/yamankashyap2912) - first open source contribution! 
