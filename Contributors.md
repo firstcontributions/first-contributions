@@ -9798,3 +9798,4 @@ Brad Nye
 - [Kaushik Ram](https://github.com/Crabrave-234) - Hi, this is my first open source contribution!
 - [Harshita](https://github.com/harshita-exe) - starting my journey!
 - [InFlameTr](https://github.com/InFlameTr) - First of many I hope!
+- [Krishna](https://github.com/SurojKrishnaChaitanya) - Beginning something crazy
