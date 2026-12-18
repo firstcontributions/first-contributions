@@ -9965,3 +9965,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 [Rajee Vajja](https://github.com/rajeevajja25)hello! this is my first contribution
 - [Melvina Jude](https://github.com/melvinajude)
 • Ojaswi - Hello, excited for my first open-source contribution!
+- [Salar Amini](https://github.com/salaraminii) - Hi, this is my first open-source contribution!
