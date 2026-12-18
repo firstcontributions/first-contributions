@@ -9621,3 +9621,4 @@ Study Things to Acquire Knowledge.
 -[harshinichoda](https://github.com/chodaharshini-oss/first-contributions.git)
 - [Appknn2] (https://github.com/Appknn2) - Hello, first time for everything !
 - [Priyanshu Mehta]
+- [Muhammad Faizan](https://github.com/mfaizanminhas20-prog)
