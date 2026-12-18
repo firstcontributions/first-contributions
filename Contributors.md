@@ -9995,3 +9995,4 @@ Getting started to open source contributions
 - [helongzhuzhu](https://github.com/helongzhuzhu) - 我的第一次开源贡献
 - [Suhail Aliyu Said](https://github.com/Suhailll47) - Alhamdulillah, this is my first contribution
 - [Talha Khan](https://github.com/talha578092-bit) - Hello, this is my first open-source contribution!
+- [Ishan Roy](https://github.com/ishan-codes)
