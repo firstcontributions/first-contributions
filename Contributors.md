@@ -9897,3 +9897,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Gowtham] (https://github.com/gowtham0301) - first contribution
 - [Ska] (https://github.com/PalabraSka) - Yay :D
 - [Ryan Murray](https://github.com/rmurray-461)
+ - [Adrita Roy](https://github.com/adritaroy6) - hii!
