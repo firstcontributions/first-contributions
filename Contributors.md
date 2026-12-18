@@ -4,6 +4,7 @@
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
+- [Septian Medio] (https://github.com/septianmedio) - Hi, I'm Dio. This is my first open-source contribution! I hope the next one will be the real contribution I can make. Let's connect [LinkedIn] (https://www.linkedin.com/in/septianmedio)
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
