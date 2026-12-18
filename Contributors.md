@@ -9350,3 +9350,5 @@ Lakshay Kumar
   [2HB25CS077](https://github.com/rakshitapawar2007)
   [2HB25CS118] (https://github.com/srushtiaski16)
 - [2HB25CS093](https://github.com/2HB25CS093)
+-[124](https://github.com/124) 
+-[GioPs](https://github.com/01giopaixao)
