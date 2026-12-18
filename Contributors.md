@@ -9382,3 +9382,4 @@ Lakshay Kumar
 - [studytcmc107-del](https://github.com) - My lab2 commit
 -[ChouraneBD](https://github.com/ChouraneBD)-Hello and welcome to my first contribution in open source. 😊😊😊😊
 - [ Praveen Gandikota ](https://github.com/PraveenGandikota/first-contributions.git)
+-[clarus847](https://github.com/clarus847)
