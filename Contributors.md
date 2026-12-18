@@ -9870,3 +9870,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Elton Chen](https://github.com/Liuenne) - Excited to continue contributing!
 - [ShanmugavelSiva](https://github.com/ShanmugavelSiva) - Hello, this is my first open-source contribution!
 - [Oluwatobi Obafemi](https://github.com/ICARUSTUDIO) - My first open source contribution!
+- [krishna Siddardha](https://github.com/Krishna-SiddardhaA)
