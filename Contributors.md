@@ -9696,3 +9696,4 @@ small contribution towards my lerning
 - [Hari Sri Sasi Vathana G](https://github.com/harisrish2512-ht) - This is my first contribution , starting with good hope.
 Brad Nye
 - [Ayush Kumar Singh](https://github.com/ayushks1ngh) - Hello, open source world! This is my first contribution.
+- [Mihir Shekhar Gupta](https://github.com/Kridha24)
