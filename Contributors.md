@@ -9557,3 +9557,4 @@ Study Things to Acquire Knowledge.
 - [Harsh Kumar](https://github.com/harshkumarse92-ship-it) - First open source contribution.
 - [Muhammad Salman Khan](https://github.com/msalmankhan03) Hiii first contribution
 - [Karlapati Aalokhya](https://github.com/aalokhya) — First open-source contribution! Excited to learn, grow, and contribute more. 🚀
+- [Pouya Basiri](https://github.com/PouyaBasiri) - First contribution
