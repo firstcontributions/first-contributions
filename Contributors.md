@@ -9547,3 +9547,4 @@ Asiri Abayakoon - MeRpHiE
 - [Blackspace2](https://github.com/Blackspace2)
 - [In2k26](https://github.com/In2k26) -
 Study Things to Acquire Knowledge.
+- [Dave Espiritu](https://github.com/Azel791)
