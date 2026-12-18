@@ -9418,3 +9418,6 @@ Lakshay Kumar
 -[sathwik](https://github.com/SathwikGoud798)"This is my first open source contribution on git hub here"
 -[william](//github.com/jettiwilliams1-del) "this is my first open sources contribution on github here"
 -[avinashkukkala373-cyber](https://github.com/firstcontributions/first-contributions.git)-- Hello world! This is avinash - It's my first open-source contribution.I'm an aiml student learning software engineering, and this Project is my first step into open source. Looking forward to contributing more!
+-[rupesh](https://github.com/rupeshchandana48)"This is my first open source contribution on github
+ - [Kiran](https://github.com/kalepuravikiran-ai/S-K-D.git)
+- Ankit Patel0
