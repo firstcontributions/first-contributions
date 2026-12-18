@@ -9727,3 +9727,4 @@ Brad Nye
 - [Rishav](https://github.com/rishavraj45) - Learning open source contribution
 - [Ritwik Raj](https://github.com/ritwikrajofficialll-stack)-Hi,This is Ritwik Raj,doing my first open source contribution. XD !!!
 - [Nischal Bheemaiah](https://github.com/nischalbheemaiah7) - Hello, this is my first open-source contribution!
+- [Devansh](https://github.com/Devansh1004) - Hi, I am Devansh! 
