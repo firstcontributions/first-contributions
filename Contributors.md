@@ -9900,3 +9900,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
  - [Adrita Roy](https://github.com/adritaroy6) - hii!
 - [onkar] (https://github.com/onkarpawar158-coder)- first contribution
 - [Charvi](https://github.com/Charvi274)
+- [sigure-sizumiya] (https://github.com/sigure-sizumiya) - First contribution
