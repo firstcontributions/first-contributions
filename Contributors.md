@@ -9770,3 +9770,4 @@ Brad Nye
 - [Kiran Naidoo](https://github.com/kirannaidoo177-dot) - hello world
 - [Desree Madiba]
 (https://github.com/desreedimaky) - Hi, this is my first open-source contribution!
+- [Resego](https://github.com/resego-mmolawa-777) - Konichiwagwan
