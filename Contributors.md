@@ -9752,3 +9752,4 @@ Brad Nye
 - [James Sun](https://github.com/SpiralPixel) - yoyoyo
 - [Vishal Mehta] (https://github.com/Vishal4316) - let's move
 - [shuhei](https://github.com/shuhei0720) My first open source contribution😊
+- [Dewansh Raj Sah](https://github.com/dewanshrajsah) - I'm going to take a potato chip, AND EAT IT !!!
