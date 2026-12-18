@@ -9346,3 +9346,4 @@ Lakshay Kumar
 - [coder-PK93](https://github.com/coder-PK93)
 - Graham Pattie
 - [Victor Bouleau](adopte-ton-canard.org)
+-laurenne
