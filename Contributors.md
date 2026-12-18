@@ -9378,3 +9378,4 @@ Lakshay Kumar
 - [tesnimechouk](https://github.com/tesnimechouk)
 - [Tanisha-Dhiman](https://github.com/Tanisha800)
 - [Ibrahim Dalvi](https://github.com/Dibrahim21) - My first open-source contribution.
+- [p3xz](https://github.com/p3xz)
