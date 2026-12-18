@@ -9575,3 +9575,4 @@ Study Things to Acquire Knowledge.
 - [Mallipeddi Bhavagna Sai](https://github.com/MBS-V) - Yaay, My first open source contribution 12/5/26
 - [Sai Shreenithi](https://github.com/saishreenithikamal-sketch)
 - [Felipe Soares Cavalcante](https://github.com/FelipeSC17)
+- [Sai](https://github.com/saikulkarni2501)
