@@ -9984,3 +9984,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [Issamma A](https://github.com/issamma-15)
 - [ISSAMMA A](https://github.com/issamma-15)
 Getting started to open source contributions
+[dantebo3010](https://github.com/dantebo3010) - Hi, my first contribution!
