@@ -10036,3 +10036,4 @@ Getting started to open source contributions
 - [BranLuo](https://github.com/BranLuo) - 虽然没看到中文，那我当第一个吧，多多关照!
 - [Mahir Foysal](https://github.com/mahir-foysal1806)
 - [Boomika S](https://github.com/boomiikas)
+- [Shamit] (https://github.com/SG1910-tech) - No clue how I did ts.
