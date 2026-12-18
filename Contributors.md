@@ -9456,3 +9456,6 @@ Lakshay Kumar
 - [vinay] - this is my first contribution
 - [Vaidehi] (https://github.com/pandeyvaidehi27/first-contributions) -> first step of learning open source contribution
 - [Vaidehii] (https://github.com/pandeyvaidehi27/first-contributions) -> first step of learning open source contribution
+-[ Dev ] - This is my first first step of learning open source contribution
+-[devv12](https://github.com/devv12-hub) -This is my first open source contribution i am Gujarati gang
+- [Shota Sotiris Oniani](https://shotaoniani.ge) - Check out my website ;
