@@ -9610,3 +9610,4 @@ Study Things to Acquire Knowledge.
 - [puddingnana](https://github.com/puddingnana)-Hello world.This is Nancy first step!
 - [Ashfak](https://github.com/aashfaak)
 - [Ayush Sahu](https://github.com/ayushsahus2007-commits) - Hannn jiii ki haal aaaa!!!!
+- [Prajwal Reddy](https://github.com/prajwalreddy77) - My first open-source contribution!
