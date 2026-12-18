@@ -9273,6 +9273,7 @@ hi yogi was hear.
 - [Miikka](https://github.com/Miikka11212) -making my first contribution
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
+<<<<<<< HEAD
 - [Victor Oliveira](https://github.com/victorolliveirazxc-ux)
 - [Harini Thiyagarajan](https://github.com/zzrah07)
 - [Jose Mendoza](https://github.com/jmendozarodriguez55-tech)
@@ -10073,3 +10074,6 @@ Getting started to open source contributions
 - [Girishwar Karthick V](https://github.com/girish-2207) - Hello World :>
 - [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
 - [Jagannath] (https://github.com/Jagann10) - It is my first contribution
+=======
+- [Aditya Bheke] (https://github.com/aditya-bheke) - Starting Open Source contributions
+>>>>>>> de7686734 (Add Aditya Bheke to Contributors list)
