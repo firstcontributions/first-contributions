@@ -10002,3 +10002,4 @@ Getting started to open source contributions
 - [Kiruthiga B] (https://github.com/Kiruthiga0315/Open-contribution) 
 - [Micheal Lungu](https://github.com/micheallungu)
 - [Priyanshu Raj](https://github.com/priyanshuraj27)
+- [Akul Narain](https://github.com/akulnarain18) - First contribution
