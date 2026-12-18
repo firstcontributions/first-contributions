@@ -9884,3 +9884,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [vasilemichelehotca](https://github.com/vasilemichelehotca) - Yooooo!!
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
+- [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | 🎉 "My first step into open source, but definitely not my last!"
