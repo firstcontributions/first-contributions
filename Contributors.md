@@ -5064,6 +5064,7 @@ andrewcodess
 - [potabash](https://github.com/potabash)
 - [Moe Nyi](https://github.com/moenyi12-kraken)
 - [Monica Fagerli](https://github.com/MonicaKristine)
+- [丁连洋](https://github.com/dingdju)
 - [Saran S](https://github.com/Saran0605)
 - [Harsh Kumar](https://github.com/harsh-kumar-005)
 - [Mudasir Ali](https://github.com/mudasirunar)
