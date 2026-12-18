@@ -9640,3 +9640,4 @@ Study Things to Acquire Knowledge.
 -[Ansh Panchal] - hey....hello world
 - [Anurag Choudhary] (https://github.com/ansfrprob) - learning something new
 - [carlo saia] (https://github.com/carlosaiaez26) - This is my first contribution
+-[Ayush Kurzadkar](https://github.com/AyushKurzadkar7)- Hello World!!!
