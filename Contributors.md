@@ -9758,3 +9758,4 @@ Brad Nye
 - [Francisco Ribeiro](https://github.com/Pardal24) - Olá pessoal! A minha consciência está presa neste ficheiro...
 - [Abdullah Kılıç](https://github.com/abdullahklctr)
 - [mattkahwa](https://github.com/mattkahwa) - First contribution
+- [Manjeet Janghu](https://github.com/manjeet123-win)
