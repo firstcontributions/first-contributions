@@ -9908,3 +9908,5 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [UD](https://github.com/usha14-git)
 - Gaspard Jaumotte
 - [Mrinal Kumar](https://github.com/mrinalkumar-sys)
+- [Pau Morillas Huerta](https://github.com/PauMorillas) - Hello, this is my first open-source contribution!
+Hey, I'm Pau and this is my first open-source contribution!!
