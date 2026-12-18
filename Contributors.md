@@ -10016,3 +10016,4 @@ Getting started to open source contributions
 - [Nellie](https://github.com/mildly-automated) - Hey friends
 - [Yaman Kashyap] (https://github.com/yamankashyap2912) - first open source contribution! 
 - [Hardesh Agarwal](https://github.com/kinghardesh)
+- [Laxmipriya Mishra](https://github.com/Laxmipriya-coder)
