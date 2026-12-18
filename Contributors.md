@@ -9636,3 +9636,4 @@ Study Things to Acquire Knowledge.
 - [Mao Zihao](https://github.com/cyxeason727-PPM)
 - Staines Pramod - Hello!
 - Atharva - hello world!
+- [Aditya Vineeth](https://github.com/AdiDoesStuff) FIRST CONTRIBUTION LESGOOO Sanjay above me is a chill guy
