@@ -9673,3 +9673,4 @@ hii this is tanu!!
 -[zhiyin188](https://github.com/zhiyin188) - I love playing Hollow Knight
 - [Vishvanathan](https://github.com/SVISHVANATHAN) - Making my first contribution
 [dox404](https://github.com/dox404) - My first open-source contribution!
+- [Anuj Yadav](https://github.com/anuj-yadav-git) - Me name Anuj! nice meet u
