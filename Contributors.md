@@ -9971,3 +9971,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [saina kaveh](https://github.com/saina-kaveh)
 [Ajmera Ashrith](https://github.com/Ashrith04c) - Hello! 
 - [Lovepreet Singh] (https://github.com/itslovepreet1212-stack) - first opensource contribution on tue 15 dec 2026
+- [sri](https://github.com/quanzsri1)
