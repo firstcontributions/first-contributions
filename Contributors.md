@@ -9834,3 +9834,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Dhiransh Jaiswar]https://github.com/Dhiranshjaiswar) - Hi, this is my first open-source contribution!
 - [zpc870921](https://github.com/zpc870921) - Hello!
 - [Mukhiya] (https://github.com/mukhiyajat342-netizen)- make my first contibution 
+- [Aditi] (https://github.com/aditi-Saini31) - hello, new world!
