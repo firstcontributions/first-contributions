@@ -10040,3 +10040,4 @@ Getting started to open source contributions
 - [Francesco Riccio](https://github.com/FranzRiccio) - Hi! :)
 -[SHEJIN M](https://github.com/SHEJIN08)- My first open source contribution!
 - [1mache](https://github.com/1mache/first-contributions) - Heroyam slava!
+- [Alok Chauhan](https://github.com/chauhanalok546-rgb)
