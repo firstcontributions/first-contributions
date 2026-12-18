@@ -9274,3 +9274,4 @@ hi yogi was hear.
 - [Akshata Mishra] (https://github.com/akshatamishra79-svg) - First contribution
 - [Vampy] (https://github.com/vampy-pandya) - Restarting my learning process
 - [Victor Oliveira](https://github.com/victorolliveirazxc-ux)
+- [Harini Thiyagarajan](https://github.com/zzrah07)
