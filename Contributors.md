@@ -10023,3 +10023,4 @@ Getting started to open source contributions
 - [Tzisai] (https://github.com/tzisai) - My first contribution!
 - [DanBFB](https://github.com/DanBFB)
 - [Radhofan Azizi](https://github.com/radhofan)
+- [Douglas Lopez Mena](https://github.com/DouglasPapu) - This is my first contribution, i'm happy!
