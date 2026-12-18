@@ -9560,3 +9560,4 @@ Study Things to Acquire Knowledge.
 - [Pouya Basiri](https://github.com/PouyaBasiri) - First contribution
 - [Mantrinay arbooj](https://github.com/mantrinay)
 - [Muhammad Arsalan](https://github.com/arsalan65312) - My first open-source contribution!
+- [Prakhar](https://github.com/bitsofprakhar) - Hello, this is my first open-source contribution!
