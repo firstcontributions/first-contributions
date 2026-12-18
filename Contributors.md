@@ -9849,3 +9849,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Ertuğrul Kurt](https://github.com/ertugrulkrtofficiall-ai)
 -[Aditi Gupta](https://github.com/aditigupta2007)
 - [Tattvaaaaaaaaa](https://github.com/Tattvaaaaaaaaa)
+- [Ayush](https://github.com/Aayushkd08)- hi i am ayush kumar
