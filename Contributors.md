@@ -9475,3 +9475,5 @@ Lakshay Kumar
 - [SATYA VIKRAM SINGH](https://github.com/satyasingh192008-pixel) - My first open-source contribution.
 - [Himagshu Yadav](https://github.com/Himanshu024-boop) - Hello from NIAT!
 - [Mahika Bommana](https://github.com/mahika74)
+- [Johana] - Hi There!
+- [Sumith Kumar Gupta] (https://github.com/guptXbytes) - Hello everyone, Orewa Sumith!! helo
