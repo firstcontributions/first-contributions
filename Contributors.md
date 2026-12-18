@@ -9825,3 +9825,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
    [Sonika] (https://github.com/Sonika1510)-"first Contribution"
 - [Blake] (https://github.com/Ng173) -my first contribution
 - [John Lee](https://github.com/iplanetcn) - Hi, this is my first open-source contribution!
+- [Yeigal](https://github.com/Yeigal1345) - this my first contribution
