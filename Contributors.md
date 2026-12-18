@@ -10061,3 +10061,4 @@ Getting started to open source contributions
 - [Ronak Bodar](https://github.com/ronakbodar99)
 - [Lyhour] (https://github.com/1yhour) - First contribution
 - [Johnny](https://github.com/jshen130) - greetings
+- [Sumedh](https://github.com/Sumedhgohad) - learning open source
