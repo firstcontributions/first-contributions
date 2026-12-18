@@ -9394,3 +9394,4 @@ Lakshay Kumar
 - [John_Abhishek](https://github.com/johnabhishek002)HeyBuddy
 - [ritesh](https://github.com/rutehcody) My first contribution
 -[Seershika](https://github.com/siri29396-afk/first-contributions.git)
+- [Onskuz](https://github.com/Onskuz)
