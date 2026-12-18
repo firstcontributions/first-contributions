@@ -9802,3 +9802,4 @@ Brad Nye
 - [Nikkey Jindal](https://github.com/Nikkey-jindal) - My first open-source contribution!
 - [Samar Raj](https://github.com/samarrajx) - Hi, this is my first open-source contribution!
 - [Kirti Agarwal](https://github.com/kirtiverse-maker)
+- [Archit Singh](https://github.com/archit0706) - Hello!! This is Archit & this is my first open-source contribution!
