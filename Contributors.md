@@ -9954,3 +9954,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [Aditya Anand](https://github.com/adityyanand)
 - [Arpita Ghatge](https://github.com/arpitaghatge28-collab) - India
 - [Srinandan](https://github.com/nxndxnn)
+- [Jinal Shah](https://github.com/Jinal-Shah-2K6) - Hii All!
