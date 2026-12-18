@@ -9485,3 +9485,4 @@ Lakshay Kumar
 lancauuu
 - [BlueB] (https://github.com/blue42674-a11y) - Start of my Adventure!!!
 - [junior]
+-[sruthi sri] (https://chatgpt.com/c/6ae17640-f8f0-83ee-b482-f07fc9aac63c)
