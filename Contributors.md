@@ -9990,3 +9990,4 @@ Getting started to open source contributions
 - [Adam Sawyer] - Hello, this is my first contribution to open source on github
 - [kavya Tanigadapa](https://github.com/kavyatanigadapa) - Happy to contribute
 - [Karthika C](https://github.com/Karthika5150) - Hellooooo!
+[Rima](https://github.com/Rima200512)
