@@ -9505,3 +9505,5 @@ aaaaa
   [Sriraksha](https://github.com/hgsriraksha)-Hi, i am sriraksha this is my first contribution to open source...!
 - [Tuan Anh Ta] (https://github.com/schmanheq) - Gotta start somewhere, happy coding everyone!
 - [Bilal Ramzy] - Hii, that's my first Contribute (https://github.com/BilalRamzy)
+- [Vampy](https://github.com/vampy-pandya) - Restarting my learning process
+- [Alex Nair](https://github.com/Alex-Nair) - First time contributing, excited to start doing more.
