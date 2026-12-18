@@ -10008,3 +10008,4 @@ Getting started to open source contributions
 - [Deep Aditya](https://github.com/adityadeep119-spec)
 - [purrrotocol](https://github.com/purrrotocol)
 - [Omkar Jadhao](https://github.com/omkar628)
+- [gurjarutkarsh](https://github.com/gurjarutkarsh) - Namaste!
