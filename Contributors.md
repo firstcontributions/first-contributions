@@ -9501,3 +9501,4 @@ aaaaa
   [H G Sriraksha](https://github.com/hgsriraksha)- hi this is my first open-source contribution!
 - [Ahmed Eid](https://github.com/AhmedE1234)
 - [Pranav Desai](https://github.com/Pranavd500)- my first open source contri ...lessgoooo
+- [Minseo Kim](https://github.com/oesmln)
