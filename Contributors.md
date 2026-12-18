@@ -9687,3 +9687,4 @@ hii this is tanu!!
 small contribution towards my lerning
 - [Mohib ul Haq] (https://github.com/muhib360) - excited for my first open source contribution. Many more are coming.
 - Cristian Paun
+- [Ricardo] (git@github.com:rickyascanio/first-contributions.git) - My first contribution exercise!
