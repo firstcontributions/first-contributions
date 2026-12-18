@@ -9413,3 +9413,4 @@ Lakshay Kumar
 -[Maneesha](https://github.com/luckycuty123456789-web)''This is my first open source contribution on github
 -[Bhavitha](https://github.com/itsbhavithaaura-coder)''This is my first open source contribution on github
 -[Gnana Sarojini](https://github.com/gnanasarojini)"This is my first open source contribution on github"
+-[teja](https://github.com/ejjagiriteja/first-contributions.git) "this is my first contribution on git hub"
