@@ -9800,3 +9800,4 @@ Brad Nye
 - [InFlameTr](https://github.com/InFlameTr) - First of many I hope!
 - [Krishna](https://github.com/SurojKrishnaChaitanya) - Beginning something crazy
 - [Nikkey Jindal](https://github.com/Nikkey-jindal) - My first open-source contribution!
+- [Samar Raj](https://github.com/samarrajx) - Hi, this is my first open-source contribution!
