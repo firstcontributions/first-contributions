@@ -10037,3 +10037,4 @@ Getting started to open source contributions
 - [Mahir Foysal](https://github.com/mahir-foysal1806)
 - [Boomika S](https://github.com/boomiikas)
 - [Shamit] (https://github.com/SG1910-tech) - No clue how I did ts.
+- [Francesco Riccio](https://github.com/FranzRiccio) - Hi! :)
