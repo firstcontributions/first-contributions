@@ -9859,3 +9859,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Kishan Vardhan](https://github.com/dalabrondog)-first contribution
 - [Mayank Verma](https://github.com/mayankver008) -This is my first contribution and my first step in this field.
 - [Tejashvi Davda](https://github.com/dashboard) - Hi.
+- [rushyendrab](https://github.com/rushyendrab)
