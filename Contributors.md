@@ -9549,3 +9549,4 @@ Asiri Abayakoon - MeRpHiE
 Study Things to Acquire Knowledge.
 - [Dave Espiritu](https://github.com/Azel791)
 - [JESHWATF](https://github.com/JESHWATF) - Hello! This is my first open-source contribution!
+- [Harsh Sharma](https://github.com/HarshhSharmaa) - Revampin
