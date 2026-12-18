@@ -9888,3 +9888,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Marcos Jesús Ríos Durán](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
+- [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
