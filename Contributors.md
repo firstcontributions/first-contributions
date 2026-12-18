@@ -9794,3 +9794,4 @@ Brad Nye
 - [Saumya] (https://github.com/saumya1singh) - welcome to class!
 -[Shweta Kumari](http://github.com/Shwetaa-coder)
 - [Bhavesh Vadnere](https://github.com/BhaveshVadnere2365) - Hello! This is my first open-source contribution!
+- [Regan Jesuraju](https://github.com/ItzMeBeasT) - My first open-source contribution! Excited to begin my journey.
