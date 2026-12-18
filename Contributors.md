@@ -9615,3 +9615,4 @@ Study Things to Acquire Knowledge.
 - Роман (oirt990)
 - [Anjali Rai](https://github.com/Rai-Anjali) - Hello!
 - [Trijal Goel](https://github.com/trijalgoel216-ai) - making my first contribution
+- [Bharathi Doma](https://github.com/BharathiTech7)
