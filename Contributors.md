@@ -9924,3 +9924,4 @@ Hey, I'm Pau and this is my first open-source contribution!!
 - [Ivan22748](https://github.com/Ivan22748) - Privet myurlyki 0-0
 - [Anan](https://github.com/PanzerFaustAnan) - Hasta luego!
 - [shawn] (https://github.com/itshawn-019) - 1st contribution
+- [Mahdi Akhtari](https://github.com/MahdiAkhtari-ca)
