@@ -9907,3 +9907,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Prajwal](https://github.com/prajwal123) - How is it going !!!
 - [UD](https://github.com/usha14-git)
 - Gaspard Jaumotte
+- [Mrinal Kumar](https://github.com/mrinalkumar-sys)
