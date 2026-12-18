@@ -178,6 +178,7 @@ Alliance Ngoy Muya
 - [Muhammad Maaz](https://github.com/MuhammadAI_Expert) - I want to became world best AI engineer
 - Hiii
 - [Pandiri Jaswanth Kumar](https://github.com/JaswanthhKumar22) Hey this is my first contribution
+- [Cedric Dela Cruz](https://github.com/Sugee0) LET'S GOOOOOO
 - [Saman Seyf](https://github.com/Sam123-Tech123)
 - [Rudroju Badrinath](https://github.com/BadrinathRudroju) Let's go!!
 - [Fran Dello](https://github.com/VronyX) My 
