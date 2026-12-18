@@ -10041,3 +10041,5 @@ Getting started to open source contributions
 -[SHEJIN M](https://github.com/SHEJIN08)- My first open source contribution!
 - [1mache](https://github.com/1mache/first-contributions) - Heroyam slava!
 - [Alok Chauhan](https://github.com/chauhanalok546-rgb)
+-  [Soham Sen](https://github.com/BloodRaven5551)
+-  [Mithul Kiruthik](https://github.com/mithulbsmk1911711-cmd)
