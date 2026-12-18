@@ -9565,3 +9565,4 @@ Study Things to Acquire Knowledge.
 - [Gourav Kar ] - Hii everyone, thankyou for my first Contribution
 - [Rhutvik Hegde](https://github.com/RhutvikH) - contrib number 1 lesgooo!!!
 - [MVR]
+- Meenakshi - Hi, this is my first open-source contribution!
