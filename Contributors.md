@@ -9783,3 +9783,4 @@ Brad Nye
 - [Adonai Castro] (https://github.com/adonaaai) - Look mom, your son made his first contribution!
 - [MathewCrow](https://github.com/MathewCrow) - Polska GUROM!
 - [Neha Niphade](https://github.com/Neha-Niphade)
+- [Josue Audor](https://github.com/Cronna-soft) - Hola, este es mi primera colaboración en un proyecto Open Source
