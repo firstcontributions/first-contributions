@@ -9715,3 +9715,4 @@ Brad Nye
 - [KamadoTanjiro](https://github.com/BruceNeo)
 - [anjana-oss](https://github.com/anjana-oss) - Hello!
 - [Marvin] lets gooooo
+-[MennoAgema](https://github.com/MennoAgema/first-contributions.git)
