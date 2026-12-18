@@ -10068,3 +10068,4 @@ Getting started to open source contributions
 - [Iván](https://github.com/iivv02MTB)
 - [Soumya](https://github.com/Soumya-205)
 - [Callichthyidae](https://github.com/Callichthyidae) - How did i get here:)???
+- [Jasdeep Singh](https://github.com/jasdeepsingh121207)
