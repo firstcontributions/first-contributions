@@ -9526,3 +9526,4 @@ aaaaa
 - [Himank Singh](https://github.com/himanksingh2024-svg)
 - [nijatyus] (https://github.com/nijatyus)
   [Yashraj](https://github.com/ShivamNotfound) - Hello, have a good day!
+- [Meg Alarcon](https://github.com/miguella5230) - Hello! First contribution! Many more to come!
