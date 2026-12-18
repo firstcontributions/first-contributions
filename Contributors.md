@@ -9764,3 +9764,5 @@ Brad Nye
 - [Hardik_Jain](https://github.com/Hardik-dot-Jain)
 -[Anisha](https://github.com) 
 - [CJ-cfcd](https://github.com/cdfd426-beep) - My first pr practice
+- Farhan Riaz
+- [Kutloan0](https://github.com/Kutloan0) 
