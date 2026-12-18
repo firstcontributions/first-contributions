@@ -10032,3 +10032,4 @@ Getting started to open source contributions
 - [Mon3tr12](https://github.com/Mon3tr12) - Hello, github!!!this is my first open-source contribution!
 - [hy7031](https://github.com/hy7031) - Hello World!
 - [Anuja Bhoskar](https://github.com/anuja-bhoskar139) - Hiii, I am Anuja and this is my first contribution in open source.
+- [Olga Lapovsky](https://github.com/olg200492)
