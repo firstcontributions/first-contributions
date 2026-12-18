@@ -9543,3 +9543,4 @@ Asiri Abayakoon - MeRpHiE
 - [Anshika Jain](https://github.com/anshikajain19) - hey there!!
 - [Juttu Thirupathi](https://github.com/Thirupathi-830) - My first contribution.
 - [Bobsnwn5](https://github.com/Bobsnwn5) - hi im bobs yeeiii uwu
+- [Simão] (https://github.com/Simao-PB)
