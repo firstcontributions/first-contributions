@@ -9672,3 +9672,4 @@ hii this is tanu!!
 - [Priyanshu Maithani](https://github.com/priyanshumaithani-dev)
 -[zhiyin188](https://github.com/zhiyin188) - I love playing Hollow Knight
 - [Vishvanathan](https://github.com/SVISHVANATHAN) - Making my first contribution
+[dox404](https://github.com/dox404) - My first open-source contribution!
