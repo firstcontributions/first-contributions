@@ -9623,3 +9623,4 @@ Study Things to Acquire Knowledge.
 - [Priyanshu Mehta]
 - [Muhammad Faizan](https://github.com/mfaizanminhas20-prog)
 - [Allen Bersho](https://github.com/allenbersho) - First open source contribution!! HI GITHUB i have officially landed here!! 
+- [Palak Ahuja] - Hi
