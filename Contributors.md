@@ -9609,3 +9609,4 @@ Study Things to Acquire Knowledge.
 -[Rishabh Onkar](https://github.com/onkarrishabh) - Hi im Rishabh Onkar !
 - [puddingnana](https://github.com/puddingnana)-Hello world.This is Nancy first step!
 - [Ashfak](https://github.com/aashfaak)
+- [Ayush Sahu](https://github.com/ayushsahus2007-commits) - Hannn jiii ki haal aaaa!!!!
