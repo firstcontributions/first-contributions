@@ -9533,3 +9533,4 @@ aaaaa
 - [Rohit Saroha](https://github.com/Saroha467227)
 - [radiumfox](https://github.com/radiumfox) - Hello there :)
 - [VitokoDP](https://github.com/VitokoDP) - Learning about github
+- [Alexis Pintor](https://github.com/Alexis-Pintor) - Hello, this is my first contribution 
