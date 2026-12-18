@@ -9525,3 +9525,4 @@ aaaaa
 - [Julian Dorado](https://github.com/jdpdev8) - Hola, first contribution ever!
 - [Himank Singh](https://github.com/himanksingh2024-svg)
 - [nijatyus] (https://github.com/nijatyus)
+  [Yashraj](https://github.com/ShivamNotfound) - Hello, have a good day!
