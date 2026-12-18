@@ -9778,3 +9778,4 @@ Brad Nye
 [Raghvendra](I am inevitable)
 - [Antaricksh Dev](https://github.com/mard69)
 - [Ananya](https://github.com/ananya324) - making my first contribution
+- [Ananya Kumari](https://github.com/ananyaf07-bit) "Let's start contributing to Open Source"
