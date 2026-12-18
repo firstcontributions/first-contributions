@@ -9645,3 +9645,4 @@ Study Things to Acquire Knowledge.
 - [Sahil Kar](https://github.com/sahilkar123)
 - [Dhruvvv](https://github.com/DhruvPatil123)
 - [Jawad Erfani](https://github.com/jawad-erfani)
+- [Bhalachandara-Reddy-Munakala](https://github.com/Balu-Munakala) - Computer Science was my parents' choice, but giving up will never be mine.
