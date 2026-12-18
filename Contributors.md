@@ -9846,3 +9846,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Barath Krishnamurthi](https://github.com/barath-krishnamurthi-s) - My first open-source contribution!
 - [Praveen](https://github.com/praveen2410-pk)
 - [Kathin-M](https://github.com/Kathin-M)
+- [Ertuğrul Kurt](https://github.com/ertugrulkrtofficiall-ai)
