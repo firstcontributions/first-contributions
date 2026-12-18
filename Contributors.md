@@ -4976,6 +4976,7 @@ andrewcodess
 - [Usman Malik] (https://github.com/usmanmalik10/)
 - [Leandro R](http://github.com/leandrortavano)
 - [Lakshya] (https://github.com/lakshya2851)
+- [Jasdeep Singh](https://github.com/jasdeepsingh121207)
 - [Lemontree](https://github.com/Lemontree7981)
 - [Lenin Goud Athikam](https://github.com/leninathikam)
 - [Leon](https://github.com/Leonels12)
