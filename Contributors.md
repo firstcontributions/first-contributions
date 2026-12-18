@@ -9851,3 +9851,4 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Tattvaaaaaaaaa](https://github.com/Tattvaaaaaaaaa)
 - [Ayush](https://github.com/Aayushkd08)- hi i am ayush kumar
 - [Gladwin Lewis Minj](https://github.com/gladwinlewisminj-star) - Hello Excited for open source!
+- [Pawan Shrivas](https://github.com/pawanshrivas7)
