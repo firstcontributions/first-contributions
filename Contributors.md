@@ -9735,3 +9735,4 @@ Brad Nye
 - Mickel Jackson Lover - my first open source contribution!
 - [Nallari Gowri Sankar](https://github.com/bloodyromeo) - Hello! Boys & Girls
 - [Kartik Mathur](https://github.com/kartik200731mm-hue) MY FIRST OPEN SOURCE CONTRIBUTION
+- [Aisulu] (https://github.com/aisulu-kanatova) - making my first contribution
