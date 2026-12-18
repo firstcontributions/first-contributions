@@ -9545,3 +9545,5 @@ Asiri Abayakoon - MeRpHiE
 - [Bobsnwn5](https://github.com/Bobsnwn5) - hi im bobs yeeiii uwu
 - [Simão] (https://github.com/Simao-PB)
 - [Blackspace2](https://github.com/Blackspace2)
+- [In2k26](https://github.com/In2k26) -
+Study Things to Acquire Knowledge.
