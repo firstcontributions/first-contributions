@@ -9749,3 +9749,4 @@ Brad Nye
 - [Ziyun Tang](https://github.com/ytxz123) - Hello everyone, this is the first contribution from a handsome guy.
 - [Nguyễn Hoàng Minh Dũng](https://github.com/NguyenHoangMinhDung277)
 - [Ebun Oludemi](https://github.com/ebunnn)
+- [James Sun](https://github.com/SpiralPixel) - yoyoyo
