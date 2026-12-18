@@ -10056,3 +10056,4 @@ Getting started to open source contributions
 - [Ankush Dhiman](https://github.com/dhiman31)
 - [Jeevan Sagale](https://github.com/jeevansagale) Happy for my first contribution and will do it again.
 - [Diego Almeida](https://github.com/diegosga) Primeira contribuição!!!
+- [Septian Medio] (https://github.com/septianmedio) - Hi, I'm Dio. This is my first open-source contribution! I hope the next one will be the real contribution I can make. Let's connect [LinkedIn] (https://www.linkedin.com/in/septianmedio)
