@@ -9573,3 +9573,4 @@ Study Things to Acquire Knowledge.
 - [mohammedaliiiy](https://github.com) - First day on the internet, apparently.
 - [fazliddinovahilola](https://github.com/fazliddinovahilola) - Hello, this is my first open-source contribution!
 - [Mallipeddi Bhavagna Sai](https://github.com/MBS-V) - Yaay, My first open source contribution 12/5/26
+- [Sai Shreenithi](https://github.com/saishreenithikamal-sketch)
