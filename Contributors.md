@@ -9787,3 +9787,4 @@ Brad Nye
 [Dan T](https://github.com/DanThurlbeck) 
 - [Durgesh Kumar](https://github.com/cooldurgeshkumar2007-web)
 - [Tarun Kumar](https://github.com/btarunkumar) - Hey, It's  my first open-source contribution!
+- [Kishan Pratap Singh](https://github.com/kis-n01) - Hello! to other contributors.
