@@ -10060,3 +10060,4 @@ Getting started to open source contributions
 - [Divya Racha](https://github.com/divya-racha)
 - [Ronak Bodar](https://github.com/ronakbodar99)
 - [Lyhour] (https://github.com/1yhour) - First contribution
+- [Johnny](https://github.com/jshen130) - greetings
