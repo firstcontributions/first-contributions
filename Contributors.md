@@ -1062,7 +1062,7 @@ Arise
 - [Nishant-Kumar](https://github.com/kumarnis89) My first contribution
 
 -[ShanmukhSai-tech09](https://github.com/ShanmukhSai-tech09) My first github Contribution
-
+-[aneyabaj](https://github.com/aneyabaj) First contribution
 -[veera-siva](https://github.com/veerasivapampana-cloud/)My first contribution to hacktoberfest
 -[Lakshita S](https://github.com/lakshita-07) My first contribution!
 -[AliAzhari-17](https://github.com/AliAzhari-17) My first contribution!
