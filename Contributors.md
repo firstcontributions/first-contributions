@@ -10075,3 +10075,4 @@ Getting started to open source contributions
 - [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
 - [Jagannath] (https://github.com/Jagann10) - It is my first contribution
 - [李橦炘](https://github.com/ltx-202432110105)
+- [fazzaan](https://github.com/fazzaan) - finally committing to a promise from 15 years ago!
