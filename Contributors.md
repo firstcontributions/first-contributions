@@ -10056,7 +10056,7 @@ Getting started to open source contributions
  [Navadeep](https://github.com/navadeep-karnakota) Hi  I am  Navadeep new to OpenSource
 - [Sunil](https://github.com/sunil-120) this is pretty cool
 - [Bonnie](https://github.com/Bonnie-rs)
-- [Om Ingle](https://github.com/ombuilds) This feels great !!
+- [Om Ingle](https://github.com/ombuilds) This feels great !! Yeah
 - [Gurucharan](https://github.com)
 - [Kumar Aarambh](https://github.com/KumarAarambh) - My first contribution!
 - [Ankush Dhiman](https://github.com/dhiman31)
