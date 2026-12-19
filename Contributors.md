@@ -484,7 +484,7 @@ kyle-xa
 - [Kosuri Surya Teja Varma](https://github.com/kstvarma) - My first open source contribution
 -[Soham Gaikwad](https://github.com/anjalpawar-ux) - My first contribution
 - [Kaustubh Dayma](https://github.com/Kaustubh0511) - This is my first contribution
-- [rrtka](https://github.com/rrtka) - My first open-source contribution!
+- [rrtka](https://github.com/rrtka) - My first open-source contribution
 - Antony
 - Cartesius
 - HoangVuPola
