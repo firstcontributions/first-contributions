@@ -59,6 +59,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - Srinitha Venkat
 - JJ - Frist Contribution. Exited to do many more!
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
+- [Nasar Ali-Khan](https://github.com/kalikhan) - I am Nasar. This is my first contribution.
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
 - [Spandana Ponna](https://github.com/Spandanaponna)
@@ -9885,7 +9886,7 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | ðŸŽ‰ "My first step into open source, but definitely not my last!"
-- [Marcos Jesús Ríos Durán](https://github.com/Marcos-Jesus-Rios-Duran)
+- [Marcos Jes s R os Dur n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
