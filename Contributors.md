@@ -10082,6 +10082,7 @@ Getting started to open source contributions
 - [Girishwar Karthick V](https://github.com/girish-2207) - Hello World :>
 - [Seprendipity-jin](https://github.com/Seprendipity-jin) - 你好，这是我第一次贡献！
 - [Jagannath] (https://github.com/Jagann10) - It is my first contribution
+- [Vishal Maurya](https://github.com/vishal6387447174-oss)
 - [李橦炘](https://github.com/ltx-202432110105)
 - [fazzaan](https://github.com/fazzaan) - finally committing to a promise from 15 years ago!
 - [Ritika Parekh](https://github.com/sleuthsister) - Hii, this is me trying a contirbution! 
