@@ -32,7 +32,10 @@ jobs:
             const isLinesChangedUnderThreshod = (additions < 5 && deletions < 4);
 
             core.setOutput('only_contributors', isOnlyContributors && isLinesChangedUnderThreshod);
-            core.setOutput('filenames', filenames.join(', '));
+            // Keep the file list as JSON. A file name can contain a comma,
+            // a newline, or Markdown characters, and those characters must
+            // not be able to change the shape of the review comment.
+            core.setOutput('filenames', JSON.stringify(filenames));
 
             const moreLineChanged = (isOnlyContributors && !isLinesChangedUnderThreshod)
 
@@ -43,7 +46,10 @@ jobs:
             core.setOutput('isMultipleFilesChanged', !isOnlyContributors)
             
             if (!isOnlyContributors) {
-              console.log(`Validation Failed: Files changed: ${filenames.join(', ')}`);
+              const logFilenames = JSON.stringify(filenames)
+                .replace(/\u2028/g, '\\u2028')
+                .replace(/\u2029/g, '\\u2029');
+              console.log(`Validation Failed: Files changed: ${logFilenames}`);
             }
 
       # Merge the pull request if it only modifies the Contributors.md file or if it fail to do then drop failure message as post 
@@ -196,19 +202,42 @@ jobs:
             let labels = [];
             let isReviewRequired = false;
 
+            const longestBacktickRun = (value) => {
+              const runs = String(value).match(/`+/g) || [];
+              return runs.reduce((longest, run) => Math.max(longest, run.length), 0);
+            };
+
+            const displayString = (value) => JSON.stringify(String(value))
+              .replace(/\u2028/g, '\\u2028')
+              .replace(/\u2029/g, '\\u2029');
+
+            const fencedBlock = (value, language = '') => {
+              const text = String(value);
+              const fence = '`'.repeat(Math.max(3, longestBacktickRun(text) + 1));
+              return `${fence}${language}\n${text}\n${fence}`;
+            };
+
+            const parseFileNames = (value) => {
+              try {
+                const parsed = JSON.parse(value || '[]');
+                return Array.isArray(parsed) ? parsed.filter((file) => typeof file === 'string') : [];
+              } catch (error) {
+                core.warning(`Could not parse the changed file list: ${error.message}`);
+                return [];
+              }
+            };
 
             if(isMultipleFilesChanged){
-              // Get files from env (safe from injection)
-              const filesString = process.env.RAW_FILES || "";
+              // The file names come from the pull request and must not be
+              // treated as Markdown. JSON keeps each name on one line, and the
+              // fenced block gets a fence longer than any backtick run in the
+              // names so a file name cannot close the block.
+              const files = parseFileNames(process.env.RAW_FILES);
+              const fileList = files.length > 0
+                ? fencedBlock(files.map((file) => displayString(file)).join('\n'), 'text')
+                : '_The changed file list could not be read._';
 
-              // Format file list
-              const fileList = filesString
-                .split(', ')
-                .filter(f => f.trim() !== "")
-                .map(file => `- ${file}`)
-                .join('\n');
-
-              body = `### 🌟 Hello @${username}! \n\nThank you for this contribution. Since this PR modifies files beyond the tutorial (\`Contributors.md\`), I've flagged this for a **manual review** by our maintainers. \n\nThe following files were changed:\n\n${fileList} \n\nWe appreciate you helping improve the project!`;
+              body = `### 🌟 Hello @${username}! \n\nThank you for this contribution. Since this PR modifies files beyond the tutorial (\`Contributors.md\`), I've flagged this for a **manual review** by our maintainers. \n\nThe following files were changed:\n\n${fileList}\n\nWe appreciate you helping improve the project!`;
               labels = ['👩‍💻 waiting for review'];
             
             } else if (!isMultipleFilesChanged && isMultipleLinesChanged){
@@ -217,13 +246,18 @@ jobs:
               let diffBlock = "";
               
               if (totalChanges > 0 && totalChanges <= 5) {
-                const { data: files } = await github.rest.pulls.listFiles({
+                const { data: changedFiles } = await github.rest.pulls.listFiles({
                    owner: context.repo.owner, repo: context.repo.repo, pull_number: pr.number
                  });
-                
-                const patch = files[0]?.patch ? `\`\`\`diff\n${files[0].patch}\n\`\`\`` : "_No preview available_";
 
-                diffBlock = `\n\n**Preview of changes:**\n${patch}`;
+                const patch = changedFiles[0]?.patch;
+
+                // A diff can contain backticks. Use a fence that is longer
+                // than every backtick run in the patch so the patch cannot
+                // close the block and become active Markdown.
+                diffBlock = patch
+                  ? `\n\n**Preview of changes:**\n${fencedBlock(patch, 'diff')}`
+                  : `\n\n**Preview of changes:**\n_No preview available_`;
 
               } else{
                 diffBlock = `\n\nNo preview available.`;
