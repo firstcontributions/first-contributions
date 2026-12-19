@@ -10084,3 +10084,4 @@ Getting started to open source contributions
 - [Rohini Sharanya P](https://github.com)
 - [Ashay Deshpande](https://github.com/ashaydeshpande31)
 - [Abhay Kumar](https://github.com/glitchoff)
+- [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
