@@ -257,6 +257,7 @@ David Dorian
 - [some049there](https://github.com/some049there) - My first open-source contribution!
 -[Mahima Allu](https://github.com/mahimaallu16)-My first open-source contribution.
 - [Geyek Ulrich Armel](https://github.com/Ulricharmel001) - My first open source contribution!
+- [KRISHNA MANOHAR](- MY FIRST OPEN SOURCE CONTRIBUTION WITH HELP HAMMY CODE AND GUIDANCE OF BHARGAV ANNA)
 - [Tobi Onikoyi](https://github.com/R-0nidesign) - My first open-source contribution!
 - [Kais Shaikh](https://github.com/kais7sys) - Here it goes!
 - [Anurag Bhanderi](https://github.com/AnuragBhanderi)
