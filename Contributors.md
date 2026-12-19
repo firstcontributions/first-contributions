@@ -10098,7 +10098,7 @@ am shruti
 - [jeremeyalexander](https://github.com/jeremeyalexander) - first contribution
   [Rasha](https://github.com/rsokkari)
 - [Navin Patel](https://github.com/navinp24) - Hi, this is my first contribution.
-- [Asritha Morampudi] (https://github.com/Asrithasaib6) - Hello open source World!
+- [Asritha Morampudi] (https://github.com/Asrithasaib6) - Hello open source World! Hii
 - [Tehreem Shahbaz](https://github.com/Tehreem-Shahbaz)
 - [banaiwanqi] (https://github.com/banaiwanqi) - my first contribution
 - [HemanthReddy] (https://github.com/Hemanth-Reddy-hue) - Hey Folks,Lets keep adding names
