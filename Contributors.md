@@ -9895,6 +9895,7 @@ Learning
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | 🎉 "My first step into open source, but definitely not my last!"
 - [Marcos Jes�s R�os Dur�n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
+- [Vaibhav](https://github.com/VaibhavRajDwivedi) - First open-source contribution!
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
 - [Arzou-Shamsi](https://github.com/Arzou-Shamsi) - Hello, this is my first open-source contribution!
