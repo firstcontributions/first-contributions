@@ -10154,6 +10154,7 @@ Learning to open source
 [Rupali Jagtap](https://github.com/rupalijagtap09)
 - [Vedika Seth](https://github.com/vedikaseth15) - Hello everyone! Starting my open-source journey with my first contribution!
 - [arihant kumar utsav](https://github.com/arihant-kumar-utsav)
+- [hjmshcbpzt-netizen](https://github.com/hjmshcbpzt-netizen)
 - [Abhishek R](https://github.com/shek-1375) - Hi guys starting day 1
 - [Laiba Mushtaq](https://github.com/binarylaiba) - Hi everyone! Excited to make my first open-source contribution and learn with the community!
 - [Dilip](https://github.com/i-amdilip) - This is my first thing in open source wish me luck for my future journey !!!
