@@ -10135,3 +10135,4 @@ Learning to open source
 - [Juyyyya](https://github.com/Juyyyya) - This is my first open source contribution. Happy to join the open source community!
 -[Ashvitha]-HI!this is my first contribution.iam happy to do this Thank you.
 - [qwheel](https://github.com/qwheel) - This is my first open source contribution, made as part of a course task.
+- [Tanmay](https://github.com/Tanmay1123) - hey guys this is tanmay here, i am making my first open source contribution.
