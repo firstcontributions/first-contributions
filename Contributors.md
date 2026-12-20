@@ -10142,3 +10142,4 @@ Learning to open source
 - [Tanmay](https://github.com/Tanmay1123) - hey guys this is tanmay here, i am making my first open source contribution.
 [Rupali Jagtap](https://github.com/rupalijagtap09)
 - [Vedika Seth](https://github.com/vedikaseth15) - Hello everyone! Starting my open-source journey with my first contribution!
+- [arihant kumar utsav](https://github.com/arihant-kumar-utsav)
