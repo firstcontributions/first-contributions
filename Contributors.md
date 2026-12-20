@@ -30,6 +30,7 @@
 [Louis Paul](/github.com/sirPP) Digitalization of systems
 - [Gustavo Santos](https://github.com/GustaFocado) - Oi Mundo!
 - Farhan Riaz 
+-yuying
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
@@ -1019,6 +1020,7 @@ Arise
 - [Subham](https://github.com/msubhammsubham31-gif/) Hacktober Contri
 - mckayla ashley
 - Ankit Patel
+-taishan
 -[Harshita]
 - [Vihaan](https://github.com/vdtp69-dev)
 -[Hart Joel] (https://github.com/HartJoel)
