@@ -10164,3 +10164,4 @@ Learning to open source
 - [Rejwan](https://github.com/islam99-del)
 - [Adithya M Suresh](https://github.com/msureshadithya-sudo)
 - [Sahil Gupta](https://github.com/Sahilgupta73) - Hi guys, this is my first contribution on GitHub!
+- [Khushi Singh] (https://github.com/Khushisingh-dev) - First Contribution
