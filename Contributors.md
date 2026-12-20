@@ -10104,6 +10104,10 @@ Getting started to open source contributions
   His punishment was to push a massive boulder up a mountain.
   Every time he neared the summit, the boulder rolled back down, forcing him to repeat the task forever.
   His story symbolizes the absurdity of human existence, where we search for meaning in an endless cycle of struggle.
+  GitHub tip: branch from main, give the branch a clear name, and keep each pull request to one change.
+  Write a commit message that says what changed and why.
+  Check your diff before you push, so there are no accidental changes mixed in.
+  Link the issue in the pull request body, like Closes #123, so maintainers can track it.
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
 am shruti
