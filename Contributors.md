@@ -10141,3 +10141,4 @@ Learning to open source
 - [qwheel](https://github.com/qwheel) - This is my first open source contribution, made as part of a course task.
 - [Tanmay](https://github.com/Tanmay1123) - hey guys this is tanmay here, i am making my first open source contribution.
 [Rupali Jagtap](https://github.com/rupalijagtap09)
+- [Vedika Seth](https://github.com/vedikaseth15) - Hello everyone! Starting my open-source journey with my first contribution!
