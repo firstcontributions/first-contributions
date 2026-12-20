@@ -50,6 +50,21 @@ When contributing, adhere to the project’s guidelines:
 *   Test Your Changes: Ensure your changes don’t break existing functionality.
 *   Submit a Pull Request (PR): Write a clear PR description, reference related issues, and be open to feedback.
 
+## How to Get Your Contribution Approved
+
+Maintainers are volunteers with limited time. A little coordination before you write code makes approval much more likely.
+
+*   **Check what already exists.** Search open and closed issues and pull requests before starting. If someone already reported or fixed it, add to that thread instead of opening a duplicate.
+*   **Open an issue when the change is not tracked yet.** Describe the problem, the expected behavior, and how you plan to fix it. Small, obvious fixes can usually go straight to a pull request.
+*   **Ask before you start on non-trivial work.** A comment like "I would like to work on this, here is my plan" lets maintainers redirect you before you spend hours. If the project asks for approval, wait for a reply. Silence is not approval.
+*   **Read the project's rules while you wait.** `CONTRIBUTING.md`, the code of conduct, and the existing code around your change tell you what style and tests are expected. You can prepare your change locally without opening a PR.
+*   **Submit a focused pull request.** Link the issue (`Closes #123`), explain what changed and why, and keep unrelated edits out of the diff.
+*   **Respond to every review comment.** Push fixes to the same branch and the pull request updates automatically. Resolve a conversation only after you have addressed it.
+*   **Disagree with evidence, then defer.** If you think a review comment is wrong, explain why with a test or a link. Maintainers have the final say; it is their project.
+*   **Follow up once, politely.** If a PR stalls, one reminder after a week or two is fine. More than that becomes noise.
+
+No reply for a few days usually means the maintainer is busy, not that your work was rejected. Keep the branch up to date and move on to another issue in the meantime.
+
 ## Tips for Success in Open Source
 
 - Communicate effectively: Be respectful and professional in all interactions, ask questions when requirements are unclear, thank reviewers for their time and feedback, and stay patient during the review process.
