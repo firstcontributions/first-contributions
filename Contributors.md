@@ -10112,9 +10112,6 @@ Getting started to open source contributions
 - [Abhay Kumar](https://github.com/glitchoff)
   "I’ve only lived 18 years but I don’t want to change any of them. They’re all part of my life, even the failures." - *Makise Kurisu*
   Sisyphus, a king in Greek mythology, was punished by the gods for his deceit and defiance.
-  His punishment was to push a massive boulder up a mountain.
-  Every time he neared the summit, the boulder rolled back down, forcing him to repeat the task forever.
-  His story symbolizes the absurdity of human existence, where we search for meaning in an endless cycle of struggle.
   GitHub tip: branch from main, give the branch a clear name, and keep each pull request to one change.
   Write a commit message that says what changed and why.
   Check your diff before you push, so there are no accidental changes mixed in.
