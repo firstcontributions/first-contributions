@@ -9902,7 +9902,7 @@ Learning
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | 🎉 "My first step into open source, but definitely not my last!"
-- [Marcos Jes�s R�os Dur�n](https://github.com/Marcos-Jesus-Rios-Duran)
+- [Marcos Jes s R os Dur n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Vaibhav](https://github.com/VaibhavRajDwivedi) - First open-source contribution!
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
@@ -10144,3 +10144,4 @@ Learning to open source
 [Rupali Jagtap](https://github.com/rupalijagtap09)
 - [Vedika Seth](https://github.com/vedikaseth15) - Hello everyone! Starting my open-source journey with my first contribution!
 - [arihant kumar utsav](https://github.com/arihant-kumar-utsav)
+- - [Abhishek R](https://github.com/shek-1375) - Hi guys starting day 1
