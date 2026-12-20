@@ -72,6 +72,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Jatin Goyal](https://github.com/jatin-goyal1407) - My first open-source contribution!
 - [Aryan](https://github.com/Shonty266) - Hi, this is my first open-source contribution!
 - Srinitha Venkat
+- [Ashutosh](https://github.com/ashu2662) - Hi, this is my first open-source contribution to open source.
 - JJ - Frist Contribution. Exited to do many more!
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
