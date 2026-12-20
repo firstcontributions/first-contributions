@@ -5215,6 +5215,7 @@ andrewcodess
 - [Nishk Mistry](https://github.com/nishkmistry)
 - [dongho789](https://github.com/dongho789)
 - [Marco Jiménez](https://github.com/marcojb05)
+- [Amanda Crystina](https://github.com/amandacrystina)
 - [Ishan](https://github.com/Ishannaik)
 - [Sambhram]
 - [Nitish Sharma1](https://github.com/tylrx404)
