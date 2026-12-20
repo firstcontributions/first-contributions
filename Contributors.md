@@ -10097,7 +10097,7 @@ Getting started to open source contributions
 - [Rohini Sharanya P](https://github.com)
 - [Ashay Deshpande](https://github.com/ashaydeshpande31)
 - [Abhay Kumar](https://github.com/glitchoff)
-  "I’ve only lived 18 years but I don’t want to change any of them. They’re all part of my life, even the failures." - Makise Kurisu
+  "I’ve only lived 18 years but I don’t want to change any of them. They’re all part of my life, even the failures." - *Makise Kurisu*
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
 am shruti
