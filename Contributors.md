@@ -10112,6 +10112,10 @@ Getting started to open source contributions
   Check your diff before you push, so there are no accidental changes mixed in.
   Link the issue in the pull request body, like Closes #123, so maintainers can track it.
   Tip: read CONTRIBUTING.md first, check your diff, and tick the PR template checklist before submitting.
+  ```python
+  def fib(n):
+      return n if n <= 1 else fib(n - 1) + fib(n - 2)
+  ```
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
 am shruti
