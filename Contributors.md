@@ -9887,7 +9887,7 @@ Piyush Upadhyay - I will be completeing DSA by 2027.
 - [Abdul Rehman Arshad ](https://github.com/abdulrehmancsf25-lgtm) - hi Abdul Rehman here, this is my first open-source contribution on github, more to come! 
 - [Prasanth](https://github.com/solcraft003)
 - [Abdul Rehman Arshad](https://github.com/abdulrehmancsf25-lgtm) | 🎉 "My first step into open source, but definitely not my last!"
-- [Marcos Jes�s R�os Dur�n](https://github.com/Marcos-Jesus-Rios-Duran)
+- [Marcos Jes s R os Dur n](https://github.com/Marcos-Jesus-Rios-Duran)
 - [Tahereh Khajeh](https://github.com/taherehkhajeh)
 - [Ehab](https://github.com/ehabmohamed6699) - This is my footprint here!
 - [Ali Moayeri](https://github.com/wiserhealthca/wiserhealth)
@@ -10103,4 +10103,5 @@ am shruti
 - [Aryan Aher](https://github.com/aryanaher09-oss) - Its my first contribution
 - [gpransshu](https://github.com/gpransshu) - Hello from a first-time contributor!
 - [你纪没了](https://github.com/Mogui-Hao/)
-- [Owen-Drye] (https://github.com/Owen-Drye) - We love open source software !!
+- [Owen-Drye] (https://github.com/Owen-Drye) - We love open source software !! 
+mutee
