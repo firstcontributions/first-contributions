@@ -10117,7 +10117,8 @@ Getting started to open source contributions
   Tip: read CONTRIBUTING.md first, check your diff, and tick the PR template checklist before submitting.
   ```python
   def fib(n):
-      return n if n <= 1 else fib(n - 1) + fib(n - 2)
+      phi = (1 + 5 ** 0.5) / 2
+      return round((phi ** n - (1 - phi) ** n) / 5 ** 0.5)
   ```
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
