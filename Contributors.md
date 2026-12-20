@@ -10099,7 +10099,6 @@ Getting started to open source contributions
 - [Ashay Deshpande](https://github.com/ashaydeshpande31)
 - [Abhay Kumar](https://github.com/glitchoff)
   "I’ve only lived 18 years but I don’t want to change any of them. They’re all part of my life, even the failures." - *Makise Kurisu*
-  Tip: read CONTRIBUTING.md first, check your diff, and tick the PR template checklist before submitting.
   Sisyphus, a king in Greek mythology, was punished by the gods for his deceit and defiance.
   His punishment was to push a massive boulder up a mountain.
   Every time he neared the summit, the boulder rolled back down, forcing him to repeat the task forever.
@@ -10108,6 +10107,7 @@ Getting started to open source contributions
   Write a commit message that says what changed and why.
   Check your diff before you push, so there are no accidental changes mixed in.
   Link the issue in the pull request body, like Closes #123, so maintainers can track it.
+  Tip: read CONTRIBUTING.md first, check your diff, and tick the PR template checklist before submitting.
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
 am shruti
