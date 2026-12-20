@@ -129,36 +129,141 @@ where `this-is-you` is your GitHub username. Here you're copying the contents of
 
 ## Create a branch
 
-Change to the repository directory on your computer (if you are not already there):
+Before making changes to the repository, you should create
+a new branch.
+
+A branch allows you to work independently without modifying
+the main branch.
+
+Follow the steps below to create and verify your branch.
+
+### Step 1: Navigate to your repository
+
+Open Git Bash or your preferred terminal.
+
+Navigate to your cloned repository:
 
 ```bash
 cd first-contributions
 ```
 
-Now create a branch using the `git switch` command:
+### Step 2: Create a new branch
+
+Run the following command:
 
 ```bash
 git switch -c your-new-branch-name
 ```
 
+Replace `your-new-branch-name` with a descriptive name.
+
 For example:
 
 ```bash
-git switch -c add-alonzo-church
+git switch -c add-my-name
 ```
 
-<details>
-<summary> <strong>If you get any errors using git switch, click here:</strong> </summary>
+You should see a message similar to:
 
-If the error message "Git: `switch` is not a git command. See `git –help`" appears, it's likely because you're using an older version of git.
+```text
+Switched to a new branch 'add-my-name'
+```
 
-In this case, try to use `git checkout` instead:
+This means your new branch was successfully created.
+
+**Example: Creating a new branch**
+
+![Creating a Git branch](docs/images/branch-guide/create-branch.png)
+
+### Step 3: Verify your branch
+
+To list your local branches, run:
+
+```bash
+git branch
+```
+
+Expected output:
+
+```text
+  main
+* add-my-name
+```
+
+The asterisk (`*`) indicates your currently active branch.
+
+If `add-my-name` appears with an asterisk, you have
+successfully switched to your new branch.
+
+**Example: Verifying the active branch**
+
+![Verifying a Git branch](docs/images/branch-guide/verify-branch.png)
+
+### Step 4: View your branch on GitHub
+
+After making and committing your changes, push your branch
+to GitHub:
+
+```bash
+git push -u origin add-my-name
+```
+
+Replace `add-my-name` with your actual branch name.
+
+Next:
+
+1. Open your forked repository on GitHub.
+2. Locate the branch dropdown menu.
+3. Click the dropdown.
+4. Select your newly created branch.
+
+**Example: Selecting a branch on GitHub**
+
+![GitHub branch selection](docs/images/branch-guide/github-branches.png)
+
+### Troubleshooting
+
+#### Git switch is not recognized
+
+If `git switch` is unavailable, try:
 
 ```bash
 git checkout -b your-new-branch-name
 ```
 
-</details>
+For example:
+
+```bash
+git checkout -b add-my-name
+```
+
+Both commands create a new branch and switch to it.
+
+#### Check your current branch
+
+Run:
+
+```bash
+git status
+```
+
+Git will display your current branch and working tree status.
+
+#### Branch does not appear on GitHub
+
+Make sure you have pushed your branch:
+
+```bash
+git push -u origin add-my-name
+```
+
+### Congratulations!
+
+You have successfully created and verified your Git branch!
+
+You can now continue to the next section:
+
+**Make necessary changes and commit those changes.**
 
 ## Make necessary changes and commit those changes
 
