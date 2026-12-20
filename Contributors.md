@@ -43,6 +43,7 @@
 - [Aayush Raut](https://github.com/Aayush-Raut10) - Hi, this is my contribution!
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
+- [Navya Barnwal](https://github.com/Naviie-7) - Hello! This is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
 - [Aditya Prakash](https://github.com/aditya2806406) - Hi, this is my first open-source contribution!
 - [Madhuravel T](https://github.com/madhuravel-cloud)-yo! i am trying my first open source contribution
