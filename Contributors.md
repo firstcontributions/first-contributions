@@ -1,7 +1,7 @@
 - [Ipshita](https://github.com/Ipshita-2008) - Hey guys!! This is Ipshita, this is my first open source contribution, hoping to learn and network a lot!!
 - [Chanel Benard](https://github.com/chanelbenard)
-- - [Laiba Mushtaq](https://github.com/binarylaiba) - Hi, my first contribution!
-[more-so](https://github.com/more-so)- am i
+- [Laiba Mushtaq](https://github.com/binarylaiba) - Hi everyone! Excited to make my first open-source contribution and learn with the community!
+- [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
 #op-bolthe-gmkr
