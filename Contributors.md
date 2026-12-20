@@ -10116,8 +10116,8 @@ Getting started to open source contributions
 - [Rohini Sharanya P](https://github.com)
 - [Ashay Deshpande](https://github.com/ashaydeshpande31)
 - [Abhay Kumar](https://github.com/glitchoff)
+
   "I’ve only lived 18 years but I don’t want to change any of them. They’re all part of my life, even the failures." - *Makise Kurisu*
-  Sisyphus, a king in Greek mythology, was punished by the gods for his deceit and defiance.
   GitHub tip: branch from main, give the branch a clear name, and keep each pull request to one change.
   Write a commit message that says what changed and why.
   Check your diff before you push, so there are no accidental changes mixed in.
