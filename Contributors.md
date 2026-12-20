@@ -1704,6 +1704,7 @@ GSL32
 - [Kishor Rajbanshi](https://github.com/kishor-rajbanshi)
 - Nakum Milan
 - [Nikhil kumar](https://github.com/N1kh1lKumar)
+- [Alok Kumar Dalei](https://github.com/alokkumardalei-wq) hey!
 - Muthumanickam V
 - Annanya
 - [Mateo Lauzardo](https://github.com/MateoLauzardo)
