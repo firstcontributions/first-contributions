@@ -2188,6 +2188,7 @@ sujoy
 - [Ponnarasu A](https://github.com/ponnarasua)
 - [One Sided](https://github.com/TheOnesided)
 - [Colin Hopkins](https://github.com/colslice)
+- [Liston Pereira](https://github.com/Liston24/first-contributions.git)
 - [Ankit](https://www.youtube.com/watch?v=u3y1MqX4egE)
 - [mb-ttl](https://github.com/mb-ttl) - testing!
 - [Osman Kaplan](https://github.com/kplnosmn94-droid)
