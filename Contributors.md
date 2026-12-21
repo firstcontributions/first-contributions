@@ -19,6 +19,7 @@ Hello Everyone
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Cristina] - Hello!
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
+-[code.rain](https://github.com/coderainpwd) - Hello everyone, just adding my name here. Happy coding!
 [more-so](https://github.com/more-so)- am i
 [Alok](https://github.com/alokj8585-eng)- hi I am Alok from zenith.
 -RV ABHINAV- HELLOO!
