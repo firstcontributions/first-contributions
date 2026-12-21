@@ -10197,4 +10197,4 @@ Learning to open source
 - [qqqq-creat](https://github.com/qqqq-creat) - My first open-source contribution!
 - [David Latunde](https://github.com/Dlatunde)
 - [Yijia Yuan (袁乙嘉)](https://github.com/piner11111) - My first open-source contribution.
-- 
+- [Kanan Goyal](https://github.com/KananGoyal) - This is my first step in open-source contribution. Looking forward for better contributions.
