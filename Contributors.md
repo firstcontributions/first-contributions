@@ -10178,3 +10178,4 @@ Learning to open source
 - [Khushi Singh] (https://github.com/Khushisingh-dev) - First Contribution
 - [Omkar](https://github.com/omkar197507)
 - [Taran Pala](https://github.com/Taran-Pala) - My first contribution!!! YAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
+- [kasukarsaniya-pixel](https://github.com/kasukarsaniya-pixel) - Hello everyone! This is my first open-source contribution. Excited to learn and grow!
