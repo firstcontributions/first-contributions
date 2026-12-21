@@ -10180,5 +10180,5 @@ Learning to open source
 - [Khushi Singh] (https://github.com/Khushisingh-dev) - First Contribution
 - [Omkar](https://github.com/omkar197507)
 - [Taran Pala](https://github.com/Taran-Pala) - My first contribution!!! YAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
-- [sri-ijan](https://github.com/sri-ijan) - Hello everyone! This is my first open-source contribution. Looking forward to learning and contributing!
+- [Vaidehi Talekar](https://github.com/Vaidehi1205) - First Contribution- [sri-ijan](https://github.com/sri-ijan) - Hello everyone! This is my first open-source contribution. Looking forward to learning and contributing!
 - [Priyanshu Das](https://github.com/diplpriyanshu-ux) - Hello! I'm beginning my open-source journey and look forward to learning and contributing.
