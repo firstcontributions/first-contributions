@@ -312,6 +312,7 @@ David Dorian
 - [Blesson Reji](https://github.com/UnK3N0wN)-my first open source contribution
 - [Kehinde Akinosi](https://github.com/bolaji0001)
 - [Caroline] (https://github.com/carolinefrast-commits) - my first open source contribution kinda nervous 
+- [Walt H] - Hi!ヾ(≧▽≦*)o
 -- [Renfred](https://github.com/renfred2306)-my first open source contribution
 - [Becky Shania](https://github.com/McSteamyX)-Just small baby steps till we make it.
 - [AntiEntity314](https://github.com/AntiEntity314)
