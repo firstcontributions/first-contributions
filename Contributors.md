@@ -5102,6 +5102,7 @@ andrewcodess
 - [Manan Pal](https://github.com/mananpal-dev)
 - [Manish Kumar Jawalkar](https://github.com/ManishCodes0618)
 - [Mansib Rahman](https://github.com/mansibrahman03)
+- [Yari-tuber](https://github.com/Yari-tuber) - Hi, this is my first open-source contribution!
 - [Marcin Dec](https://github.com/MarcinDeeec)
 - [Vaishali Parameshwar Naik](https://github.com/vaishalipn)
 - [Sanjana](https://github.com/sanjanapulla06)
