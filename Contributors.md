@@ -10174,7 +10174,7 @@ Learning to open source
 -[Shubham Gaike](https://github.com/shubhamgaike) My first Contribution
 - [Avraham Niazov](https://github.com/aviniazov7) - Hi, this is my first open-source contribution!
 - [Shiv Singh](https://github.com/shivsinghcse) - Hey guys!! This is Shiv Singh, this is my first open source contribution, hoping to learn and network a lot!!
-- [Juyyyya](https://github.com/Juyyyya) - This is my first open source contribution. Happy to join the open source community!
+- [Juyyyya](https://github.com/Juyyyya) - This is my first open source contribution. Happy to join the open source community![Kanan Goyal](https://github.com/KananGoyal) - This is my first step in open-source contribution. Looking forward for better contributions.
 - [Annika Saha](https://github.com/annikasaha2006) - first contribution
 -[Ashvitha]-HI!this is my first contribution.iam happy to do this Thank you.
 - [qwheel](https://github.com/qwheel) - This is my first open source contribution, made as part of a course task.
@@ -10197,4 +10197,4 @@ Learning to open source
 - [qqqq-creat](https://github.com/qqqq-creat) - My first open-source contribution!
 - [David Latunde](https://github.com/Dlatunde)
 - [Yijia Yuan (袁乙嘉)](https://github.com/piner11111) - My first open-source contribution.
-- [Kanan Goyal](https://github.com/KananGoyal) - This is my first step in open-source contribution. Looking forward for better contributions.
+- 
