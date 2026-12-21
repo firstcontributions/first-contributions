@@ -3347,6 +3347,7 @@ Syed Omer
 - [Ait oubelli Ghilas] (https://github.com/ghilasaitoubelli-ui)
 - [Vaishnav Aron](https://github.com/VaishnavAron/contributions.git)
 - [Rickie](https://github.com/transformerrickie)
+- [Arian Bozorgzad](https://github.com/arian-bozorgzad)
 - [dounoy](https://github.com/dounoy)
 - [Rohit Sharma](https://github.com/rohit357)
 - [Bhavin Shankur](https://github.com/exobhavinss-sketch)
