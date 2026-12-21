@@ -319,6 +319,7 @@ David Dorian
 - [Raj Mor](https://github.com/rajmor-2005) - Hellooo!!
 - [Suprio Adhikary](https://github.com/suprio-dev) - Every contribution is a step forward. The journey has just begun! 🌱
 - [xiaobai.26.11.20](https://github.com/Xiao-Bai-123456789)
+- [catsforlife](https://github.com/HotrodminerJr) - And he sacrificed the ROOK!!!
 - [Mr._.](https://github.com/HACKERpgx) - My first open-source contribution!
 - [Srujan Chidarla](https://github.com/srujanchidarla) - First step toward Apache Airflow contributions
 - [xinxieyeshang](https://github.com/xinxieyeshang)
