@@ -5018,6 +5018,7 @@ andrewcodess
 - [Lam Tung Dang](https://github.com/BitOfForest)
 - [Larson](https://github.com/lixianphy)
 - [Laryssa](https://github.com/krystall8778)
+- [Lucas Trombini](https://github.com/Lucastrombini567)
 - [Connor Sea](https://github.com/connortist) My first open-source contribution, made with Claude Code!
 - [Ravikant Pandit](https://github.com/codewithravikant) - Full-stack developer in Helsinki; first open source contribution via first-contributions
 - [Gabriel Villanueva](https://github.com/gabeamv)
