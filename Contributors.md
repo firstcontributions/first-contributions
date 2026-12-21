@@ -39,6 +39,7 @@ Hello Everyone
 - [png-party](https://github.com/png-party) - pngparty was here to add to your open source project...
 - [adam](https://github.com/adamINKA) - Hello World :>
 - [Matt Randall](https://github.com/mrandall326) - Hello! This is my first open-source contribution!
+-[Murali Krishna](https://github.com/M-krishnaa) - Halo!!
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 - Glenn-G in the house!!
