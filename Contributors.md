@@ -8,6 +8,7 @@ Hello Everyone
 - [Codex202] Hi
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
 - [akash tushir](https://github.com/akashtushir1) - Hello Coders!.
+- [Kyle Snegrove] (https://github.com/krsnelgrove-del) - Hi 
 - [Devang Gupta](https://github.com/DEVANG1257)
 - [Deepak Kumar](https://github.com/deepak5671) - Hello! Java/Spring Boot developer from IIITDM Jabalpur, starting my open-source journey.
 - [yashvithaakula] (https://github.com/akulayashvitha-cloud) - hey hi guys! I am new to open source contributions
