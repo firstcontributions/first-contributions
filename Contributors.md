@@ -10219,3 +10219,4 @@ Learning to open source
 -[KUMARANARUL-G](https://github.com/KUMARANARUL-G)-HI EVERYONE IM ON MY FIRST OPEN SOURCE CONTRIBUTION I HPE EVERYONE WILL DOING GOOD ALLTHE BEST.
 - [Akul1a](https://github.com)
 -[Tanisha] (https://github.com/tanishachauhan922/first-contributions)
+- [Kushagra Saruparia](https://github.com/kushagra1429) - Hola, kickstarting my open contributions journey!
