@@ -1737,6 +1737,7 @@ GSL32
 - [Alok Kumar Dalei](https://github.com/alokkumardalei-wq) hey!
 - Muthumanickam V
 - Annanya
+- [Prince Patel](https://github.com/theprincepatel11)
 - [Mateo Lauzardo](https://github.com/MateoLauzardo)
 - - [JCGV](https://github.com/juliocgvasconcelos)
 - [Muhammad Faisal Amir](https://github.com/amirisback)
