@@ -10174,3 +10174,4 @@ Learning to open source
 - [Sahil Gupta](https://github.com/Sahilgupta73) - Hi guys, this is my first contribution on GitHub!
 - [Khushi Singh] (https://github.com/Khushisingh-dev) - First Contribution
 - [Omkar](https://github.com/omkar197507)
+- [Taran Pala](https://github.com/Taran-Pala) - My first contribution!!! YAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
