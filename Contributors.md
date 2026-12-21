@@ -24,6 +24,7 @@ Hello Everyone
 - [Lahari Parvatapu](https://github.com/Lahari-954)
 #op-bolthe-gmkr
 - [Chang Oh](https://github.com/chang4oh) - Hello, getting my open-source PR
+- [Chandan Gowda V] (https://github.com/Chandangowad06) -I'm happy to start my opensource journey from here! 
 - [Tusharkalyani](https://github.com/Tusharkalyani) - Hey, doing my first PR letssgooo!
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
