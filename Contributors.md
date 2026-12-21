@@ -2,6 +2,7 @@
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
 - [Deepak Kumar](https://github.com/deepak5671) - Hello! Java/Spring Boot developer from IIITDM Jabalpur, starting my open-source journey.
+- [yashvithaakula] (https://github.com/akulayashvitha-cloud) - hey hi guys! I am new to open source contributions
 -[Maha Laksmi](https://github.com/TMAHALAKSMI) - Hello Everyone, This is Maha Laksmi and I am here with a great start
 - [Ipshita](https://github.com/Ipshita-2008) - Hey guys!! This is Ipshita, this is my first open source contribution, hoping to learn and network a lot!!
 - [shaiksha810](https://github.com/shaiksha810)
