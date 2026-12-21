@@ -6,6 +6,7 @@ Hello Everyone
 - [Amir Roshanaei](https://github.com/AmirRoshanaei59) - Hello Everyone
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
+- [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
 - [Devang Gupta](https://github.com/DEVANG1257)
 - [Deepak Kumar](https://github.com/deepak5671) - Hello! Java/Spring Boot developer from IIITDM Jabalpur, starting my open-source journey.
 - [yashvithaakula] (https://github.com/akulayashvitha-cloud) - hey hi guys! I am new to open source contributions
