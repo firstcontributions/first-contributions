@@ -10210,6 +10210,7 @@ Learning to open source
 - [Vaidehi Talekar](https://github.com/Vaidehi1205) - First Contribution- [sri-ijan](https://github.com/sri-ijan) - Hello everyone! This is my first open-source contribution. Looking forward to learning and contributing!
 - [Priyanshu Das](https://github.com/diplpriyanshu-ux) - Hello! I'm beginning my open-source journey and look forward to learning and contributing.
 - [qqqq-creat](https://github.com/qqqq-creat) - My first open-source contribution!
+- [Jiya Dasoar] (https://github.com/jiyad1176-oss)
 - [David Latunde](https://github.com/Dlatunde)
 - [Yijia Yuan (袁乙嘉)](https://github.com/piner11111) - My first open-source contribution.
 - - [Oluwajoshh](https://github.com/Oluwajoshh) - Hello everyone! This is my first open-source contribution. I'm excited to be part of the community!
