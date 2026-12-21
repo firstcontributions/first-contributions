@@ -10185,3 +10185,4 @@ Learning to open source
 - [Taran Pala](https://github.com/Taran-Pala) - My first contribution!!! YAYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
 - [Vaidehi Talekar](https://github.com/Vaidehi1205) - First Contribution- [sri-ijan](https://github.com/sri-ijan) - Hello everyone! This is my first open-source contribution. Looking forward to learning and contributing!
 - [Priyanshu Das](https://github.com/diplpriyanshu-ux) - Hello! I'm beginning my open-source journey and look forward to learning and contributing.
+- [kir0n-07](https://github.com/kir0n-07) - Hi! I'm Kiran, excited to make my first open-source contribution!
