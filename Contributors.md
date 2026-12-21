@@ -18,6 +18,7 @@ Hello Everyone
 - [shaiksha810](https://github.com/shaiksha810)
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Cristina] - Hello!
+- [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
 -[code.rain](https://github.com/coderainpwd) - Hello everyone, just adding my name here. Happy coding!
 [more-so](https://github.com/more-so)- am i
