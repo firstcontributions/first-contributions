@@ -10226,3 +10226,4 @@ Learning to open source
 -[Tanisha] (https://github.com/tanishachauhan922/first-contributions)
 - [Kushagra Saruparia](https://github.com/kushagra1429) - Hola, kickstarting my open contributions journey!
 - [Ahmed Anwer] (link)
+- [Manan Kaushal](https://github.com/MananKaushalDA) - Just wanted to fill up my contributions for Dec and learn how to do it
