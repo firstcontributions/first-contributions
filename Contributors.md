@@ -1,4 +1,5 @@
 Hello Everyone
+-[Dev Pratap Singh] starting somewhere 
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Vrishank](https://github.com/fierce-fly239)
