@@ -10258,4 +10258,8 @@ Learning to open source
 - [Tahir Hassan (tahirdotdev)](https://github.com/tahirdotdev-tdd) - Hi everyone! This is my first ever open-source contribution, and I'm happy about it.
 - [Devansh jain](https://github.com/devanshjaincampaign-tech) - My first open-source contribution!
 - [Ahmed Hossam](https://github.com/ahmed013python) - My first open-source contribution!
+<<<<<<< HEAD
+- [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
+=======
 - [Marcin](https://github.com/mrbrachol) -> no more
+>>>>>>> upstream/main
