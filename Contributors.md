@@ -10221,4 +10221,3 @@ Learning to open source
 -[Tanisha] (https://github.com/tanishachauhan922/first-contributions)
 - [Kushagra Saruparia](https://github.com/kushagra1429) - Hola, kickstarting my open contributions journey!
 - [Prayag Garg](https://github.com/prayagarg44-ds)
-- [Prayag Garg](https://github.com/prayagarg44-ds)
