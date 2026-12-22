@@ -8,6 +8,7 @@ Hello Everyone
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
+- [Parth Gaba](https://github.com/M0dularGG) - Hello everyone! Excited to start contributing to open source.
 - [akash tushir](https://github.com/akashtushir1) - Hello Coders!.
 - [Kyle Snegrove] (https://github.com/krsnelgrove-del) - Hi 
 - [Devang Gupta](https://github.com/DEVANG1257)
