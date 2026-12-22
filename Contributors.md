@@ -1,5 +1,6 @@
 Hello Everyone
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
+- [blazejtobola] (https://github.com/blazejtobola)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
