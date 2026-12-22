@@ -10275,4 +10275,7 @@ Learning to open source
 - [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
 - [Swarup Swain](https://github.com/Swarup098) - my very first open-source contribution!
 - [Shreya S Sheri](https://github.com/sshreya09-09) - My very first open-source contribution,Let's gooo!
+-  [anshikadora13-design](https://github.com/anshikadora13-design)
+- [Dilip-2](https://github.com/i-amdilip) - This is my first thing in open source wish me luck for my future journey !!!
 - [Reetika](https://github.com/reetikasingh058) - My first open-source contribution!
+
