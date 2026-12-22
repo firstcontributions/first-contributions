@@ -13,6 +13,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pawel Myrta](https://github.com/pawelo339)
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
+- [RAKHI](https://github.com/Rakhi)
 - [Shubham Korgaonkar](https://github.com/DynamicShubham) -- Hi this is my first open source ...
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
