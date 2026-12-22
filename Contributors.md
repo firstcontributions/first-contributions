@@ -302,6 +302,7 @@ David Dorian
 - [sanchezmochales](https://github.com/sanchezmochales) - My first open source contribution
 - [Guih](https://github.com/Guihakka2)
 - [Meersha Jafar](https://github.com/meershamohammedjafar)
+- [Mahalakshmi C](https://github.com/chithambarammaha8)
 - [arc-taka](https://github.com/arc-taka)
 - [timacton](https://github.com/timacton514) - first time
 - [Sumit Tomar](https://github.com/sumittomar1188-sketch) - My first open source contribution
