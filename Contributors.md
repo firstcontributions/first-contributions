@@ -29,6 +29,7 @@ Hello Everyone
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
 - [Cristina] - Hello!
+- [Emila] (https://github.com)
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
 -[code.rain](https://github.com/coderainpwd) - Hello everyone, just adding my name here. Happy coding!
