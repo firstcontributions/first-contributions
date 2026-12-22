@@ -2,7 +2,8 @@ Hello Everyone
 -[Dev Pratap Singh] starting somewhere 
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
-- [Vrishank](https://github.com/fierce-fly239)
+- [Dhairya](https://github.com) ….. my first contribution 
+
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - [blazejtobola] (https://github.com/blazejtobola)
@@ -65,6 +66,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 -[Saumya Singh](https://github.com/Saumya-Singh7) -Hello, Open Source world!
 -[laishuaijiao](https://github.com/laishuaijiao)-h
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
+- [Abhyas](https://github.com/abhyas21) 
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
@@ -176,6 +178,7 @@ Great!!
 - [basant_khadka](https://github.com/basantkhadka103-ship-it/first-contributions)
 - [kris patel](https://github.com/patel-kris)- hi i am kris from zenith and  this is my first contribution.
 - [Aashika shrestha](https://github.com/Aashikashrestha22)
+- [Mayank Jain](https://github.com/mayankjain92) - well i have come so far that i contributed to an open source project.
 - [Sanjana S](https://github.com/sanjanashapur)
 - [Arya Shah](https://github.com/shahmanager)
 - [Arpit Gaurav Rath](https://github.com/AGR-0311)-My first contribution
