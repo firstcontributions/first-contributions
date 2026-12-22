@@ -10199,6 +10199,8 @@ Getting started to open source contributions
   def fib(n):
       phi = (1 + 5 ** 0.5) / 2
       return round((phi ** n - (1 - phi) ** n) / 5 ** 0.5)
+- - [Lokanath Swain](https://github.com/lokanathswain300-cell) - My first open-source contribution! 🚀
+  
   ```
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
@@ -10264,3 +10266,4 @@ Learning to open source
 - [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
 - [Marcin](https://github.com/mrbrachol) -> no more
 - [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
+- [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
