@@ -174,7 +174,6 @@ Add those changes to the branch you just created using the `git add` command:
 ```bash
 git add Contributors.md
 ```
-     - [Ayushi Srivastava](https://github.com/ayushi3d)
      
 
 
