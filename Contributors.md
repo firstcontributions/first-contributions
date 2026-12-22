@@ -1,4 +1,7 @@
 Hello Everyone
+
+-[Akshat](https://github.com/Akshat6111)
+
 -[Dev Pratap Singh] starting somewhere 
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
