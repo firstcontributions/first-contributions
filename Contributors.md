@@ -10270,3 +10270,4 @@ Learning to open source
 - [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
 - [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
 - [Swarup Swain](https://github.com/Swarup098) - my very first open-source contribution!
+- [Shreya S Sheri](https://github.com/sshreya09-09) - My very first open-source contribution,Let's gooo!
