@@ -10,6 +10,7 @@ Hello Everyone
 - [En1xe](https://github.com/En1xe) - yoo!
 - [Amir Roshanaei](https://github.com/AmirRoshanaei59) -Hello Everyone
 - [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
+- [BitWit] Hello!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
