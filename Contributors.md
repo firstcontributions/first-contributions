@@ -117,6 +117,8 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Aryan](https://github.com/Shonty266) - Hi, this is my first open-source contribution!
 - [Palak Srivastava]
 - Srinitha Venkat
+- - [Ayushi Srivastava](https://github.com/ayushi3d)
+  - 
 - [Akash Sarkar](https://github.com/sarkar-akash) - Finally made my first open-source contribution! YAY!
 - [Ashutosh](https://github.com/ashu2662) - Hi, this is my first open-source contribution to open source.
 - JJ - Frist Contribution. Exited to do many more!
