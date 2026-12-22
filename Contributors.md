@@ -17,6 +17,7 @@ Hello Everyone
 - [Utkarsh/0xSecre](https://github.com/Genith-Utkarsh) -- starting my jouney in open source ...  
 - [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
 - [BitWit] Hello!
+- [Ayushi Srivastava](https://github.com/ayushi3d) -arigato
 - [SohamAnnadate] (https://github.com/SohamAnnadate) Hello ..!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
