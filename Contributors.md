@@ -69,6 +69,7 @@ Hello Everyone
 -[Murali Krishna](https://github.com/M-krishnaa) - Halo!!
 -[Labiba Ahmad](https://github.com/Bibz-a) -finally starting this lol !
 -[Kushal](https://github.com/kushal0792) - learning something new daily!
+-[Jahnavi](https://github.com/jahnav123)
 - [Siyanbola Samuel](https://github.com/Sammy-Softway) - Excited to make my first open-source contribution!
 - Glenn-G in the house!!
 [Louis Paul](/github.com/sirPP) Digitalization of systems
