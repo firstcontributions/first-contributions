@@ -3,7 +3,8 @@ Hello Everyone
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [En1xe](https://github.com/En1xe) - yoo!
-- [Amir Roshanaei](https://github.com/AmirRoshanaei59) - Hello Everyone
+- [Amir Roshanaei](https://github.com/AmirRoshanaei59) -Hello Everyone
+- [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Codex202] Hi
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
