@@ -6,6 +6,7 @@ Hello Everyone
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
+- [Mohammed yusha](https://github.com/unfilteredcorner-coder)
 - [Pawel Myrta](https://github.com/pawelo339)
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
