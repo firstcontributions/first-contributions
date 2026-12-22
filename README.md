@@ -224,6 +224,41 @@ Now submit the pull request.
 
 <img style="float: right;" src="https://firstcontributions.github.io/assets/Readme/submit-pull-request.png" alt="submit pull request" />
 
+<details>
+<summary> <strong>If you don't see a "Compare & pull request" button, click here:</strong> </summary>
+
+First, make sure your branch was pushed to your fork on GitHub. Run these commands in your repository directory:
+
+```bash
+git branch --show-current
+git status
+```
+
+`git branch --show-current` prints the name of the branch you're on. Make sure it's the branch you created, not `main`. `git status` should say your branch is up to date with `origin/your-branch-name`. If it doesn't, push your branch:
+
+```bash
+git push -u origin your-branch-name
+```
+
+Then create the pull request manually:
+
+1. Go to the [first-contributions repository](https://github.com/firstcontributions/first-contributions), click the **Pull requests** tab, then click **New pull request**.
+2. Click **compare across forks**.
+3. For **base repository**, keep `firstcontributions/first-contributions` and `main`. For **head repository**, choose your fork, then choose your branch.
+4. Click **Create pull request**, enter a title like `Add your-name to Contributors list`, and click **Create pull request** again.
+
+You don't need to merge your branch into `main` first. GitHub compares your branch directly with `main` of this repository.
+
+Alternatively, if you have the [GitHub CLI](https://cli.github.com/) installed and authenticated, you can create the pull request from your terminal:
+
+```bash
+gh pr create --repo firstcontributions/first-contributions --base main --head this-is-you:your-branch-name
+```
+
+replacing `this-is-you` with your GitHub username and `your-branch-name` with the name of your branch.
+
+</details>
+
 Soon I'll be merging all your changes into the main branch of this project. You will get a notification email once the changes have been merged.
 
 ## Where to go from here?
