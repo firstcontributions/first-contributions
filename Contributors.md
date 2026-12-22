@@ -11,6 +11,7 @@ Hello Everyone
 - [En1xe](https://github.com/En1xe) - yoo!
 - [Andrzej Dobrzynski](https://github.com/firstcontributions/first-contributions)
 - [Amir Roshanaei](https://github.com/AmirRoshanaei59) -Hello Everyone
+- [Utkarsh/0xSecre](https://github.com/Genith-Utkarsh) -- starting my jouney in open source ...  
 - [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
 - [BitWit] Hello!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
