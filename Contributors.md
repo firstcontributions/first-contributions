@@ -1247,6 +1247,7 @@ This is my first open source contribution.
 -[Vinsent Boiar](https://github.com/Vinsent2405) Glubako Tyrnir Jojo Kaguya
 -[Yaren Deveci] (https://github.com/Yaren144)
 -[Aditya Kumbhar] (https://github.com/IMMORTAL-ADI)
+- [Aditya Kashyap](https://github.com/adityak-2727)
 -[Amaravathi Abuthiren] (https://github.com/SimplySignificant )
 -[Parimala_B](https://github.com/Parimala2705)
 -[yvs-krishna](https://github.com/yvs-prasanna)
