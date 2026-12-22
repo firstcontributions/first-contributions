@@ -1,4 +1,5 @@
 Hello Everyone
+-[Dev Pratap Singh] starting somewhere 
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Vrishank](https://github.com/fierce-fly239)
@@ -5743,6 +5744,7 @@ andrewcodess
 - [Subhajit Sarkar](https://github.com/Subhajit281)
 - [Jesus Bracamonte](https://github.com/JesusBracamonte) This is my first open source!
 - [Subham Mridha](https://github.com/mridhas)
+- [SubjectNitpicked](https://github.com/SubjectNitpicked) A new learner here.
 - [Suchi Shukla](https://github.com/Suchi1905)
 - [Suchit](https://github.com/suchit-hirani-python-ak)
 - [Sudarshan Dongre](https://github.com/SudWasatch)
@@ -10272,5 +10274,5 @@ Learning to open source
 - [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
 - [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
 - [Swarup Swain](https://github.com/Swarup098) - my very first open-source contribution!
-
+- [Shreya S Sheri](https://github.com/sshreya09-09) - My very first open-source contribution,Let's gooo!
 - [Arpit Saraswat](https://github.com/Kafkaa71)
