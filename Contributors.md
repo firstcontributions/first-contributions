@@ -5743,6 +5743,7 @@ andrewcodess
 - [Subhajit Sarkar](https://github.com/Subhajit281)
 - [Jesus Bracamonte](https://github.com/JesusBracamonte) This is my first open source!
 - [Subham Mridha](https://github.com/mridhas)
+- [SubjectNitpicked](https://github.com/SubjectNitpicked) A new learner here.
 - [Suchi Shukla](https://github.com/Suchi1905)
 - [Suchit](https://github.com/suchit-hirani-python-ak)
 - [Sudarshan Dongre](https://github.com/SudWasatch)
