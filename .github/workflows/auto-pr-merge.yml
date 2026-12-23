@@ -19,16 +19,21 @@ jobs:
         uses: actions/github-script@v8
         with: 
           script: |
-            const { data: files } = await github.rest.pulls.listFiles({
+            const pr = context.payload.pull_request;
+
+            const { data: diff } = await github.rest.repos.compareCommits({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              pull_number: context.issue.number
+              base: pr.base.sha,
+              head: pr.head.sha
             });
 
+            const files = diff.files || [];
             const filenames = files.map(f => f.filename);
             const isOnlyContributors = filenames.length === 1 && filenames[0] === 'Contributors.md';
 
-            const { additions, deletions } = context.payload.pull_request;
+            const additions = files.reduce((n, f) => n + f.additions, 0);
+            const deletions = files.reduce((n, f) => n + f.deletions, 0);
             const isLinesChangedUnderThreshod = (additions < 5 && deletions < 4);
 
             core.setOutput('only_contributors', isOnlyContributors && isLinesChangedUnderThreshod);
@@ -64,7 +69,8 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               pull_number: pr.number,
-               merge_method: "squash"
+              sha: context.payload.pull_request.head.sha,
+              merge_method: "squash"
              })
 
             // Check if the merge was successful by checking the status code of the response
