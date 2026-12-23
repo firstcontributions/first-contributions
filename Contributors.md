@@ -5,6 +5,7 @@ Hello Everyone
 - [moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
+- [vastukala] - seize the day.
 - [Waseem Ashraf](https://github.com/Waseem989)
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
@@ -66,6 +67,7 @@ source ...
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
 - [Cristina] - Hello!
+- [vastukala] - The world is not in you computers; it's  outside. go ou:t live it.
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
