@@ -1,6 +1,7 @@
 Hello Everyone
 -[moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
+- [Waseem Ashraf](https://github.com/Waseem989)
 - [Sriya A](https://github.com/whysriya0)
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
@@ -14,6 +15,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - [blazejtobola] (https://github.com/blazejtobola)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
+- [Varun Bevara](https://github.com/bevaravarun)
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
 - [Mohammed yusha](https://github.com/unfilteredcorner-coder)
@@ -30,6 +32,7 @@ source ...
 - [En1xe](https://github.com/En1xe) - yoo!
 - [Andrzej Dobrzynski](https://github.com/firstcontributions/first-contributions)
 - [Amir Roshanaei](https://github.com/AmirRoshanaei59) -Hello Everyone
+- [Vadaanya Bansal](https://github.com/vadaa15) - Excited to begin my open-source journey!
 - [Utkarsh/0xSecre](https://github.com/Genith-Utkarsh) -- starting my jouney in open source ...  
 - [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
 - [BitWit] Hello!
