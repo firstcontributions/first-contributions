@@ -40,7 +40,7 @@ source ...
 - [Okhush] Hi! Shareefa here. This is my first open soruce contribution!
 - [SohamAnnadate] (https://github.com/SohamAnnadate) Hello ..!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
-- [Codex202] Hi
+- [Priyanka Singh](https://github.com/priyanka09-stack) - First Open Source Contribution.]
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
 - [Parth Gaba](https://github.com/M0dularGG) - Hello everyone! Excited to start contributing to open source.
 - [akash tushir](https://github.com/akashtushir1) - Hello Coders!.
