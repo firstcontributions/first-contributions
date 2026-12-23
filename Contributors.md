@@ -1833,7 +1833,6 @@ GSL32
 - Muthumanickam V
 - Annanya
 - [Prince Patel](https://github.com/theprincepatel11)
-- [Mateo Lauzardo](https://github.com/MateoLauzardo)
 - - [JCGV](https://github.com/juliocgvasconcelos)
 - [Muhammad Faisal Amir](https://github.com/amirisback)
 - [Mamela Maeruf] (https://github.com/hu-maeruf)
