@@ -335,6 +335,7 @@ David Dorian
 - [Ege Topçu](https://github.com/egetopcu)
   [Yashraj Miyatra](https://github.com/YashrajMiyatra)
 - [Yee Chern](https://github.com/yeechern10
+- [Beqa Revazishvili](https://github.com/Beqarev) - this is my first open-source contribution
 - [SABIR Anas](https://github.com/AnasSabirx008) - Let's go , first open source contribution  
 - [Lakshya](https://github.com/lakshya-chourasia) - My first open-source contribution!
 - Hello ! I am happy to make my first contribution 😭
