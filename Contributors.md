@@ -18,7 +18,6 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pranjal](https://github.com/Pranjal685) my very first open source contribution
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
-- [blazejtobola] (https://github.com/blazejtobola)
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
 - [Varun Bevara](https://github.com/bevaravarun)
