@@ -1,6 +1,6 @@
 Hello Everyone
--[Yash Gupta](https://github.com/AlgoArchitect3005) 
--[moussa Karembe](https://github.com/mkare078)
+- [Yash Gupta](https://github.com/AlgoArchitect3005) 
+- [moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
 - [Waseem Ashraf](https://github.com/Waseem989)
@@ -18,7 +18,6 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [blazejtobola] (https://github.com/blazejtobola)
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
--[Pratikshya Paripurna Pati](https://github.com/Pratikshya003) my first contribution.
 - [Varun Bevara](https://github.com/bevaravarun)
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
