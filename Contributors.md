@@ -103,6 +103,7 @@ source ...
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Navya Barnwal](https://github.com/Naviie-7) - Hello! This is my first open-source contribution!
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
+- Zoom Shields
 - [Aditya Prakash](https://github.com/aditya2806406) - Hi, this is my first open-source contribution!
 - [Madhuravel T](https://github.com/madhuravel-cloud)-yo! i am trying my first open source contribution
 - [Parth Joshi](https://github.com/Parth2346)-Hi! This is my first open source contribution!
