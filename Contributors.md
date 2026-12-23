@@ -66,6 +66,7 @@ source ...
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
 - [Cristina] - Hello!
+- [vastukala] - The world is not in you computers; it's  outside. go ou:t live it.
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
