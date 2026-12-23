@@ -10324,3 +10324,4 @@ Learning to open source
 - {Mehak toor}[https://github.com/Mehakame] - i started my first journey at 23/12/2026
 - {Tharun}[https://github.com/tharun-010
 - [Tanmay Jethy](https://github.com/Tanmay Jethy)
+- ⁠[Rishika Singh](https://github.com/singhrishika2150-spec) - This is my first open-source wish me luck for my future journey:D
