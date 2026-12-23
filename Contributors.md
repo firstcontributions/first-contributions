@@ -16,6 +16,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - [blazejtobola] (https://github.com/blazejtobola)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
+-[Pratikshya Paripurna Pati](https://github.com/Pratikshya003) my first contribution.
 - [Varun Bevara](https://github.com/bevaravarun)
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
