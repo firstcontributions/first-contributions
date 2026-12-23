@@ -391,6 +391,7 @@ David Dorian
 - [Lori](https://github.com/LoriV2) I'm so anxious...
 - [Sri Krishnan S](https://github.com/SSK0414) - You can do this! I believe in you <3
 - [Samraj S](https://github.com/samrajsundar2007-png) open source contribution.
+- [Vishal](https://github.com/V-I-S-HAL) hey all!!!
 - [Denis Ergöçmen](https://github.com/Denisergocmen924) You're my first, baby.
 - [Guthal Basumatary](https://github.com/gokubasumatary-web)
 - [BanuSha05](https://github.com/BanuSha05)
