@@ -118,7 +118,7 @@ Możesz dołączyć do naszego zespołu na Slacku, jeśli potrzebujesz pomocy lu
 
 Teraz zacznijmy kontrybuować do innych projektów. Zebraliśmy listę projektów z prostymi problemami, od których możesz zacząć. Sprawdź [the list of projects in the web app](https://firstcontributions.github.io/#project-list).
 
-### [Additional material](https://www.google.com/search?q=additional-material/git_workflow_scenarios/additional-material.md)
+### [Additional material](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ---
 
