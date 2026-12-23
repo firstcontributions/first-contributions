@@ -2,7 +2,7 @@
 Nous partons du principe que vous avez déjà lu le tutoriel basique avant de vous rendre ici. Ce document vous donnera des informations complémentaires
 sur les techniques avancées de Git.
 
-### [Modifier un commit](amending-a-commit.md)
+### [Modifier un commit](../../git_workflow_scenarios/amending-a-commit.md)
 Cette page vous donnera les informations dont vous avez besoin pour modifier un commit sur un répertoire distant :
 > Utilisez ceci pour corriger un commit que vous avez réalisé.
 
@@ -45,5 +45,5 @@ Cette page vous donne les informations dont vous avez besoin pour annuler un com
 ### [liens utiles](../../git_workflow_scenarios/Useful-links-for-further-learning.md)
 Cette page est dédiée à tous les sites de trucs et astuces, les blogs, et en règle générale les sites qui nous aident à rendre nos vies plus faciles. Ils sont d'excellentes références pour répondre à tous vos besoins, que vous soyez débutant ou expert. Cette page devrait être un index de tous ces liens utiles qui aideront tous ceux qui sont nouveaux dans le domaine de l'open-source ou ceux qui veulent approfondir leurs connaissances.
 
-### [Créer un fichier .gitignore](creating-a-gitignore-file.md)
+### [Créer un fichier .gitignore](../../git_workflow_scenarios/creating-a-gitignore-file.md)
 Ce document explique à quoi sert un fichier .gitignore, pourquoi l'utiliser et comment le créer. Ce fichier est utilisé dans quasiment tous les projets git. Il aide à ne prendre en compte dans les commits que les fichiers nécessaires.

@@ -20,7 +20,7 @@ Dokumen ini memberikan informasi bagaimana caranya membatalkan commit di reposit
 
 > Ikuti langkah-langkahnya untuk membatalkan sebuah commit.
 
-### [Mengubah sebuah commit](amending-a-commit.md)
+### [Mengubah sebuah commit](../../git_workflow_scenarios/amending-a-commit.md)
 
 Dokumen ini memberikan informasi mengenai cara mengubah sebuah commit di repositori remote.
 

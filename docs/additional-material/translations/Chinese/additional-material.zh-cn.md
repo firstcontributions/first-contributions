@@ -14,7 +14,7 @@
 这份文件提供如何对远端 repository 回滚 commit。这项操作在需要回滚 commit，但已经 push 到 Github时适用。
 > 如果你想要回滚 commit，根据这些步骤操作。
 
-### [修改 commit](../amending-a-commit.md)
+### [修改 commit](../../git_workflow_scenarios/amending-a-commit.md)
 这份文件教你如何在修改在远端的 commit。
 > 在你需要调整 commit 的时候使用这个。
 

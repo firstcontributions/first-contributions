@@ -66,7 +66,7 @@ git checkout -b <கிளை-பெயர்>
 
 உதாரணம்: உங்கள் பெயர் James Smith என்றால் அது இவ்வாறு இருக்கும்:
 
-[James Smith]([https://github.com/jamessmith](https://github.com/jamessmith))
+[James Smith](https://github.com/jamessmith)
 
 இந்தக் கட்டளையை இயக்குவதால் Contributors.md-ல் மாற்றங்கள் உள்ளதா என்று காணலாம்:
 

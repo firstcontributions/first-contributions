@@ -18,7 +18,7 @@
 이 문서는 커밋을 다른 브랜치로 이동하는 방법에 대한 정보를 제공합니다.
 > 이 단계를 수행하여 커밋을 다른 브랜치로 이동하십시오.
 
-### [파일 삭제하기](removing-a-file.ko.md)
+### [파일 삭제하기](../../git_workflow_scenarios/removing-a-file.md)
 이 문서는 로컬 저장소에서 파일을 지우는 방법에 대한 정보를 제공합니다.
 > 커밋 전에 파일을 삭제하는 방법을 배우려면 다음의 과정을 수행하십시오.
 
@@ -45,8 +45,8 @@
 ### [유용한 링크](../../git_workflow_scenarios/Useful-links-for-further-learning.md)
 이 문서는 모든 블로그 게시물, 유용한 사이트, 유용한 정보 및 웹 사이트에 대한 내용을 담고 있습니다. 우리가 모든 필요를 위해 참조하는 것은 초심자 또는 전문가 일 것입니다. 이 페이지는 오픈 소스 도메인을 처음 접하거나 더 많은 것을 배우고자 하는 사람들을 돕는 지표 역할을 해야 합니다.
 
-### [.gitignore 파일 생성하기](creating-a-gitignore-file.ko.md)
+### [.gitignore 파일 생성하기](../../git_workflow_scenarios/creating-a-gitignore-file.md)
 이 문서는 .gitignore 파일의 역할, 사용 이유 및 .gitignore 파일 생성 방법을 설명합니다. 이 파일은 거의 모든 git 프로젝트에 사용됩니다. 이는 필요한 파일만 git에 커밋하도록 돕습니다.
 
-### [크리덴셜 저장하기](storing-credentials.ko.md)
+### [크리덴셜 저장하기](../../git_workflow_scenarios/storing-credentials.md)
 이 문서는 저장소들의 크리덴셜을 저장하는 방법을 설명합니다. 이는 보안 관련 문제가 될 수 있으므로, 당신의 직장/ 학업 에 알맞은 보안 정책을 따르십시오.
