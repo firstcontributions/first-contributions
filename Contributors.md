@@ -5063,6 +5063,7 @@ andrewcodess
 - [Khushi Chitlange](https://github.com/Khushi-Chitlange)
 - [Khushi R](https://github.com/Khushisri05)
 - [Kavin](https://github.com/atomthedark)
+- [syncop3](https://github.com/syncop3)
 - [Kishan Pokar](https://github.com/Kishan-Pokar)
 - [Kevin Liao](https://github.com/kevintheliao)
 - [Kevin Nguyen](https://github.com/kevinNguyen101) They don't know I did my first contributions here
