@@ -1,6 +1,7 @@
 Hello Everyone
 -[moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
+- [Waseem Ashraf](https://github.com/Waseem989)
 - [Sriya A](https://github.com/whysriya0)
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
