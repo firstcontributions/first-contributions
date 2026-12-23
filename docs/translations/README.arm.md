@@ -129,7 +129,7 @@ git push -u origin your-branch-name
 
 Հիմա եկեք սկսենք ձեր ներդրումն ունենալ այլ նախագծերում: Մենք կազմել ենք հեշտ խնդիրներ ունեցող նախագծերի ցանկ, որոնցից կարող եք սկսել: Ստուգեք [վեբ հավելվածի նախագծերի ցանկը](https://firstcontributions.github.io/#project-list).
 
-### [Լրացուցիչ նյութ](additional-material/git_workflow_scenarios/additional-material.md)
+### [Լրացուցիչ նյութ](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Ձեռնարկներ՝ օգտագործելով այլ գործիքներ
 

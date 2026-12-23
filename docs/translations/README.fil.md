@@ -124,7 +124,7 @@ Kung gusto mo pang magsanay, tingnan ang [code contributions](https://github.com
 
 Ngayon, pwede ka nang gumawa ng kontribusyon sa iba pang mga proyekto! Gumawa kami ng isang listahan ng mga proyekto na may mga madadaling gawing _issues_ na pwede mong gawin. Tingnan ang [listahan ng mga proyekto sa web app](https://firstcontributions.github.io/#project-list).
 
-### [Karagdagang materyal](additional-material/git_workflow_scenarios/additional-material.md)
+### [Karagdagang materyal](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Mga Tutorial Gamit ang Iba Pang Mga Tool
 

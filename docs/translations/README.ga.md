@@ -142,7 +142,7 @@ Anois, lig dúinn tú a thosú ag tacú le tionscadail eile. Tá liosta againn d
 
 Anois, lig dúinn tú a thosú ag tacú le tionscadail eile. Tá liosta againn de thionscadail le faidhéideanna éasca a d'fhéadfá tosú orthu. Féach ar [liosta na dtionscadal san aip ghréasáin](https://firstcontributions.github.io/#project-list).
 
-### [Ábhar Breise](additional-material/git_workflow_scenarios/additional-material.md)
+### [Ábhar Breise](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Tutóirialanna Ag Úsáid Uirlisí Eile
 

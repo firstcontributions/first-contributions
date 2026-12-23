@@ -146,7 +146,7 @@ git push -u origin your-branch-name
 
 Нээлттэй эх код баазтай янз бүрийн төслүүдийн жагсаалтыг [энд дарж харна уу](https://firstcontributions.github.io/#project-list).
 
-### [Нэмэлт материал](docs/additional-material/git_workflow_scenarios/additional-material.md)
+### [Нэмэлт материал](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Өөр програмууд ашигласан хичээлүүд
 

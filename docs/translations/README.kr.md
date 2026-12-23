@@ -205,7 +205,7 @@ Beşdariya xwe pîroz bikin û bi hevalên xwe û şopînerên xwe re parve biki
 
 Niha em dest bi beşdariya we di projeyên din de bikin. Me lîsteyek ji projeyan bi mijarên hêsan amade kiriye ku hûn dikarin pê dest pê bikin. [Lîsteya projeyan di sepana webê de kontrol bikin](https://firstcontributions.github.io/#project-list).
 
-### [Materyalên zêde](additional-material/git_workflow_scenarios/additional-material.md)
+### [Materyalên zêde](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Perwerdeyên Ku Amûrên Din Bikar Tînin
 

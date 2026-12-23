@@ -145,7 +145,7 @@ Edhaken t7eb practice akther, chof [code contributions](https://github.com/rosha
 
 Tw 5al nebdew ncontributiw fi des projets o5rin. a3melna list fiha des projets fihom error sehlin tejem tebda bihom. Chof [the list of projects in the web app](https://firstcontributions.github.io/#project-list).
 
-### [material o5rin](docs/additional-material/git_workflow_scenarios/additional-material.md)
+### [material o5rin](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Tutorials bista3mel Tools o5rin
 

@@ -169,7 +169,7 @@ https://github.com/roshanjossey/code-contributions
 
 دُسریں آسان پروجیکٹن ہند فہرست:
 https://firstcontributions.github.io/#project-list
-[**وَڌھ مواد**](/additional-material/git_workflow_scenarios/additional-material.md)
+[**وَڌھ مواد**](../additional-material/git_workflow_scenarios/additional-material.md)
 
 
 

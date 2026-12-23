@@ -206,7 +206,7 @@ git push -u origin your-branch-name
 
 ឥឡូវនេះ ចូរអ្នកចាប់ផ្តើមជាមួយនឹងការរួមចំណែកដល់គម្រោងផ្សេងទៀត។ យើងបានចងក្រងបញ្ជីគម្រោងដែលមានបញ្ហាងាយស្រួលដែលអ្នកអាចចាប់ផ្តើមបាន។ ពិនិត្យមើល [បញ្ជីគម្រោងក្នុងកម្មវិធីបណ្ដាញ](https://firstcontributions.github.io/#project-list).
 
-### [សម្ភារៈបន្ថែម](additional-material/git_workflow_scenarios/additional-material.md)
+### [សម្ភារៈបន្ថែម](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## ការបង្រៀនដោយប្រើឧបករណ៍ផ្សេងទៀត
 

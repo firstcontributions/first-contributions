@@ -149,7 +149,7 @@ Yen sampeyan pengin latihan liyane, priksa [code contribution](https://github.co
 
 Saiki ayo miwiti kontribusi kanggo proyek liyane. Kita wis nyusun dhaptar proyek kanthi masalah sing gampang sampeyan bisa miwiti. Priksa [the list of projects in the web app](https://firstcontributions.github.io/#project-list).
 
-### [Additional material](docs/additional-material/git_workflow_scenarios/additional-material.md)
+### [Additional material](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Tutorial Nggunakake Piranti Liyane
 

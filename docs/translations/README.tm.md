@@ -137,7 +137,7 @@ Eger has köp maslahaty ulanmak isleseňiz, [kod goşantlary](https://github.com
 
 
 
-### [Goşmaça maglumat](additional-material/git_workflow_scenarios/additional-material.md)
+### [Goşmaça maglumat](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Başga gurallar hakynda sapaklar (ýöne iňlis dilinde)
 

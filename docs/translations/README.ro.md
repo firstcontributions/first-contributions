@@ -125,7 +125,7 @@ Dacă doriți mai multă practică, consultați [code contributions](https://git
 
 Acum să vă începem cu contribuția la alte proiecte. Am compilat o listă de proiecte cu probleme ușoare cu care puteți începe. Verificați [lista de proiecte din aplicația web](https://firstcontributions.github.io/#project-list).
 
-### [Materiale suplimentare](additional-material/git_workflow_scenarios/additional-material.md)
+### [Materiale suplimentare](../additional-material/git_workflow_scenarios/additional-material.md)
 
 
 ## Tutoriale Folosind Alte Unelte (GUI)

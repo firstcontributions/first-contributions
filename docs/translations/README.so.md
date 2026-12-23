@@ -144,7 +144,7 @@ Haddii aad rabto tababar dheeraad ah, eeg [code contributions](https://github.co
 
 Hadda aan kuu bilowno ka qayb qaadashada mashaariicda kale. Waxaan soo diyaarinay liis mashruucyo ah oo leh qaladaad sahlan oo aad ku bilaabi karto. Fiiri [liiska mashaariicda ku jira abka shabakada](https://firstcontributions.github.io/#project-list).
 
-### [Waxyaabo dheeraad ah](additional-material/git_workflow_scenarios/additional-material.md)
+### [Waxyaabo dheeraad ah](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Casharrada Isticmaalka Aalado Kale
 

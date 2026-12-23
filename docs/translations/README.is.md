@@ -105,7 +105,7 @@ Til hamingju! Þú hefur nú lokið við hefðbundið _fork -> clone -> edit -> 
 Fagnaðu framlagi þínu og deiltu því með vinum þínum og fylgjendum með því að fara á [vefappið](https://firstcontributions.github.io/#social-share).
 
 
-### [Viðbótarefni](additional-material/git_workflow_scenarios/additional-material.md)
+### [Viðbótarefni](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Leiðbeiningar með öðrum verkfærum
 

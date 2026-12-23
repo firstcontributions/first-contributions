@@ -130,7 +130,7 @@ Jaguza ekyo ky'oyongeddeko era ogikwase mikwano gyo n'abagoberera nga oyita ku [
 
 Kati ka tutandikire okukola ku kintu ekirala. Tundese olukalala lwa project ezirina ebizibu ebitalina y'oyinza okutandika n'okukola. Kebera [olukalala lwa project mu web app](https://firstcontributions.github.io/#project-list).
 
-### [Ebirala ebisobola okukuyamba](additional-material/git_workflow_scenarios/additional-material.md)
+### [Ebirala ebisobola okukuyamba](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Ebitendekebwa Ebikozesa Ebikozesebwa Ebirala
 

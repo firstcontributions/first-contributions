@@ -134,7 +134,7 @@ fatal: Authentication failed for 'https://github.com/&lt;your-username&gt;/first
 - که غواړئ لا ډېر تمرین وکړئ، د [code contributions](https://github.com/roshanjossey/code-contributions) زېرمه وګورئ.
 - اوس کولای شئ په نورو پروژو کې هم ګډون وکړئ. [دلته د پروژو لیست وګورئ](https://firstcontributions.github.io/#project-list).
 
-## <a href="additional-material/git_workflow_scenarios/additional-material.md">اضافي مواد</a>
+## <a href="../additional-material/git_workflow_scenarios/additional-material.md">اضافي مواد</a>
 
 ## د نورو وسیلو په کارولو سره درسونه
 
