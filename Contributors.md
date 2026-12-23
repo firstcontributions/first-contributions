@@ -1,4 +1,5 @@
 Hello Everyone
+-[Yash Gupta](https://github.com/AlgoArchitect3005) 
 -[moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
