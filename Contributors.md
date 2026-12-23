@@ -6839,7 +6839,6 @@ aaaa
 - [DFGHJ43](https://github.com/DFGHJ43)
 - [DataShiv](https://github.com/DataShiv)
 - [Frank](https://github.com/FHHSOC)
-- [syncop3](https://github.com/syncop3)
 -[Aparesh Mondal](https://github.com/Aparesh-Mondal)
 -[Tejas mishra](https://github.com/Tejas-Mishra12)
 - [Sanjith Harshan C](https://github.com/Sanjithharshan)
