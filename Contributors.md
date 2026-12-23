@@ -10339,3 +10339,4 @@ Learning to open source
 - {Tharun}[https://github.com/tharun-010
 - [Tanmay Jethy](https://github.com/Tanmay Jethy)
 - ⁠[Rishika Singh](https://github.com/singhrishika2150-spec) - This is my first open-source wish me luck for my future journey:D
+- ⁠[Mario Medhat](https://github.com/MarioMedhat10) - Hi everyone !!! This is my first open-source contribution, so hope you all be well, and wish me luck for my future journey.
