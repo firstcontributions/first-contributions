@@ -1,7 +1,7 @@
 Hello Everyone
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
-
+- [Katakam Aashrith](https://github.com/Aashrith1072) - My first open source contribution!
 -[Dev Pratap Singh] starting somewhere 
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
