@@ -10320,5 +10320,6 @@ Learning to open source
 - [Vaishnavi Marihal](https://github.com/Vaishnavi-Marihal)
 - {DIVAHAR P}[https://github.com/Divahar2507] - i started my first journey at 23/12/2026
 - [Sakshi Sidana](https://github.com/sakshisidana57-commits)
+  [ahmed farsin k](https://github.com/Farsinahmed) - My open source journey starts here, on 23-12-2026.
 - {Mehak toor}[https://github.com/Mehakame] - i started my first journey at 23/12/2026
 - {Tharun}[https://github.com/tharun-0106]
