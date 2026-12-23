@@ -5,6 +5,7 @@ Hello Everyone
 - [moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
+- [vastukala] - seize the day.
 - [Waseem Ashraf](https://github.com/Waseem989)
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
