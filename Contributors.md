@@ -71,6 +71,13 @@ source ...
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
 
+
+
+
+~ [Arinjay Tayde](https://github.com/Arinjay-Tayde/) - May the FORCE be with you ✈ trying for Gsoc 2026 wish me luck 🤞🏻
+
+
+
 -[Saumya Singh](https://github.com/Saumya-Singh7) -Hello, Open Source world!
 -[laishuaijiao](https://github.com/laishuaijiao)-h
 -[Akash Pasala](https://github.com/AKASH-PASALA) -Hyyy,open source world!!
