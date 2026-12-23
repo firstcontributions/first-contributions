@@ -71,6 +71,7 @@ source ...
 
 -[Saumya Singh](https://github.com/Saumya-Singh7) -Hello, Open Source world!
 -[laishuaijiao](https://github.com/laishuaijiao)-h
+-[Akash Pasala](https://github.com/AKASH-PASALA) -Hyyy,open source world!!
 - [Asghar Neyaz] (https://github.com/shoryataneja) - Hey !!!!
 - [Abhyas](https://github.com/abhyas21) 
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
