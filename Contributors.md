@@ -10121,6 +10121,7 @@ Hey, I'm Pau and this is my first open-source contribution!!
 • Ojaswi - Hello, excited for my first open-source contribution!
 - [Salar Amini](https://github.com/salaraminii) - Hi, this is my first open-source contribution!
 - [Himanshu Singh Kaira](https://github.com/himanshu5848)
+- [David Lopez](https://github.com/davjl)
 - [Sohail Hamedi](https://github.com/sohailhamedi04-spec) - Salam! This is my first open-source contribution.
 - [saina kaveh](https://github.com/saina-kaveh)
 [Ajmera Ashrith](https://github.com/Ashrith04c) - Hello! 
