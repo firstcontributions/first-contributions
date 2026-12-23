@@ -420,6 +420,7 @@ David Dorian
 - [Ananya Singh ](https://github.com/ana61012) Here we go first open source contribution..
 - [Alox12](https://github.com/Alox12)
 - [mctluisg](https://github.com/mctluisg)
+- [Haya](https://github.com/H-101) - Hello World! My first open-source contribution.
 - [Tomas Tesfay](https://github.com/TomasTesfay)
 - [Leila Noori](https://github.com/l2nouri)
 - [Rashi Arora](https://github.com/Rashi-4)
