@@ -34,6 +34,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Shubham Korgaonkar](https://github.com/DynamicShubham) -- Hi this is my first open 
 - [Deekshith K R] (https://github.com/deekshith29891-wq/first-contributions) -- Hi this is my first oprn source project 
 source ...
+
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
 - [En1xe](https://github.com/En1xe) - yoo!
@@ -64,6 +65,7 @@ source ...
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
 - [Cristina] - Hello!
+- [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
