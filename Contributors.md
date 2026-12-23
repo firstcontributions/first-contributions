@@ -10323,6 +10323,7 @@ Learning to open source
 - [Shreya S Sheri](https://github.com/sshreya09-09) - My very first open-source contribution,Let's gooo!
 -  [anshikadora13-design](https://github.com/anshikadora13-design)
 - [Dilip-2](https://github.com/i-amdilip) - This is my first thing in open source wish me luck for my future journey !!!
+- [Liuguang-Ji](https://github.com/Liuguang-Ji) - Hello everyone!
 -[Reetika] 
 - [Abhishek Kumar Singh](https://github.com/abhisingh7781840010-bit)
 - [Vaishnavi Marihal](https://github.com/Vaishnavi-Marihal)
