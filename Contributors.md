@@ -42,6 +42,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
 - [Mohammed yusha](https://github.com/unfilteredcorner-coder)
 - [Ian Cabalquinto](https://github.com/eeun4176)
+- [Adarsh Raj] (https://github.com/raj-coded)
 - [Pawel Myrta](https://github.com/pawelo339)
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
