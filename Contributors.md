@@ -443,6 +443,7 @@ David Dorian
 - [Balamanikanta Tirunagaram](https://github.com/balamanikantatirunagaram-lgtm)
 - [Arya Gowda ](https://github.com/Arya4gowda4/) Here we go first open source contribution..
 - [Ananya Singh ](https://github.com/ana61012) Here we go first open source contribution..
+- [Vidhathri Vaidya](https://github.com/vsvaidya07)
 - [Alox12](https://github.com/Alox12)
 - [mctluisg](https://github.com/mctluisg)
 - [Haya](https://github.com/H-101) - Hello World! My first open-source contribution.
