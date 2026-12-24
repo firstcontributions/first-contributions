@@ -9,6 +9,7 @@ Hello Everyone
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
 - [Aisha](https://github.com/adalviacd-pixel)
 - [Martin Aliaga](https://github.com/martin2487a)
+- [Shrived Dhone](https://github.com/Shriworklace)- Hello , This is my first official Contribution
 - [M. Wahyu Dian Nesa](https://github.com/mobilewahyu85-dev)
 - [Shourya Rode](https://github.com/shouryamrode7-ship-it)
 - - [Pritam Panigrahi](https://github.com/smith026)
