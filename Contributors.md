@@ -10388,3 +10388,4 @@ Learning to open source
 - [Reddysree](https://github.com/Reddysree-64) - This is my first open-source contribution!
 - [Ahmed Nasser](https://github.com/AhmedNasser7797) - This is my first open-source contribution!
 - [Rohan Sidharth](https://github.com/Rohan18999) - Hi, everyone this is my first contribution
+- - [Sandeepta Mandal](https://github.com/sandeepta107)
