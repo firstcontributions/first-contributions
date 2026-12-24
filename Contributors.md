@@ -1,4 +1,5 @@
-- [Lohith Ram Gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
+- Hello Everyone
+-[Lohith Ram Gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
 - [Aisha](https://github.com/adalviacd-pixel)
 - [M. Wahyu Dian Nesa](https://github.com/mobilewahyu85-dev)
 - [Shourya Rode](https://github.com/shouryamrode7-ship-it)
