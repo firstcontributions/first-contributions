@@ -4,6 +4,8 @@ Hello Everyone
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
+- - [Akinde Akintunde](https://github.com/akindedev5)
+  - 
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Rudra Sharma](https://github.com/AdoxicG)
