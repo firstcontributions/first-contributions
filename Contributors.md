@@ -72,6 +72,7 @@ source ...
 - [Parth Gaba](https://github.com/M0dularGG) - Hello everyone! Excited to start contributing to open source.
 - [akash tushir](https://github.com/akashtushir1) - Hello Coders!.
 - [Kyle Snegrove] (https://github.com/krsnelgrove-del) - Hi 
+- [Suhas](https://github.com/ThePeruCoder) - My first contribution to open source 
 - [Devang Gupta](https://github.com/DEVANG1257)
 - [Mahesh Royal](https://github.com/maheshroyall) hey this is my first contribution
 - [Deepak Kumar](https://github.com/deepak5671) - Hello! Java/Spring Boot developer from IIITDM Jabalpur, starting my open-source journey.
