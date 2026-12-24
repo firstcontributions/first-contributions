@@ -22,6 +22,7 @@ Hello Everyone
 -[Akshat](https://github.com/Akshat6111)
 - [Katakam Aashrith](https://github.com/Aashrith1072) - My first open source contribution!
 -[Dev Pratap Singh] starting somewhere 
+-[Shaurya Pratap Singh] spiderman/batman
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
 -[Naing Lin Aung](https://github.com/naing-lin-aung317)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
