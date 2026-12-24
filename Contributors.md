@@ -10362,3 +10362,4 @@ Learning to open source
 - [Lakshay Yadav](https://github.com/lakshayy-01) - Hey everyone! This is my first open-source contribution. I hope to learn, improve my skills, and gain valuable experience here.
 - [Noor Fatima](https://github.com/Noorfatima-devs) - This is my first ever contribution to open source
 - [Anu Yadav](https://github.com/omhere010-web). - This is my first ever contribution to open source.
+- [Pavithra Lakshmi V](https://github.com/pavithralakshmiv)- This is my first open source contribution
