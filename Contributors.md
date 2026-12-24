@@ -85,6 +85,7 @@ source ...
 - [vastukala] - The world is not in you computers; it's  outside. go ou:t live it.
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
+- [Freesia](https://github.com/Mineres0915) - Hello open-source world! My first PR, lets gooooo
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
 -[code.rain](https://github.com/coderainpwd) - Hello everyone, just adding my name here. Happy coding!
