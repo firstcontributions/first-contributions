@@ -93,6 +93,7 @@ source ...
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
 - [Freesia](https://github.com/Mineres0915) - Hello open-source world! My first PR, lets gooooo
+- [Arik Jahan Noor](https://github.com/ariknoor) - Hello! It's my first open-source contribution. I am very glad to do my first open-source contribution.
 - [Tanzim] (https://github.com/Tanzim93) - New to OpenSource 
 - [kuanyiqi](https://github.com/kuanyiqi) - 浙江海洋大学研究生，正在学 Python
 -[code.rain](https://github.com/coderainpwd) - Hello everyone, just adding my name here. Happy coding!
