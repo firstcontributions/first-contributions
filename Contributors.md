@@ -42,6 +42,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
 - [Varun Bevara](https://github.com/bevaravarun)
+- [Mohd Arham](https://github.com/Arham-Lari) this is my first contribution !!
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
 - [Mohammed yusha](https://github.com/unfilteredcorner-coder)
