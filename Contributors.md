@@ -10320,6 +10320,7 @@ Learning to open source
 -[Tanisha] (https://github.com/tanishachauhan922/first-contributions)
 - [Kushagra Saruparia](https://github.com/kushagra1429) - Hola, kickstarting my open contributions journey!
 - [Ahmed Anwer] (link)
+- [Thetis](https://github.com/AIDataChamp)
 - [Manan Kaushal](https://github.com/MananKaushalDA) - Just wanted to fill up my contributions for Dec and learn how to do it
 ⁠ - [Jyoti Kesari](https://github.com/Jyotikesari) - My first open-source contribution! ⁠
 - [Tahir Hassan (tahirdotdev)](https://github.com/tahirdotdev-tdd) - Hi everyone! This is my first ever open-source contribution, and I'm happy about it.
