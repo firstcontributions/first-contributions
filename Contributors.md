@@ -13,6 +13,7 @@ Hello Everyone
 - [moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kritika Walia](https://github.com/kritikawalia10)
+- [Maaz Khan (MAK)](https://github.com/itsmaazdev) My first contribution to open source!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
 - [vastukala] - seize the day.
 - [Waseem Ashraf](https://github.com/Waseem989)
