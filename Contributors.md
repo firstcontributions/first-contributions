@@ -642,6 +642,7 @@ kyle-xa
 - [Fernando Falaguera](https://github.com/ffalaguera)
 -[Sharan Kumbhar](https://github.com/sharan-k-03)
 -[Harsh](https://github.com/guptaharsh-cloud/first-contributions)
+-[Ayush] - My first contribution
 - [Shahid](https://github.com/shahidbro) - My First Contribution.
 - [Kiran](https://github.com/kpadiyar) - My First Contribution.
 - [Aishwarya](https://github.com/aishwaryaprakashg) - Learning open-source development.
