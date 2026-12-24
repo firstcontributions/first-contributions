@@ -3,6 +3,7 @@ Hello Everyone
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
+- [Anshuman Moharana](https://github.com/shumanarya0)
 - [drrayeast](https://github.com/dr-ray-east)
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
 - [Aisha](https://github.com/adalviacd-pixel)
