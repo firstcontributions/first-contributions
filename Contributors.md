@@ -10337,6 +10337,7 @@ Learning to open source
 - [Ahmed Hossam](https://github.com/ahmed013python) - My first open-source contribution!
 - [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
 - [Marcin](https://github.com/mrbrachol) -> no more
+- [Kamilah](https://github.com/Qrimson) - My first attempt at open source development! Hello, guys!
 - [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
 - [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
 - [Swarup Swain](https://github.com/Swarup098) - my very first open-source contribution!
