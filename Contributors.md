@@ -2,6 +2,7 @@ Hello Everyone
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
+- [smarthub-svg](https://github.com/smarthub-svg)
 - [drrayeast](https://github.com/dr-ray-east)
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
 - [Aisha](https://github.com/adalviacd-pixel)
