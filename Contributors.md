@@ -1,10 +1,14 @@
 Hello Everyone
+-[Nikita Gupta](https://github.com/Nikitagupta2412)
+Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Vrishank](https://github.com/fierce-fly239)
+- [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - [blazejtobola] (https://github.com/blazejtobola)
 -[anurag bandooni](https://github.com/stackyanurag) this is my first contribution !!!!
 [Aadarsh kumar](https://github.com/aadarshkumar0115-alt/first-contributions.git)
 - [Pushan Sanyal](https://github.com/pushan-sanyal)
+- [Mohammed yusha](https://github.com/unfilteredcorner-coder)
 - [Pawel Myrta](https://github.com/pawelo339)
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
@@ -116,6 +120,8 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Aryan](https://github.com/Shonty266) - Hi, this is my first open-source contribution!
 - [Palak Srivastava]
 - Srinitha Venkat
+- - [Ayushi Srivastava](https://github.com/ayushi3d)
+  - 
 - [Akash Sarkar](https://github.com/sarkar-akash) - Finally made my first open-source contribution! YAY!
 - [Ashutosh](https://github.com/ashu2662) - Hi, this is my first open-source contribution to open source.
 - JJ - Frist Contribution. Exited to do many more!
@@ -1247,6 +1253,7 @@ This is my first open source contribution.
 -[Vinsent Boiar](https://github.com/Vinsent2405) Glubako Tyrnir Jojo Kaguya
 -[Yaren Deveci] (https://github.com/Yaren144)
 -[Aditya Kumbhar] (https://github.com/IMMORTAL-ADI)
+- [Aditya Kashyap](https://github.com/adityak-2727)
 -[Amaravathi Abuthiren] (https://github.com/SimplySignificant )
 -[Parimala_B](https://github.com/Parimala2705)
 -[yvs-krishna](https://github.com/yvs-prasanna)
@@ -10196,6 +10203,8 @@ Getting started to open source contributions
   def fib(n):
       phi = (1 + 5 ** 0.5) / 2
       return round((phi ** n - (1 - phi) ** n) / 5 ** 0.5)
+- - [Lokanath Swain](https://github.com/lokanathswain300-cell) - My first open-source contribution! 🚀
+  
   ```
 - [beas](https://github.com/paulbipasa796-dot) - hello, this is my first open-source contribution yeeee
 - [M Vikram](https://github.com/muniswamivikram123) - My first open source contribution!
@@ -10258,5 +10267,10 @@ Learning to open source
 - [Tahir Hassan (tahirdotdev)](https://github.com/tahirdotdev-tdd) - Hi everyone! This is my first ever open-source contribution, and I'm happy about it.
 - [Devansh jain](https://github.com/devanshjaincampaign-tech) - My first open-source contribution!
 - [Ahmed Hossam](https://github.com/ahmed013python) - My first open-source contribution!
+- [Mohammad Abubakkar](https://github.com/abbubakkar576) - My first open source contribution
 - [Marcin](https://github.com/mrbrachol) -> no more
 - [Kamilah](https://github.com/Qrimson) - My first attempt at open source development! Hello, guys!
+- [Anisha](https://github.com/anishariyaz-dev) - my very first open-source contribution yoo!
+- [Shreeya Routray](https://github.com/shinyb2007) - My first open-source contribution!
+- [Swarup Swain](https://github.com/Swarup098) - my very first open-source contribution!
+ upstream/main
