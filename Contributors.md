@@ -10370,6 +10370,7 @@ Learning to open source
 - [Nicolas Ferreira] (https://github.com/NicolasBayeux) - Hey! good luck to everybody here '>' and nice Christmas!!! 1:38 AM, 12/14/26
 - [Murasame-Chyan] (https://github.com/Murasame-Chyan) - Hey everyone! Hope it’s not too late for me to make my first contribution to someone else’s repo at age 20.
 -[GoofyParrot] Hi!!!!
+-[Marz-chan] Hiiii!!
 - [Lakshay Yadav](https://github.com/lakshayy-01) - Hey everyone! This is my first open-source contribution. I hope to learn, improve my skills, and gain valuable experience here.
 - [Noor Fatima](https://github.com/Noorfatima-devs) - This is my first ever contribution to open source
 - [Anu Yadav](https://github.com/omhere010-web). - This is my first ever contribution to open source.
