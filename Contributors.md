@@ -7,7 +7,7 @@ Hello Everyone
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - - [Akinde Akintunde](https://github.com/akindedev5)
-  - 
+  -  
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Rudra Sharma](https://github.com/AdoxicG)
@@ -120,7 +120,7 @@ source ...
 - [Bhaumi Nadella] (https://github.com/Bhaumii)
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
-
+- [Pratyush Mohapatra](https://github.com/pratyush2567)
 -[Saumya Singh](https://github.com/Saumya-Singh7) -Hello, Open Source world!
 -[laishuaijiao](https://github.com/laishuaijiao)-h
 -[Akash Pasala](https://github.com/AKASH-PASALA) -Hyyy,open source world!!
