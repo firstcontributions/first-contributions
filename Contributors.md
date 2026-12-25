@@ -5242,6 +5242,7 @@ andrewcodess
 - [Vaishali Parameshwar Naik](https://github.com/vaishalipn)
 - [Sanjana](https://github.com/sanjanapulla06)
 - [Ayush Kumar Pandey](https://github.com/pandeyayushk) - Hi, this is my first open-source contribution!
+- [Aashish Kumar](https://github.com/aashish-kumar0)
 - [Mathis LaPivoine](https://github.com/Archeos932)
 - [Matthew Means](https://github.com/MattyMeans19)
 - [Matty D](https://github.com/mdelisle-Qosina)
