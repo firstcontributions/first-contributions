@@ -5,7 +5,7 @@ Yɛfa no sɛ woakenkan mfitiaseɛ nkyerɛkyerɛ no dedaw ansa na woaba ha.
 Saa krataafa yi bɛma wo nsɛm a ɛhia sɛ wobɛsesa commit wɔ akyirikyiri akoraeɛ:> Fa yei siesie commit a woayɛ.
 
 
-### [Git a Wɔrehyehyɛ](configuring-git.md)
+### [Git a Wɔrehyehyɛ](../../git_workflow_scenarios/configuring-git.md)
 Saa krataafa yi bɛma wo nsɛm a wuhia na wode asiesie ɔdefoɔ ho nsɛm ne akwan foforɔ a wobɛfa so wɔ git mu:> Fa yei di dwuma ma wo git nhyehyɛɛ no ​​so tumi yie.
 
 ### [Wo Fork a Wobɛma Ne Adekorabea no Ahyia a Ɛsono](forking-a-repository-twi.md)
@@ -31,24 +31,24 @@ Kratafa yi bɛma wo nsɛm a wuhia na wode asiesie nkabom ntawntawdi ho nsɛm: Di
 
 Saa krataafa yi bɛma wo nsɛm a wuhia na wode asiesie wo adekorabea a wɔwɔ git a wɔrehyɛ: Di anammɔn yi akyi na wode asiesie wo adekorabea a wɔwɔ git a wɔrehyɛ.
 
-### [San kɔ Commit bi so](reverting-a-commit-twi.md)
+### [San kɔ Commit bi so](../../git_workflow_scenarios/reverting-a-commit.md)
 
 Saa krataafa yi bɛboa wo sɛ ɛhia sɛ wosan kɔ commit a atwam wɔ akyirikyiri akoraeɛ no so a. 
 
-### [Squashing Commits a Wɔde Di Dwuma](squashing-commits-twi.md)
+### [Squashing Commits a Wɔde Di Dwuma](../../git_workflow_scenarios/squashing-commits.md)
 
 Saa krataafa yi bɛkyerɛ wo sɛnea wobɛbɔ commits pii akɔ commit biako mu:Fa eyi di dwuma sɛ wopɛ sɛ wode pull request kɔ na reviewer no ka kyerɛ wo sɛ "squash" commits nyinaa kɔ biako mu a nkrasɛm a ɛkɔ akyiri ka ho a.
 
-### [Mpɔtam Hɔ Commit bi a Wɔretu](resetting-a-commit-twi.md)
+### [Mpɔtam Hɔ Commit bi a Wɔretu](../../git_workflow_scenarios/resetting-a-commit.md)
 
 Saa krataafa yi ma wo nsɛm a wuhia na wode asan ahyɛ commit bi a ɛwɔ wo mpɔtam hɔ akorae no mu.
 
-### [Nkitahodi a Mfaso Wɔ So](useful-links-for-git-twi.md)
+### [Nkitahodi a Mfaso Wɔ So](../../git_workflow_scenarios/Useful-links-for-further-learning.md)
 
 Saa krataafa yi yɛ nea wɔde ama afotuo ne akwansideɛ sites, blogs, ne sites a ɛboa mpɛn pii a ɛma yɛn asetena yɛ mmerɛ nyinaa.
 Wɔyɛ nsɛm a wɔde gyina hɔ ma a eye kyɛn so a wode bedi w’ahiade nyinaa ho dwuma, sɛ́ ebia woyɛ obi a woafi ase anaasɛ woyɛ onimdefo no. 
 
-### [.gitignore Fael a wɔrebɔ](creating-a-gitignore-file-twi.md)
+### [.gitignore Fael a wɔrebɔ](../../git_workflow_scenarios/creating-a-gitignore-file.md)
 
 Saa krataa yi kyerɛkyerɛ .gitignore fael atirimpɔw, nea enti a wode bedi dwuma, ne sɛnea wobɛbɔ bi.
 Ɛkame ayɛ sɛ wɔde saa fael yi di dwuma wɔ Git nnwuma nyinaa mu.
