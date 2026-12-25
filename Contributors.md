@@ -66,7 +66,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Shubham Korgaonkar](https://github.com/DynamicShubham) -- Hi this is my first open 
 - [Deekshith K R] (https://github.com/deekshith29891-wq/first-contributions) -- Hi this is my first oprn source project 
 source ...
-
+- [Loki](https://github.com/Loki-27)
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
 - [junhongli674-create](https://github.com/junhongli674-create)
