@@ -158,6 +158,7 @@ source ...
 - [Gel](https://github.com/gdstacks) - Hi, my first contribution yey!
 - [Akshay Sargar](https://github.com/sargarakshay) - Hi, this is my first open-source contribution!
 - [Navya Barnwal](https://github.com/Naviie-7) - Hello! This is my first open-source contribution!
+- [Aryan Kose](https://github.com/Aryan-srtfdx) - hi , my first contribution :)
 - [Lakshya Sharma](https://github.com/lakshya-devs) - Hi, this is my first open-source contribution!
 - Zoom Shields
 - [Aditya Prakash](https://github.com/aditya2806406) - Hi, this is my first open-source contribution!
