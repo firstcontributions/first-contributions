@@ -5254,6 +5254,7 @@ andrewcodess
 - [Mathis LaPivoine](https://github.com/Archeos932)
 - [Matthew Means](https://github.com/MattyMeans19)
 - [Matty D](https://github.com/mdelisle-Qosina)
+- [0xCLUTCH404](https://github.com/0xCLUTCH404)
 - [Max Taunton](https://github.com/PepsiMaxT)
 - [Denys Benedis](https://github.com/DNiSB)
 - [Mayur Lad](https://github.com/mayurlad)
