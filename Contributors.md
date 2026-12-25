@@ -10424,3 +10424,4 @@ Learning to open source
 - [Danish Ahmad](https://github.com/danishcodepy) - My open-source journey starts here
 - [Arpan Kusum](https://github.com/arpanksm) -Let's Go!
 - [Ayushman Sahoo](https://github.com/Ayushman-Sahoo) - My first open-source contribution!
+-[Vansh Chaudhary](https://github.com/vanshchaudharyx) - My first open-source contribution!
