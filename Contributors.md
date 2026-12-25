@@ -7,6 +7,7 @@ Hello Everyone
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
+- [Wu Hao](https://github.com/gitone3055548673)
 - - [Akinde Akintunde](https://github.com/akindedev5)
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
