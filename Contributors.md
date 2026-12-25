@@ -10422,3 +10422,4 @@ Learning to open source
 [Het](https://github.com/Het-Developer) -Hello! Merry Christmas and my first open source contribution
 - [Danish Ahmad](https://github.com/danishcodepy) - My open-source journey starts here
 - [Arpan Kusum](https://github.com/arpanksm) -Let's Go!
+- [Ayushman Sahoo](https://github.com/Ayushman-Sahoo) - My first open-source contribution!
