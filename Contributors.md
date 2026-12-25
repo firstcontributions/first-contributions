@@ -4,6 +4,7 @@ Hello Everyone
 [Milko aboma]  (https://github.com/Mil-ko)     
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
+- [Destiny Bupha Binang] (https://github.com/DeznyK)
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
@@ -8744,7 +8745,7 @@ https://github.com/divyagunda0717/first-contributions.git-[divya]
 =======
 - chanchalprajapati1457-design
   
-  [def]: https://github.com/nanigenai8-creator
+
 - [Morali-x](https://github.com/Morali-x)
 - [João Pereira](https://github.com/pereiraa900)
 
@@ -10420,3 +10421,4 @@ Learning to open source
 [Devanshi](https://github.com/Devanshi404)-Hello! Merry Christmas.
 [Het](https://github.com/Het-Developer) -Hello! Merry Christmas and my first open source contribution
 - [Danish Ahmad](https://github.com/danishcodepy) - My open-source journey starts here
+
