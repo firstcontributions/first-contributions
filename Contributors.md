@@ -100,7 +100,7 @@ source ...
 - [shaiksha810](https://github.com/shaiksha810)
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
-- [Adyan Yuwono] (https://github.com/adyan-y)
+- [Adyan Yuwono](https://github.com/adyan-y)
 - [Cristina] - Hello!
 - [vastukala] - The world is not in you computers; it's  outside. go ou:t live it.
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
