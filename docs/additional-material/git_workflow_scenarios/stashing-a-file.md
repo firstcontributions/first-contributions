@@ -1,6 +1,10 @@
 # Stashing
 
-What if you are working on a big code and suddenly you need to switch the branch from which you are currently working on to some other branch. Since the code, is not complete, and without any tests, you probably don't want to commit it. But you cannot move to the other branch without committing the changes, Git won't let you break this flow. What do we do then? How do we prevent an unnecessary commit, while being able to jump branches? This is what this tutorial covers.
+What if you are working on a feature and suddenly need to switch to another branch? Your current changes are incomplete, and you don't want to create a commit just yet.
+
+Git sometimes allows you to switch branches with uncommitted changes, provided they don't conflict with the target branch. However, when you need a clean working directory or your changes would prevent switching, Git Stash can help.
+
+Git Stash temporarily saves your uncommitted changes so you can return to them later without creating a commit. This tutorial explains how to use it.
 
 ## Stashing your work
 
@@ -38,6 +42,23 @@ Now your working directory is clean, use ```git status``` :
 $ git status
 # On branch master
 nothing to commit, working directory clean
+```
+
+By default, `git stash` doesn't include untracked files.
+
+To include untracked files, use the `-u` option:
+
+```bash
+git stash -u
+
+To include both untracked and ignored files, use the `-a` option:
+
+```bash
+git stash -a
+```
+
+- `git stash -u` includes untracked files.
+- `git stash -a` includes untracked and ignored files.
 ```
 
 Now you can switch to any branch and do your work; your stashed changes are stored in form of a stack. To see which stashes you have stored in the stack you can use ```git stash list```:
@@ -92,7 +113,9 @@ $ git stash drop stash@{0}
 Dropped stash@{0} (364e91f3f268f0900bc3ee613f9f733e82aaed43)
 ```
 
-You can use ```git stash pop``` to un-stash the last changes drop it from your stash's stack.
+You can use `git stash pop` to reapply the most recent stash and remove it from the stash list if it is applied successfully.
+
+Unlike `git stash apply`, which keeps the stash in the list, `git stash pop` removes it after successful application.
 
 ## Un-applying a Stash
 
