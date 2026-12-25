@@ -11,6 +11,7 @@ Hello Everyone
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
+- [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
 - [Anshuman Moharana](https://github.com/shumanarya0)
 - [drrayeast](https://github.com/dr-ray-east)
