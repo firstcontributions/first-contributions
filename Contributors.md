@@ -1,13 +1,12 @@
 Hello Everyone
+-[Amrit mohanty]-(https://github.com/amritmohanty1000-sys)
 - [mogionileonardo-web](https://github.com/mogionileonardo-web)
-
 [Milko aboma]  (https://github.com/Mil-ko)     
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
-- - [Akinde Akintunde](https://github.com/akindedev5)
-  -  
+- - [Akinde Akintunde](https://github.com/akindedev5)  
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
