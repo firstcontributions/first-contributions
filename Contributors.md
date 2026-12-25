@@ -39,6 +39,7 @@ Hello Everyone
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
 - [Sarah Mamdouh](https://github.com/saramamdouh001)
+- [Shivam Kumar](https://github.com/shivamjaiswal-code) - Hello everyone! This is my first open-source contribution. Excited to be part of the open-source community!
 - [MAK](https://github.com/itsmaazdev) - [LinkedIn](https://www.linkedin.com/in/maaz-khan-9124232bb/)
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
