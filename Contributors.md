@@ -10228,6 +10228,7 @@ Getting started to open source contributions
 - [Yaman Kashyap] (https://github.com/yamankashyap2912) - first open source contribution! 
 - [Hardesh Agarwal](https://github.com/kinghardesh)
 - [Laxmipriya Mishra](https://github.com/Laxmipriya-coder)
+- [Roqais Mahmood](https://github.com/Roqais) - Hey Full Stack and AI Engineer from Madinah. First of many... 
 - [Eve Tomale]
 - [Rakesh Samala](https://github.com/Rakeshsamala0505)
 - - [Jansi](https://github.com/jansiethirajan12) - Hey, cant wiat to do wonders. EXCITED!!!!
