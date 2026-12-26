@@ -10033,6 +10033,7 @@ small contribution towards my lerning
 - [Bhavesh Vadnere](https://github.com/BhaveshVadnere2365) - Hello! This is my first open-source contribution!
 - [Regan Jesuraju](https://github.com/ItzMeBeasT) - My first open-source contribution! Excited to begin my journey.
 - [Kaushik Ram](https://github.com/Crabrave-234) - Hi, this is my first open source contribution!
+- [Ritika R](https://github.com/rrtka) - My first contribution!!
 - [Harshita](https://github.com/harshita-exe) - starting my journey!
 - [InFlameTr](https://github.com/InFlameTr) - First of many I hope!
 - [Krishna](https://github.com/SurojKrishnaChaitanya) - Beginning something crazy
