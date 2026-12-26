@@ -10465,3 +10465,5 @@ Learning to open source
 
 - [CandiceLuo](https://github.com/CandiceLuo123) - This is my first open-source contribution!
 Ardhra
+- [Aditya Patil](https://github.com/anp1729-oss)
+
