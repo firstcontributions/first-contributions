@@ -9905,6 +9905,7 @@ hii this is tanu!!
 - [Dulaj Dilrukshan](https://github.com/DulajDil) - hitman_47 was here
 - [Kiruthika K](https://github.com/Kiruthikak-01)- hello!!
 - [Priyanshu Maithani](https://github.com/priyanshumaithani-dev)
+- [Aswathy S Vijayan] (https://github.com/AchuzVijayan) - Hello! This is my first Open-Source-Contribution.😍
 -[zhiyin188](https://github.com/zhiyin188) - I love playing Hollow Knight
 - [Vishvanathan](https://github.com/SVISHVANATHAN) - Making my first contribution
 [dox404](https://github.com/dox404) - My first open-source contribution!
