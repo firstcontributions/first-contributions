@@ -14,6 +14,7 @@ Hello Everyone
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
+- [Tyler Stull]
 - [Samukta] 
 - [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
