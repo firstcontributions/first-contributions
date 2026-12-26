@@ -21,6 +21,7 @@ Hello Everyone
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
+- [vanshika sharma](https://github.com/vanshikahh24)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Tyler Stull]
 - [Samukta] 
