@@ -48,6 +48,7 @@ Hello Everyone
 - [Geetansh Singh](https://github.com/venomstack14)
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
+- [Shagiss](https://github.com/shagiss)
 - [Sarah Mamdouh](https://github.com/saramamdouh001)
 - [MAK](https://github.com/itsmaazdev) - [LinkedIn](https://www.linkedin.com/in/maaz-khan-9124232bb/)
 - [Banks Billings](https://github.com/banksbillings)
