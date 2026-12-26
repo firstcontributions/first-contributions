@@ -282,6 +282,7 @@ Juan Cordoba
 - [Odulapalli Hitesh](https://github.com/odulapalli1414)
 - [Smita Kalluri](https://github.com/Smitakalluri15)
 - [Mallikarjun Patil](https://github.com/Mallikarjun1237)
+- [Fran](https://github.com/FanWang10)
 - [Leun Hammi](https://github.com/leun-hammi)
 hi my name is sufiyan and this my first contribution.i hope i will continue it until i am perfect
 - [Abraham Bassey](https://github.com/Techy-Pabs) - Hello, this is my first contribution, a thousand more to go.
