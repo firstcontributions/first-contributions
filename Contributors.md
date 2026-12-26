@@ -44,6 +44,7 @@ Hello Everyone
 - [Vandana Kumari](https://github.com/Vandana4346)
 - [Sarah Mamdouh](https://github.com/saramamdouh001)
 - [MAK](https://github.com/itsmaazdev) - [LinkedIn](https://www.linkedin.com/in/maaz-khan-9124232bb/)
+- [Banks Billings](https://github.com/banksbillings)
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
 - [Katakam Aashrith](https://github.com/Aashrith1072) - My first open source contribution!
