@@ -1,4 +1,6 @@
 Hello Everyone
+- [Kandru Satyendra](https://github.com/satya1211-gif)
+
 - [mogionileonardo-web](https://github.com/mogionileonardo-web)
 
 [Milko aboma]  (https://github.com/Mil-ko)     
