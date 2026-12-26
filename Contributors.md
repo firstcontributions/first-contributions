@@ -20,6 +20,7 @@ Hello Everyone
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Tyler Stull]
 - [Samukta] 
+- [Gyan Pathak](https://github.com/GyanPathak)
 - [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
 - [Anshuman Moharana](https://github.com/shumanarya0)
