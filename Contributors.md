@@ -8425,7 +8425,7 @@ HEAD
 - [Vaishnavi Wadhale] (https://github.com/VaishnaviWadhale)
 
 - [Vishwanath] ()
-
+- [Sy-Helix](https://github.com/Sy-Helix) My first contribution!
 - [Yessin Feki](https://github.com/yfeki83-pixel) My first contribution!
 
 - [Romain](https://github.com/Romain775) My first contribution!
