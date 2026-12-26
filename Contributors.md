@@ -10055,6 +10055,7 @@ Getting started to open source contributions
 - [Gurucharan](https://github.com)
 - [Kumar Aarambh](https://github.com/KumarAarambh) - My first contribution!
 - [Ankush Dhiman](https://github.com/dhiman31)
+- [Ritika R](https://github.com/rrtka)
 - [Jeevan Sagale](https://github.com/jeevansagale) Happy for my first contribution and will do it again.
 - [Diego Almeida](https://github.com/diegosga) Primeira contribuiÃ§Ã£o!!!
 - [Septian Medio] (https://github.com/septianmedio) - Hi, I'm Dio. This is my first open-source contribution! I hope the next one will be the real contribution I can make. Let's connect [LinkedIn] (https://www.linkedin.com/in/septianmedio)
@@ -10074,4 +10075,4 @@ Getting started to open source contributions
 - [Girishwar Karthick V](https://github.com/girish-2207) - Hello World :>
 - [Seprendipity-jin](https://github.com/Seprendipity-jin) - ä½ å¥½ï¼è¿æ¯æç¬¬ä¸æ¬¡è´¡ç®ï¼
 - [Jagannath] (https://github.com/Jagann10) - It is my first contribution
-- [Ritika R](https://github.com/rrtka)
+
