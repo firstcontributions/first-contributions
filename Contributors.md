@@ -80,6 +80,7 @@ source ...
 - [Nicolás Aseguinolaza](https://github.com/LordVomitort) -- Hi, this is my first contribution ever!
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
 - [junhongli674-create](https://github.com/junhongli674-create)
+- [Kushaldeep Singh](https://github.com/Placeholder-username-0)
 - [En1xe](https://github.com/En1xe) - yoo!
 - [Harshita Lokhande](https://github.com/HarshitaLokhande) -- hiii, this is my 1st contribution
 - [Andrzej Dobrzynski](https://github.com/firstcontributions/first-contributions)
