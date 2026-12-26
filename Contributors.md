@@ -87,6 +87,7 @@ source ...
 - [Utkarsh/0xSecre](https://github.com/Genith-Utkarsh) -- starting my jouney in open source ...  
 - [Prateek Raj Gupta](https://github.com/raj-prateek-gupta) - Hi, this is my first open source contribution!
 - [BitWit] Hello!
+- [Ranisha] Hey everybody, Happy New Year 2026-777(67 :p)
 - [Okhush] Hi! Shareefa here. This is my first open soruce contribution!
 - [Siddartha4] Hi, I am Siddartha. (https://github.com/kurmasiddartha/)
 - [SohamAnnadate] (https://github.com/SohamAnnadate) Hello ..!
