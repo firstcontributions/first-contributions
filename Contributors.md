@@ -9,6 +9,7 @@ Hello Everyone
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
+- [Paulo Kanagusto](https://github.com/Paulo-Kanagusto)
 - [Kadambari Yewale](https://github.com/kads9905)
 - [Ravikant Mudgal](https://github.com/RaviMudgal)
 - [Mit Beladiya](https://github.com/MitBeladiya001)
