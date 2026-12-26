@@ -52,7 +52,7 @@ cd first-contributions
 Maintenant créez une branche avec la commande `git switch` :
 
 ```bash
-git switch -c <add-votre-nom>
+git switch -c add-votre-nom
 ```
 
 Par exemple :
@@ -101,10 +101,10 @@ en remplaçant `<votre-nom>` par votre nom.
 Poussez vos modifications avec la commande `git push` :
 
 ```bash
-git push -u origin <nom-de-votre-branche>
+git push -u origin add-votre-nom
 ```
 
-en remplaçant `<nom-de-votre-branche>` avec le nom de la branche précédemment créée.
+en remplaçant `add-votre-nom` avec le nom de la branche précédemment créée.
 
 <details> <summary> <strong>Si tu obtiens une erreur au moment de pousser, clique ici :</strong> </summary>
 
@@ -178,16 +178,16 @@ git push origin main
 
 Avertissement: Cette fois, vous poussez les modifications au répertoire distant appelé origin.
 
-A cet instant j'ai fusionné votre branche `<add-votre-nom>` avec ma branche main, et vous avez fusionné ma branche main avec votre branche main. Votre branche `<add-votre-nom>` n'est plus utile, donc vous pouvez la supprimer :
+A cet instant j'ai fusionné votre branche `add-votre-nom` avec ma branche main, et vous avez fusionné ma branche main avec votre branche main. Votre branche `add-votre-nom` n'est plus utile, donc vous pouvez la supprimer :
 
 ```bash
-git branch -d <add-votre-nom>
+git branch -d add-votre-nom
 ```
 
 et vous pouvez supprimer sa version dans le répertoire distant aussi :
 
 ```bash
-git push origin --delete <add-votre-nom>
+git push origin --delete add-votre-nom
 ```
 
 Ceci n'est pas nécessaire, mais le nom de la branche montre que son objectif est assez spécifique. Sa durée de vie peut être courte.
