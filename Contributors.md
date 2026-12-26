@@ -5230,6 +5230,7 @@ andrewcodess
 - [Singosirutonamikaze](https://github.com/Singosirutonamikaze)
 - [Paul Alo](https://github.com/Primz1)
 - [Afaq Bhatti](https://github.com/mafaqbhatti) - My first open source contribution!
+- [Daniel](https://github.com/daniel-2145)
 - [Luiz Eduardo Oliveira Mendes](https://github.com/DuduBz7)
 - [Jason Smevog](https://github.com/JCline11)
 - J333ack
