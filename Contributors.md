@@ -1,4 +1,6 @@
 Hello Everyone
+- [Kandru Satyendra](https://github.com/satya1211-gif)
+
 - [mogionileonardo-web](https://github.com/mogionileonardo-web)
 
 [Milko aboma]  (https://github.com/Mil-ko)     
@@ -7,6 +9,7 @@ Hello Everyone
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Kadambari Yewale](https://github.com/kads9905)
+- [Ravikant Mudgal](https://github.com/RaviMudgal)
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - [Wu Hao](https://github.com/gitone3055548673)
 - - [Akinde Akintunde](https://github.com/akindedev5)
@@ -80,6 +83,7 @@ source ...
 - [Nicolás Aseguinolaza](https://github.com/LordVomitort) -- Hi, this is my first contribution ever!
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
 - [junhongli674-create](https://github.com/junhongli674-create)
+- [Kushaldeep Singh](https://github.com/Placeholder-username-0)
 - [En1xe](https://github.com/En1xe) - yoo!
 - [Harshita Lokhande](https://github.com/HarshitaLokhande) -- hiii, this is my 1st contribution
 - [Andrzej Dobrzynski](https://github.com/firstcontributions/first-contributions)
@@ -1002,6 +1006,7 @@ dehdlhl
 - [Satyaprakash](https://github.com/SatyaPrakash252) - First open-source contribution!!!!!!!
 - [Shlok Thakkar](https://github.com/Shlok-ctrl4444)
 - [Mostafa Mamdouh](https://github.com/MostafaL2003) "First Contribution W"
+- [313mlclub](https://github.com/313mlclub) "This is my first contribution"
 - [Kapil Singh] - "Trying opensource"
 - [Jesse Francis](https://github.com/jessefrancis-glitch) "My first contributon , a humble beginning"
 - [Yuzu](https://github.com/YuzuLemonn)
@@ -10442,4 +10447,6 @@ Learning to open source
 - [Vaibhav Agarwal](https://github.com/vaibhav-agarwal-dev) - Hello everyone!
 #first contribution
 - [hotzwcn](https://github.com/hotzwcn)
-
+- [Malak Alyazji](https://github.com/MalakAlyazji)
+- [Soham Deshpande](https://github.com/SohamDeshpande195-jpg) - My first open-source contribution!
+- [Joseph Utuedeye](https://github.com/utuedey) - My first open-source contribution.
