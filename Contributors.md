@@ -10252,6 +10252,7 @@ Getting started to open source contributions
 - [Karthika C](https://github.com/Karthika5150) - Hellooooo!
 [Rima](https://github.com/Rima200512)
 - [Dorna Fathinejad](https://github.com/dornaf) - Hello, this is my first open-source contribution!
+- - [geron](https://github.com/cocoballser)
 - [helongzhuzhu](https://github.com/helongzhuzhu) - 我的第一次开源贡献
 - [Suhail Aliyu Said](https://github.com/Suhailll47) - Alhamdulillah, this is my first contribution
 - [Talha Khan](https://github.com/talha578092-bit) - Hello, this is my first open-source contribution!
