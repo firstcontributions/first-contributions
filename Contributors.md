@@ -2460,6 +2460,7 @@ vijyot silare
 - Jonny Doe
 - [Ramcharan_40](https://github.com/Ramcharan-40/first-contributions.git)
 - [Rinku Diwakar](https://github.com/rinkudiwakar)
+- [Ratnesh Kumar Pathak](https://github.com/ratnesh-kumar-pathak)
 - [Faizan Ahmed](https://github.com/FaizanAhmed-RDVC1567)
 - [Mihsan Alam](https://github.com/mihsanalam)
 - Pandiyarajan
