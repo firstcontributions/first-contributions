@@ -164,6 +164,7 @@ source ...
 - [WhiteMonk](https://github.com/KrishnaProbus) - Hi, this is my first open-source contribution!
 - [Rishabh Verma]([https://github.com/avinsio](https://github.com/rishabh8cs) - yo!
 - [Avinash singh](https://github.com/avinsio) - hii!
+- [Syed Afroz](https://github.com/afroz05102006-pixel) - hi!
 - [Bhaumi Nadella] (https://github.com/Bhaumii)
 - [CheeseNg2002](https://github.com/cheeseng2002) - hola!
 -[Shrayam Nirwal](https://github.com/Shrayam-Nirwal)-yoooo!!!
