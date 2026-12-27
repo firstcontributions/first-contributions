@@ -30,6 +30,7 @@ Hello Everyone
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Akshaya] (https://github.com/Akshaya313)
 - [Tyler Stull]
+- [selimenver] (https://github.com/selimenver)
 - [Ardacan Yildiz] (https://github.com/Adraxem)
 - [Samukta] 
 - [Gyan Pathak](https://github.com/GyanPathak)
