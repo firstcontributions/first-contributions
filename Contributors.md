@@ -39,6 +39,7 @@ Hello Everyone
 - [Ardacan Yildiz] (https://github.com/Adraxem)
 - [Samukta] 
 - [GManuraj](https://github.com/GManuraj)
+- [Kritika Kushwaha](https://github.com/Kritika1kushwaha) - Hi, I'm Kritika!
 - [Gyan Pathak](https://github.com/GyanPathak)
 - [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
