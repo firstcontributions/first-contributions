@@ -10,6 +10,7 @@ Hello Everyone
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 -[Neelabh Shukla]
+- [Sanyam Tyagi](https://github.com/sanyamtyagi229)
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [A.Benedict Fernando](https://github.com/Benedict-a11079)
