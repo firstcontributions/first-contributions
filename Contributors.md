@@ -94,6 +94,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Gagan KB](https://github.com/gagankishoreint-glitch)
 - [PoomrapeeS](https://github.com/PoomrapeeS)
 - [Pranjal](https://github.com/Pranjal685) my very first open source contribution
+- [Hemanth Yandra] (https://github.com/HemanthYandra)
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
