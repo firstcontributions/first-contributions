@@ -13,6 +13,7 @@ Hello Everyone
 [Milko aboma]  (https://github.com/Mil-ko)     
 -[Ankush Sardiwal](https://github.com/ankushsardiwal-creator)
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
+- [Anshuu Prajapati](https://github.com/anshuu-prajapati)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 -[Neelabh Shukla]
 - [Sanyam Tyagi](https://github.com/sanyamtyagi229)
