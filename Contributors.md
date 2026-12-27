@@ -10516,3 +10516,4 @@ Ardhra
 - [Harshavardhan Donthoju](https://github.com/Harshavardhan-Donthoju)
 - [Saurav](https://github.com/sauravbuilds11)
 - [Ricebaby](https://github.com/mzx-ricebaby) - Hi, this is my first open-source contribution!
+- [Khushi S Kharvi](https://github.com/Khushi-Kharvi) - My first open-source contribution!
