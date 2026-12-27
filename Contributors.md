@@ -624,6 +624,7 @@ kyle-xa
  [Ankita Kumari](https://github.com/ankita200513) My First contribution
 - [niixss](https://github.com/niixss)
 - [Elango]- My first open source contribution
+-[Sukriti Rimal]- First open source contribution
 - [Toggy] - My first open source contribution
 - [Shakti](https://github.com/ShaktiStark)- As long as you live there are infinite chances.
 - [Lakshya Singhal](https://github.com/lakshyasinghal08)
