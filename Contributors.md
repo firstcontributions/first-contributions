@@ -10052,7 +10052,8 @@ small contribution towards my lerning
 - [MathewCrow](https://github.com/MathewCrow) - Polska GUROM!
 - [Neha Niphade](https://github.com/Neha-Niphade)
 - [Josue Audor](https://github.com/Cronna-soft) - Hola, este es mi primera colaboración en un proyecto Open Source
-[Dan T](https://github.com/DanThurlbeck) 
+[Dan T](https://github.com/DanThurlbeck)
+- [Prachi Agrawal](https://github.com/prachi-logic)
 - [Durgesh Kumar](https://github.com/cooldurgeshkumar2007-web)
 - [Tarun Kumar](https://github.com/btarunkumar) - Hey, It's  my first open-source contribution!
 - [Kishan Pratap Singh](https://github.com/kis-n01) - Hello! to other contributors.
