@@ -33,6 +33,7 @@ Hello Everyone
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
 - [Nimish Patil](https://github.com/NimishSPatil)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
+- [Wolter Lembris Lomnyaki](https://github.com/wolterlembris57-dev)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Nancy Kumari](https://github.com/Nancy727)
 - [vanshika sharma](https://github.com/vanshikahh24)
