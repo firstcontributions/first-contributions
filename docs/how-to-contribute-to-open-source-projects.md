@@ -50,6 +50,16 @@ When contributing, adhere to the project’s guidelines:
 *   Test Your Changes: Ensure your changes don’t break existing functionality.
 *   Submit a Pull Request (PR): Write a clear PR description, reference related issues, and be open to feedback.
 
+## How to Get Your Contribution Approved
+
+You do not always need explicit permission to start working, but every project has its own process. Check the contribution guidelines and issue templates first. For a small, clearly scoped issue that maintainers have marked as ready for contributions, you can often begin once you understand the requirements. For a new feature, a substantial change, or an issue whose direction is unclear, discuss your idea with maintainers before investing time in implementation. This helps avoid duplicate work, but starting work never guarantees that a contribution will be accepted.
+
+1. **Check for existing work.** Search open and closed issues, discussions, and pull requests for the same problem or idea. Read any linked conversation and check whether someone is already working on it.
+2. **Choose the right place to propose your idea.** Comment on a related issue if one exists. Open a new issue for a reproducible bug or a specific feature proposal if there is no existing one, and use Discussions for questions or early, open-ended ideas when the project offers them. Follow the project's templates and avoid creating duplicate reports.
+3. **Explain your plan.** Describe the problem, the change you have in mind, and any relevant context. Ask whether the approach fits the project's goals, and wait for maintainer guidance before implementing a new or significant change. For a small task that is already clearly defined and open to contributors, you can usually proceed without waiting for separate approval.
+4. **Respond to feedback.** Be patient and courteous. If maintainers request changes or suggest a different approach, ask questions when something is unclear and update your proposal or implementation accordingly. If you decide not to continue, let them know.
+5. **Open and update your Pull Request.** Follow the project's PR template, explain what changed and how you tested it, and link the related issue or discussion. Keep the PR focused, respond to review comments, and push follow-up commits to the same branch so reviewers can see the updates. If the project requests changes before opening a PR, follow that process.
+
 ## Tips for Success in Open Source
 
 - Communicate effectively: Be respectful and professional in all interactions, ask questions when requirements are unclear, thank reviewers for their time and feedback, and stay patient during the review process.
