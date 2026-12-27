@@ -10534,3 +10534,4 @@ Ardhra
 - [Ricebaby](https://github.com/mzx-ricebaby) - Hi, this is my first open-source contribution!
 - [Khushi S Kharvi](https://github.com/Khushi-Kharvi) - My first open-source contribution!
 - [Rimjhim Borah](https://github.com/rjb27) - My first open-source contribution.
+- [Ashmit Rana](https://github.com/ashmit-rana) - my first contribution :)
