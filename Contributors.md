@@ -24,6 +24,7 @@ Hello Everyone
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [vanshika sharma](https://github.com/vanshikahh24)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
+- [Akshaya] (https://github.com/Akshaya313)
 - [Tyler Stull]
 - [Ardacan Yildiz] (https://github.com/Adraxem)
 - [Samukta] 
