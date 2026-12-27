@@ -23,6 +23,7 @@ Hello Everyone
 - [Ravikant Mudgal](https://github.com/RaviMudgal)
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - [Wu Hao](https://github.com/gitone3055548673)
+- [sujal sethiya](https://github.com/sujal-sethiya)
 - [Sugam Pradhananga](https://github.com/Khwasah)
 - - [Akinde Akintunde](https://github.com/akindedev5)
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
