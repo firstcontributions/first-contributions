@@ -13,6 +13,7 @@ Hello Everyone
 - [Kritika Walia](https://github.com/kritikawalia10)
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
 - [vastukala] - seize the day.
+- [Ankit](https://github.com/Ankxttt)
 - [Waseem Ashraf](https://github.com/Waseem989)
 - [Geetansh Singh](https://github.com/venomstack14)
 - [Sriya A](https://github.com/whysriya0)
