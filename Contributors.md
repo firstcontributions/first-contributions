@@ -10510,3 +10510,4 @@ Ardhra
 - [weddev-fvr](https://github.com/weddev-fvr) - My First Open source contribution before 2027
 - [Harshavardhan Donthoju](https://github.com/Harshavardhan-Donthoju)
 - [Saurav](https://github.com/sauravbuilds11)
+- [RiceBaby](https://github.com/mzx-ricebaby) - Hi, this is my first open-source contribution!
