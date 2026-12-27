@@ -48,6 +48,7 @@ Hello Everyone
 - [Tanmay Godha](https://github.com/tanmaygodha25)
 - [Rudra Sharma](https://github.com/AdoxicG)
 - [Anshuman Moharana](https://github.com/shumanarya0)
+- [Dhananjay pandya](https://github.com/dhuruvpandya-max)
 - [drrayeast](https://github.com/dr-ray-east)
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
 - [Meenakshi] ((https://github.com/machavarapumeenakshi3-collab)
