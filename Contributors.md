@@ -29,6 +29,7 @@ Hello Everyone
 - [Nimish Patil](https://github.com/NimishSPatil)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
+- [Nancy Kumari](https://github.com/Nancy727)
 - [vanshika sharma](https://github.com/vanshikahh24)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Akshaya] (https://github.com/Akshaya313)
