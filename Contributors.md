@@ -8,6 +8,7 @@ Hello Everyone
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Aditya Srivastava](https://github.com/aditya-srivastava010)
+- [Vanshikasas](https://github.com/vasnhikasas)
 - [Bharat Lashotra](https://github.com/bharatbushan03)
 [Milko aboma]  (https://github.com/Mil-ko)     
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
