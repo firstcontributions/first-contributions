@@ -21,6 +21,7 @@ Hello Everyone
 - [Sugam Pradhananga](https://github.com/Khwasah)
 - - [Akinde Akintunde](https://github.com/akindedev5)
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
+- [Nimish Patil](https://github.com/NimishSPatil)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [vanshika sharma](https://github.com/vanshikahh24)
