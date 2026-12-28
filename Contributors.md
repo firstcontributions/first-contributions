@@ -24,6 +24,7 @@ Hello Everyone
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
 - [Anshuu Prajapati](https://github.com/anshuu-prajapati)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
+- [Darshan Girase](https://github.com/Darshan-1812)
 -[Neelabh Shukla]
 - [Sanyam Tyagi](https://github.com/sanyamtyagi229)
 - [Harsh Dubey](https://github.com/harshhdubeyy)
