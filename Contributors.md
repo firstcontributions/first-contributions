@@ -231,7 +231,7 @@ source ...
 -luokaitao
 -yuying
 - mattia (hii!)
--[Aakash Pal](https://github.com/Akash0-0)
+-[Aakash](https://github.com/Akash0-0)
 [chaitanyabilla] (https://github.com/chaitanyabilla07-coder)
 - [Y4nk](https://github.com/Young1598) - Let's change the world.
 - [Eureka](https://github.com/13531356484) - Hi, this is my first open-source contribution!
