@@ -1513,8 +1513,10 @@ Migeen Magar - let'sss gooooooo
 - [Kunal] (https://github.com/Kunal988-gif) ``First contribution😭🙏
 - [Sahasra] (https://github.com/sahasragullapalli547-sketch)
 - [Abhishek Gautam](https://github.com/abhishekgautam95) - Hello World! This is Abhishek gautam. And this is my firrst open source contribution 😊 . 
+- [Manuranjan-Kumar](https://github.com/Manu-ranjan) - Hello! This is my first open-source contribution. 29-12-2026.
 - [Rock]
 - # Hey, so excited to make my first contribution- Girisha-https://github.com/Girisha1908/❤️😊
+- 
 - [Ugwunweze Eze C.](https://github.com/ChidiebubeUgwunweze) Hi future 👋😊. This is my first Open Source Contribution. 
 - [Simran Bajaj](https://github.com/simranbajaj06) My first open source contribution😊
 - [Tirth Patel](https://github.com/Tirthpatel20)  Hey!!, This is my first open source contribution 11-10-2026
