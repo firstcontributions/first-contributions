@@ -226,6 +226,54 @@ Now submit the pull request.
 
 Soon I'll be merging all your changes into the main branch of this project. You will get a notification email once the changes have been merged.
 
+### If the "Compare & pull request" button does not appear
+
+Sometimes GitHub does not automatically display the "Compare & pull request" button after pushing your changes. You can still create a pull request manually.
+
+#### Method 1: Create a pull request through GitHub
+
+1. Open your forked repository on GitHub.
+2. Navigate to the **Pull requests** tab.
+3. Click **New pull request**.
+4. Select **Compare across forks**.
+5. Select `firstcontributions/first-contributions` as the base repository.
+6. Select `main` as the base branch.
+7. Select your fork as the head repository.
+8. Select the branch containing your changes.
+9. Review your changes and click **Create pull request**.
+
+#### Method 2: Create a pull request using GitHub CLI
+
+If GitHub CLI is installed and authenticated, run:
+
+```bash
+gh pr create --repo firstcontributions/first-contributions --base main --head YOUR_USERNAME:YOUR_BRANCH
+```
+
+Replace `YOUR_USERNAME` and `YOUR_BRANCH` with your GitHub username and branch name.
+
+Follow the prompts to enter your pull request title and description.
+
+#### Verify that your branch was pushed successfully
+
+Run:
+
+```bash
+git branch --show-current
+git status
+git remote -v
+```
+
+Push your branch if you haven't already:
+
+```bash
+git push -u origin YOUR_BRANCH
+```
+
+You can also open your fork on GitHub and verify that your branch and latest commit are visible.
+
+**Important:** You do not need to merge your development branch into `main` before creating a pull request.
+
 ## Where to go from here?
 
 Congrats! You just completed the standard _fork -> clone -> edit -> pull request_ workflow that you'll often encounter as a contributor!
