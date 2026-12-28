@@ -38,6 +38,7 @@ Hello Everyone
 - [Nimish Patil](https://github.com/NimishSPatil)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
 - [Wolter Lembris Lomnyaki](https://github.com/wolterlembris57-dev)
+- [Manish](https://github.com/CliffyMk)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Nancy Kumari](https://github.com/Nancy727)
 - [vanshika sharma](https://github.com/vanshikahh24)
