@@ -5249,6 +5249,7 @@ andrewcodess
 - [Luigi Moro Turina](https://github.com/LuigiMTurina)
 - [PS Narayanan](https://github.com/PSNarayananmc)
 - [Singosirutonamikaze](https://github.com/Singosirutonamikaze)
+- zoe2833
 - [Paul Alo](https://github.com/Primz1)
 - [Afaq Bhatti](https://github.com/mafaqbhatti) - My first open source contribution!
 - [Daniel](https://github.com/daniel-2145)
