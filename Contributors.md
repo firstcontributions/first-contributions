@@ -8,6 +8,7 @@ Hello Everyone
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
 - [Uday Jain](https://github.com/udayjain06)
 - [Mohamad Z](https://github.com/2mzya)
+- [Ujjwal Mishra](https://github.com/ujjwalmishracse)
 - [Sattvik Bhogade](https://github.com/sattvikbhogade)
 - [P Imran Khan](https://github.com/pimrankhan67890-lang)
 - [Coragyps](https://github.com/coragyps)
