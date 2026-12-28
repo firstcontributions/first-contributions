@@ -34,6 +34,7 @@ Hello Everyone
 - [sujal sethiya](https://github.com/sujal-sethiya)
 - [Sugam Pradhananga](https://github.com/Khwasah)
 - - [Akinde Akintunde](https://github.com/akindedev5)
+- [Aditya Verma](https://github.com/Aditya-014)
 - [Aashka Kasera](https://github.com/Aashka-kasera49)
 - [Nimish Patil](https://github.com/NimishSPatil)
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
