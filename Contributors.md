@@ -10542,7 +10542,7 @@ Learning to open source
 -[sai dharshini](https://github.com/SAI-2509)
 ---05m_#first contribution_THX!
 - [Manish Suthar](https://github.com/Manish-at-git)- My first open-source contribution!
-
+- [Sneha Tallewar] (https://github.com/SnehaTallewar) - my first open source contribution , more to go!~ 
 - [CandiceLuo](https://github.com/CandiceLuo123) - This is my first open-source contribution!
 Ardhra
 - [Aditya Patil](https://github.com/anp1729-oss)
