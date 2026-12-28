@@ -46,6 +46,7 @@ Hello Everyone
 - [Paulo Kanagusto](https://github.com/Paulo-Kanagusto)
 - [Kadambari Yewale](https://github.com/kads9905)
 - [Ravikant Mudgal](https://github.com/RaviMudgal)
+- [Manuel Silva](https://github.com/manuelcsilva)
 - [Mit Beladiya](https://github.com/MitBeladiya001)
 - [Wu Hao](https://github.com/gitone3055548673)
 - [sujal sethiya](https://github.com/sujal-sethiya)
