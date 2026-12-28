@@ -10145,6 +10145,7 @@ Learning
 - [Calvin Konyana](https://github.com/Calvin-Reinc)
 - [Shreyan Gopinathan](https://github.com/stickero-07)- Hello Open source!!
 - [Aros]  (https://github.com/arosasosali)
+- [KAMAL](https://github.com/kamal2k5)
 - [Om Chauhan] (https://github.com/OmChauhan07) - Starting my Contributions here.
 - [Tanmoy Ghosh](https://github.com/tanmmyy) - Hello, I'm starting my first open source contribution from here . Nervious and very excited for gsoc  
 - [Bernadette Chukwuedo](https://github.com/Bernadettechukwuedo/) - My first open source contribution
