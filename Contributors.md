@@ -5997,6 +5997,7 @@ andrewcodess
 - [Tase](https://github.com/Tasesho)
 - [Teena Goyal](https://github.com/teenagoyal21)
 - [Tejas MS](https://github.com/TejasMS1356)
+- [krigknight](https://github.com/krigknight)
 - [Tejas Waghere](https://github.com/tejaswaghere)
 - [Teng-Hui Huang](https://github.com/hui811116)
 - [Thabo Lubhele](https://github.com/Thabogift10/)
