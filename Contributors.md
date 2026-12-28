@@ -10596,3 +10596,4 @@ Ardhra
 -[Palak](https://github.com/GrandDuchessPalak) - My first Contribution
 
 -[Srijeet Ghosh](https://github.com/srijeetghosh123)
+-[Aaryan Kumar](https://github.com/aaryankumar19) - My first step into the open-source community!
