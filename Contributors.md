@@ -28,6 +28,7 @@ Hello Everyone
 -[Neelabh Shukla]
 - [Sanyam Tyagi](https://github.com/sanyamtyagi229)
 - [Harsh Dubey](https://github.com/harshhdubeyy)
+- [Rishabh Choudhary](https://github.com/Rishabh-Choudhary-afk)
 - [Vanshika Verma](https://github.com/Vanshika1215)
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
