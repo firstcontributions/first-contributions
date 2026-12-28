@@ -4480,6 +4480,8 @@ Amna Naeem
 - [Abdul Kareem](https://github.com/abdulkareem97)
 - [Parsa Behnam](https://github.com/ParsaBehnam)
 - [Axel Nordström](https://github.com/AxelNordstromDev)
+- [Gautam Malapati](https://github.com)
+
 - [Abdulkarim Mohammed](https://github.com/amdev0)
 - [Ashish Sahoo](https://github.com/ashishsahoo18)
 - [Omina Elsheikh](https://github.com/RU1001)
@@ -10564,3 +10566,4 @@ Ardhra
 - [o5m] my first contribution!!!
 - [Nishant](https://github.com/NishantAhlawat10) - My First Contribution
 - [Aswin V A](https://github.com/AswinVA26) - Hi, this is my first open source contribution
+- [Gautam Malapati](https://github.com)
