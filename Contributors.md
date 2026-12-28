@@ -5,6 +5,7 @@ Hello Everyone
 - [dCoder08](Striving For Internship :( ___)
 - [rcwoshimao](https://github.com/rc_woshimao)
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
+- [Uday Jain](https://github.com/udayjain06)
 - [Mohamad Z](https://github.com/2mzya)
 - [Sattvik Bhogade](https://github.com/sattvikbhogade)
 - [P Imran Khan](https://github.com/pimrankhan67890-lang)
