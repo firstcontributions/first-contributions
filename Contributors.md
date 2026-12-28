@@ -143,6 +143,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Deekshith K R] (https://github.com/deekshith29891-wq/first-contributions) -- Hi this is my first oprn source project 
 source ...
 - [Loki](https://github.com/Loki-27)
+- [IWasGivenRest](https://github.com/IWasGivenRest) -- Hi everybody. Just know you are loved. 
 - [Abdellah Sheikh](https://github.com/aaas72)
 - [Nicolás Aseguinolaza](https://github.com/LordVomitort) -- Hi, this is my first contribution ever!
 - [Jaimon Varghese](https://github.com/jaimonvarghese)
