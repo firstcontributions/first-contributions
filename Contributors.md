@@ -123,6 +123,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
 - [RAKHI](https://github.com/Rakhi)
+- [ADITYA SAINI](https://github.com/adityasaini-devx)
 - [Shubham Korgaonkar](https://github.com/DynamicShubham) -- Hi this is my first open 
 - [Jayesh Vani] hello folks this is my ontribution to the git community
 - [Deekshith K R] (https://github.com/deekshith29891-wq/first-contributions) -- Hi this is my first oprn source project 
