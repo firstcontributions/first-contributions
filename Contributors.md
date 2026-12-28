@@ -41,6 +41,7 @@ Hello Everyone
 -lkx31
 - [selimenver] (https://github.com/selimenver)
 - [Ardacan Yildiz] (https://github.com/Adraxem)
+- [Tushar Jain] (https://github.com/Tusharjain-19)
 - [Samukta] 
 - [GManuraj](https://github.com/GManuraj)
 - [Kritika Kushwaha](https://github.com/Kritika1kushwaha) - Hi, I'm Kritika!
