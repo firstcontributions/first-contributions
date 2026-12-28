@@ -335,6 +335,7 @@ Juan Cordoba
 -  [Yuvval Bhasin](https://github.com/yuvvalhushcoder)
 - [Yahya Hasan] (https://github.com/MicrosoftvsApple) - My first contribution. Hoping to do many more :)
 - [Aung Khine](https://github.com/aungkhineh)
+- [Anushka Dakare](https://github.com/anushkad223)
 - [Diya Rojasara](https://github.com/Diya-Rojasara)
 - [Mahya Abbaszadeh](https://github.com/mahyaabbaszadeh)
 - [Odulapalli Hitesh](https://github.com/odulapalli1414)
@@ -515,6 +516,7 @@ David Dorian
 - [Srushti Pampat](https://github.com/Srushti-College09)
 - [Arjun Singha] (https://github.com/parckf/first-contributions.git) -First contribution
 [Amrutha sai](https://github.com/amruthasaireddy)-First contribution
+-
 - [Hrishikesh Chandra](git@github.com:Rishi-15-2002/first-contributions-practice.git) - Humans make machine valuable, trust ourself
 - John_Guchu_Macharia
 -[Ritik Kumar] (https://github.com/ritikkumar90/first-contributions.git) "Hello, This features is fantastic" 
