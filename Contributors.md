@@ -629,6 +629,8 @@ changing a few things...
 - [CH Madhusudhan](https://github.com/madhu123428)-Hi, Iam Madhu and this is my first open-source contribution
 - [Parth Vishwakarma](https://github.com/vishiparth)- Firt step towards freedom
 - [suzhen-zhu](https://github.com/susan-zhu) - My first open-source contribution
+- [Dwij Saini](https://github.com/dwijsaini) - My first open source contribution
+
 - [Ananyak00](https://github.com/Ananyak00)  - My first open source contribution
 - [brubasree007](https://github.com/brubasree007) - Python enthusiast exploring open-source development and collaborative coding.
 - [kawilson129-cpu](https://github.com/kawilson129-cpu) - My frist contribution ! Happy to be here !!
