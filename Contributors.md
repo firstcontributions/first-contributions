@@ -4586,6 +4586,7 @@ Florent
 - [Ashritha Kadarla](https://github.com/ashrithakadarla)
 - [Aurelie Raout](https://github.com/Lilousound)
 - [Samuel Pertov](https://github.com/samuelpert)
+- [Rohan](https://github.com/RohanBabhale1)
 - [Ashwani Mishra](https://github.com/ashwyni-mishra)
 - [Ankit Kantheti](https://github.com/kankit12)
 - [Asif Khan](https://github.com/Mak-1911)
