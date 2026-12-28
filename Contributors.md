@@ -9,6 +9,7 @@ Hello Everyone
 - - [Akinde Akintunde](https://github.com/akindedev5)
   -  
 - [Ravi Vishwakarma](https://github.com/ravikumar-3481)
+- [Manish](https://github.com/CliffyMk)
 - [smarthub-svg](https://github.com/smarthub-svg)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Tanmay Godha](https://github.com/tanmaygodha25)
