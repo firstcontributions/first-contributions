@@ -10569,3 +10569,4 @@ Ardhra
 - [Aswin V A](https://github.com/AswinVA26) - Hi, this is my first open source contribution
 - [Gautam Malapati](https://github.com)
 - [Deepika Molugu](https://github.com/DeepikaMolugu) - My First Contribution
+- [Aryan Navik](https://github.com/arynn3121905)
