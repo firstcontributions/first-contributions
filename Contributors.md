@@ -2556,6 +2556,7 @@ vijyot silare
 - [Kirti Patil](https://github.com/kirti7617)
 - [Dhairya Surana](https://github.com/dhairyasurana007)
 - [Krishna Patel](https://github.com/krishna2601/)
+- [Krishna B Nair](https://github.com/Krishna-B-Nair)
 - [Kevin Yang](https://github.com/kyang510)
 - [Maria Camila Gaitan](https://github.com/Cami0111)
 - [Chaitanya khachane](https://github.com/cnkhachane-svg)
