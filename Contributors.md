@@ -1745,6 +1745,7 @@ Cateline Ouma(https://github.com/Cateline)
 - [ADITHYA S](https://github.com/heyadhithya)
 - [Md. Naiyer Hussain](https://github.com/Saqquibkhan00)
 - [Josbin Joshy](https://github.com/josbinjoshy)
+- [Meza Dragos](https://github.com/infinyFox936) My first open-source contribution
 - [Aayush Koora](https://github.com/AayushKoora)
 - [Sanjanaa1733](https://github.com/Sanjanaa1733)
 - [ukaiukai164-a11y](https://github.com/ukaiukai164-a11y)
