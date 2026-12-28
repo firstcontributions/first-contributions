@@ -3345,6 +3345,7 @@ nathan practice here
 - [Kabir Maske](https://github.com/kabirmaske)
 - [Sarweshwar Buddolla] (https://github.com/sarweshwargoud)
 - [Ashmita Kamath] (https://github.com/ashmita-kamath)
+- [Anurag Singh](https://github.com/Rahulsingh7212)
 - [Naufal Ahamed](https://github.com/NaufalAhamed-M)
 - [Sathish] Made the first contibution
 - [Ju5tG](https://github.com/Ju5tG)
