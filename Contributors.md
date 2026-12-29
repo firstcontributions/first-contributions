@@ -9449,6 +9449,7 @@ Kunal Khallar - Learning to contribute :)
 - [duc](https://github.com/ducdaubuoi) - My first open-source contribution!
 - [JohanFG](https://github.com/JohanFG) - My first open-source contribution!
 - [Edward Barrios](https://github.com/edwardb1) @11/16/2026
+- [wHAteverYou-66](https://github.com/wHAteverYou-66) - Excited to make my first open-source contribution!
 - [MD. SAIF SIAM](https://github.com/Siam007-ayuno)
 - [Darsh Chouhan](https://github.com/chouhandarsh)
 [Vaishnavi Kumari](https://github.com/VaishnaviKumari-Ai) - My first open-source contribution!(17-11-2026)
