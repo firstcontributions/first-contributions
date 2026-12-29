@@ -5,7 +5,7 @@
     "role": "owner",
     "name": "firstcontributions",
     "email": "firstcontributions@gmail.com",
-    "phone": "",
+    "phone": "1234567891",
     "description": "Improve accessibility with enhanced documentation tailored for beginners and create opportunities for first-time contributors to get involved. Focus on building great software while inspiring a thriving, collaborative community around open source projects.",
     "webpageUrl": {
       "url": "https://github.com/firstcontributions/first-contributions"
@@ -54,7 +54,7 @@
         "status": "active",
         "name": "Maintainer compensation",
         "description": "This will compensate the effort of one maintainer working part-time on the projects.",
-        "amount": 30000,
+        "amount": 300000,
         "currency": "USD",
         "frequency": "yearly",
         "channels": [
