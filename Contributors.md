@@ -140,6 +140,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pranjal](https://github.com/Pranjal685) my very first open source contribution
 - [Hemanth Yandra] (https://github.com/HemanthYandra)
 - [Pradeep Kumar Mandal](https://github.com/pradeepkr7583-hub) This is my First open source contribution.
+- [Vamsi Krishna](https://github.com/Vamsi-i7)
 - [⚡ Daiwik Rathor | Code Otaku 🥷](https://github.com/DaiwikCodeOtaku) My first contribution!
 - Adyasha satapathy (https://github.com/adyaaa111-bit)
 - [AbdelRahman Farouqa](https://github.com/avroks992)
