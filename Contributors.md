@@ -5338,6 +5338,7 @@ andrewcodess
 - [Lenin Goud Athikam](https://github.com/leninathikam)
 - [Leon](https://github.com/Leonels12)
 - [Daniel Stevens](https://github.com/daniel-stevens)
+- [Mario Gallardo](https://github.com/Nodesfornoses)
 - [Ech0xff](https://github.com/Ech0xff)
 - Louis XVI
 - Daniel Louie
