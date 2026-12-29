@@ -79,6 +79,7 @@ Hello Everyone
 - [Dhananjay pandya](https://github.com/dhuruvpandya-max)
 - [drrayeast](https://github.com/dr-ray-east)
 - [Jasraj Kothamasu] (https://github.com/jasrajkothamasu/first-contributions.git)
+- [0xCellSec](https://github.com/0xCellSec) — *Veni, vidi, vici.*
 - [Meenakshi] ((https://github.com/machavarapumeenakshi3-collab)
 - [STROKE-MODS] (https://github.com/STROKE-MODS)
 - [Aisha](https://github.com/adalviacd-pixel)
