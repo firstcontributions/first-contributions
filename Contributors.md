@@ -131,6 +131,7 @@ Hello Everyone
 -[Dev Pratap Singh] starting somewhere 
 -[Shaurya Pratap Singh] spiderman/batman
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
+-[Sumit Gupta](https://github.com/sumitgupta4854) - My first contribution..ehehehe
 -[Naing Lin Aung](https://github.com/naing-lin-aung317)
 Heyy buddies ... This is my first ever contribution ... Lets root for better yyayayaya 
 - [Dhairya](https://github.com) ….. my first contribution 
