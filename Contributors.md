@@ -2,6 +2,7 @@ Hello Everyone
 - [wz1746](https://github.com/wz1746)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
 - [Leo Liu](https://github.com/leol93233-afk)
+- [Tirtharaj Barma](https://github.com/TirtharajBarma)
 - [Mushaf Ali](https://github.com/mushafmirdev)
 - [Vahid Mehrgan](https://github.com/mehrv4-dev)
 - [Justin273532](https://github.com/Justin273532)
