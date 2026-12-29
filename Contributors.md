@@ -10641,6 +10641,7 @@ Ardhra
 Rohit pasale my first step into open source contribution
 
 - [Aroon Kumar Maheshwari](https://github.com)
+- Giovanni Vitulli B (https://github.com/GiovanniOnMicrosoft)
 - [Roshni](https://github.com/RSRoshni)
 - [sanikapatil01](https://github.com/sanikapatil01)
 - [Khushi Kumari](https://github.com/KhushiKumari1306)
