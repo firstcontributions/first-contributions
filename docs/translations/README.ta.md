@@ -50,7 +50,7 @@ git clone "நீங்கள் copy செய்த url"
 git clone https://github.com/<உங்கள்-பயனர்பெயர்>/first-contributions.git
 ```
 
-இங்கு `<உங்கள்-பயனர்பெயர்>` என்பது GitHub username என்பதாகும். இதன் மூலம் நீங்கள் first-contributions repository இன் பிரதி ஒன்றை உங்கள் GitHub கணக்கில் செயட்படுத்துகிறீர்கள்.
+இங்கு `<உங்கள்-பயனர்பெயர்>` என்பது GitHub username என்பதாகும். இதன் மூலம், உங்கள் GitHub கணக்கில் உள்ள repository-யின் நகலை உங்கள் கணினியில் உருவாக்குகிறீர்கள்.
 
 ## கிளையொன்றை  உருவாக்குதல்
 
