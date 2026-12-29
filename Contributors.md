@@ -10669,3 +10669,4 @@ Rohit pasale my first step into open source contribution
 - [Shristi Yadav](https://github.com/yadavshristi653-lab)
 - [Govinth Venkat](https://github.com/Govinth-quinn-goldberg) - Excited to make my first open-source contribution in my final yr of uni!
 - [Ash](https://github.com/ashyyhere)
+- [Shubham Maurya](https://github.com/shubham17290)
