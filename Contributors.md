@@ -5307,6 +5307,7 @@ andrewcodess
 - [Abhinav Chaudhari](https://github.com/abhinav-chaudhari)
 - [Delfrost](https://github.com/Delfrost)
 - [Lim Jun Hong](https://github.com/jhjh1214)
+- [jpccompo-dotcom](https://github.com/jpccompo-dotcom)
 - [Linda Marika](https://github.com/LindaMarika)
 - [Kumaran N](https://github.com/Kumaran-NK)
 - [Lissie](https://github.com/liszooning)
