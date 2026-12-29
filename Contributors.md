@@ -10656,3 +10656,4 @@ Rohit pasale my first step into open source contribution
 - [Khushi Kumari](https://github.com/KhushiKumari1306)
 - [ Vicky Kumar] (https://github.com/Vickykumar011)
 - [Aayush Pitrubhakta](https://github.com/aayush15-it)
+- [Aradhyo Biswas](https://github.com/aradhyo844012) - My first open-source contributions! 
