@@ -10596,6 +10596,7 @@ Ardhra
 - [Vadivel 2104](https://github.com/vadivel2104) - My First Open Source Contribution!
 - [Neeraja Akshaya](https://github.com/neerajaakshaya)- My first open-source contribution.
 - Sri Praharsha
+- [Jayant](https://github.com/jayantk9988) - this is my first step into open source , i am greatfull to univers 
 - [weddev-fvr](https://github.com/weddev-fvr) - My First Open source contribution before 2027
 - [Harshavardhan Donthoju](https://github.com/Harshavardhan-Donthoju)
 - [Saurav](https://github.com/sauravbuilds11)
