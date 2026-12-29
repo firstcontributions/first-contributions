@@ -9360,7 +9360,7 @@ Kunal Khallar - Learning to contribute :)
 - [Husein Ghadiali](https://github.com/HuseinGhadiali) - My first open-source contribution!
 - [Hema Sri Asritha](https://github.com/Hemas2004-ai) - My first open source contribution!
 - [Jeeva S](https://github.com/Jeeva3-SR) - My first open source contribution on 12-11-2026
-<<<<<<< HEAD
+
 -[Aatif Equbal](https://github.com/Aatifequbal) - My first open source contribution on 12-11-2026
 - [Tejesh-c-dev](https://github.com/Tejesh-c-dev) - My first open source contribution. Starting a new journey in tech
 - [Sahaj Mishra](https://github.com/sahajmishr) - I think its the tradition to do so 
@@ -9499,14 +9499,14 @@ Ajay
 - Monna paris
 - Morgan philipponneau
 - [hywznn](https://github.com/hywznn). : My First Open Source Contributions hahaha  
-<<<<<<< HEAD
-=======
+
+
 - [Erdem Y cel](https://github.com/erdem365)
 - [Chandler](https://github.com/2333chandler-rgb)
 - [Tsubaki](https://github.com/tsubaki-kagura)
 - Fabrice mboudou
 - [Harshwardhan] (https://github.com/harshwardhanshitole001-eng)
->>>>>>> upstream/main
+
 - [Arnav Maitrey](https://github.com/Arnav-ops329) - My first open-source contribution!
 -  [William Luu](https://github.com/WTL04) - first of hopefully many!
 - [Guillaume](https://github.com/guillaume-supinfo) - Ma pierre à l'édifice
@@ -10597,7 +10597,7 @@ Ardhra
 -[o-opsiee] - have a nice day ;)
 - [Umesh Mahajan](https://github.com/07Umesh) - this is my First open- source contibution...
 - [Michael Miller](https://github.com/Mike-Mill23) - First OSS contribution before year end /2026/!
-<<<<<<< HEAD
+
 - [Vadivel 2104](https://github.com/vadivel2104) - My First Open Source Contribution!
 - [Neeraja Akshaya](https://github.com/neerajaakshaya)- My first open-source contribution.
 - Sri Praharsha
