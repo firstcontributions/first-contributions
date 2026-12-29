@@ -10642,3 +10642,4 @@ Rohit pasale my first step into open source contribution
 - [Aroon Kumar Maheshwari](https://github.com)
 - [Roshni](https://github.com/RSRoshni)
 - [sanikapatil01](https://github.com/sanikapatil01)
+- [Khushi Kumari](https://github.com/KhushiKumari1306)
