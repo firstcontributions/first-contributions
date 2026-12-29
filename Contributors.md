@@ -313,6 +313,7 @@ Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [Ashutosh](https://github.com/ashu2662) - Hi, this is my first open-source contribution to open source.
 - JJ - Frist Contribution. Exited to do many more!
 - [Muhammad Saad](https://github.com/Saadi-pixel)
+- [Kul Bakshi](https://github.com/bakshikul) - Hey, I'm Kul Bakshi, this is my first contibution to open source
 - [Abhishek Kumar](https://github.com/abhi1756) - Hey, I'm Abhishek. This is my first contribution to open source!
 - - [Rashmitha Raviraj Nayak](https://github.com/Rashmitha-Raviraj-Nayak)
 - [Kreyanxh](https://github.com/Kreyanxh) - Hi, I am Kreyansh and this is my first contribution to open source.
