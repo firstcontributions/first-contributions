@@ -10667,3 +10667,4 @@ Rohit pasale my first step into open source contribution
 - [Aradhyo Biswas](https://github.com/aradhyo844012) - My first open-source contributions! 
 - [Shristi Yadav](https://github.com/yadavshristi653-lab)
 - [Govinth Venkat](https://github.com/Govinth-quinn-goldberg) - Excited to make my first open-source contribution in my final yr of uni!
+- [Ash](https://github.com/ashyyhere)
