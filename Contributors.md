@@ -3750,7 +3750,7 @@ Aalli
 - [José Miranda] (https://github.com/josemmiranda04) #first contribution
 - [Vyash](https://github.com/vyash-s)
 - [shanaditi73-jpg](https://github.com/shanaditi73-jpg)
-- [Bongnthe Romarick Ndzelen](https://github.com/Bongnteh-Romarick-ndzelen)
+- [Bongnteh Romarick Ndzelen](https://github.com/Bongnteh-Romarick-ndzelen)
 - [xianxianya](https://github.com/xianxianya0630)
 - - Long (https://github.com/longon01)
 - Atot Aryoto - [Atot4](https://github.com/Atot4)
