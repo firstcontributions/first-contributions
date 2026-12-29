@@ -10654,3 +10654,4 @@ Rohit pasale my first step into open source contribution
 - [sanikapatil01](https://github.com/sanikapatil01)
 - [Khushi Kumari](https://github.com/KhushiKumari1306)
 - [ Vicky Kumar] (https://github.com/Vickykumar011)
+- [Aayush Pitrubhakta](https://github.com/aayush15-it)
