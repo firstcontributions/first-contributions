@@ -12,6 +12,7 @@ Hello Everyone
 - [Rehan SHaikh]
 -luokaitao1
 - [dCoder08](Striving For Internship :( ___)
+- [Khushi Singh](https://github.com/khushi942) 
 - [rcwoshimao](https://github.com/rc_woshimao)
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
 - [Uday Jain](https://github.com/udayjain06)
