@@ -1429,6 +1429,7 @@ Arise
 -[cucumba44](https://github.com/cucumba44/first-contributions)
 -[THEMANnt](https://github.com/THEMANnt/first-contributions)-hello there
 -- [Your Name](https://github.com/Bucefaal) - quite  tricky
+- [Hqkos] (https://github.com/LastShealth) - Man I Love Fauna
 --[maruthi Sreeram](https://github.com/maruthi-sreeram-p)--intresting
 -[JersonGame73](https://github.com/JersonGame73)
 -[Nacho](https://github.com/NachoBoqGar)
