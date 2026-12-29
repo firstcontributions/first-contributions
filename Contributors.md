@@ -79,6 +79,7 @@ Hello Everyone
 - [Tyler Stull]
 -lkx31
 - [selimenver] (https://github.com/selimenver)
+- [rammyajit] (https://github.com/rammyajit07)
 - [Ardacan Yildiz] (https://github.com/Adraxem)
 - [Tushar Jain] (https://github.com/Tusharjain-19)
 - [Samukta] 
