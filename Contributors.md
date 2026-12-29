@@ -10629,7 +10629,7 @@ Ardhra
 - [Deepika Molugu](https://github.com/DeepikaMolugu) - My First Contribution
 - [Shriya Acharya](https://github.com/shriyaach05) - my first open source contribution !- [Tanvi](https://github.com)
 -[Palak](https://github.com/GrandDuchessPalak) - My first Contribution
-
+- [冼某](https://github.com/18277091027h-art)
 -[Srijeet Ghosh](https://github.com/srijeetghosh123)
 -[Aaryan Kumar](https://github.com/aaryankumar19) - My first step into the open-source community!
 - [Shraddha Shukla](https://github.com/Shraddha-builds)
