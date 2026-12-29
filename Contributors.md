@@ -42,6 +42,7 @@ Hello Everyone
 - [micbro0323](https://github.com/micbro0323)
 - [Mojdeh Nasseri](https://github.com/moj8486-a11y)
 - [B00DT](https://github.com/B00DT)
+- [Conor Byrne](https://github.com/conorbyrne-commits)
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Nishita](https://github.com/nishita211)
