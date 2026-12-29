@@ -116,6 +116,7 @@ Hello Everyone
 - [Majeeb Ullah](https://github.com/mujeebkhan77)
 -[Akshat](https://github.com/Akshat6111)
 - [Katakam Aashrith](https://github.com/Aashrith1072) - My first open source contribution!
+-[Anuchuri NIkhil Dutt](https://github.com/NIkhildutt7674)-my first contrinution!git statau
 -[Dev Pratap Singh] starting somewhere 
 -[Shaurya Pratap Singh] spiderman/batman
 -[Nikita Gupta](https://github.com/Nikitagupta2412)
