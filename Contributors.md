@@ -1090,6 +1090,7 @@ dehdlhl
 - [Salvatore Flores])(https://github.com/Sflores155) - This is for my assignment
 - [Shreya Viraktamath](https://github.com/shreyavx) - first contribution
 - [Shane] (https://github.com/Shane-cs-dev) - first contribution
+- [Naganjali](https://github.com/Naganjali-24)
 - | [Abhishek Singh](https://github.com/iabhishek765) That's pretty cool :)
 - [Saathvika Gottimukkula](https://github.com/Saathvika29) - My first Open Source Contribution <3 24/10
 - first contribuiton 78
