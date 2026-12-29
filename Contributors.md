@@ -10612,3 +10612,4 @@ Ardhra
 - [Shreya S](https://github.com/shreya7630)
 - [Maed HA](https://github.com/maed55)
 - [Mohit G](https://github.com/MohitGupta2021)- My first Contribution
+- [Juan Diaz](https://github.com/JuanDzSq)
