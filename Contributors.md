@@ -10646,7 +10646,7 @@ Ardhra
 - [Shraddha Shukla](https://github.com/Shraddha-builds)
 - [Shreya S](https://github.com/shreya7630)
 - [Maed HA](https://github.com/maed55)
--[kshama](https://github.com/KSHAMA0307/first-contributions)
+- [Kshama R Rao](https://github.com/KSHAMA0307) - My first open source contribution
 - [Mohit G](https://github.com/MohitGupta2021)- My first Contribution
 - [Juan Diaz](https://github.com/JuanDzSq)
 -[Rudraprakash Das] (https://github.com/RPCodes121)- Why didn't I start before? :(
