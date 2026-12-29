@@ -28,6 +28,7 @@ Hello Everyone
 - [Aditya Srivastava](https://github.com/aditya-srivastava010)
 - [Vanshikasas](https://github.com/vasnhikasas)
 - [Bharat Lashotra](https://github.com/bharatbushan03)
+- [BekzodLanding](https://github.com/BekzodLanding)
 [Milko aboma]  (https://github.com/Mil-ko)     
 -[Ankush Sardiwal](https://github.com/ankushsardiwal-creator)
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
