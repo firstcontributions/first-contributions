@@ -10668,7 +10668,7 @@ Ardhra
 - [Juan Diaz](https://github.com/JuanDzSq)
 -[Rudraprakash Das] (https://github.com/RPCodes121)- Why didn't I start before? :(
 Rohit pasale my first step into open source contribution
-
+- [Kishore](https://github.com/Kishore020113)
 - [Aroon Kumar Maheshwari](https://github.com)
 - Giovanni Vitulli B (https://github.com/GiovanniOnMicrosoft)
 - [Roshni](https://github.com/RSRoshni)
