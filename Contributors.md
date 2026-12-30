@@ -10651,6 +10651,7 @@ Learning to open source
 - [CandiceLuo](https://github.com/CandiceLuo123) - This is my first open-source contribution!
 Ardhra
 - [Aditya Patil](https://github.com/anp1729-oss)
+-[Preeti Mahala](https://github.com/Preeti-Mahala) -Its time to start new journey.
 - [Omkar Desai](https://github.com/omkardesai98) - Before year end /2026/ this is My first open-source contribution!!
 -[Tammina JyothsnaSai](https://github.com/Tammina-Jyothsnasai) - Before year end /2026/ this is My first open-source contribution!!
 -[o-opsiee] - have a nice day ;)
