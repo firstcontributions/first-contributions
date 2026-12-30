@@ -3,6 +3,7 @@ Hello Everyone
 - [wz1746](https://github.com/wz1746)
 - [heuristiCSdev](https://github.com/heuristiCSdev)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
+- [Ramamoorthy S](https://github.com/ramamoorthy07)
 - [Leo Liu](https://github.com/leol93233-afk)
 - [Tirtharaj Barma](https://github.com/TirtharajBarma)
 - [Mushaf Ali](https://github.com/mushafmirdev)
@@ -26,6 +27,7 @@ Hello Everyone
 - [Uday Jain](https://github.com/udayjain06)
 - [raunak2007](https://github.com/raunak2007)
 - [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max)
+- [Tanaka Hiroto](https://github.com/tanahiro-20)
 - [Mohan Rukshika](https://github.com/MohanRukshika)
 - [Mohamad Z](https://github.com/2mzya)
 - [Ujjwal Mishra](https://github.com/ujjwalmishracse)
@@ -377,6 +379,7 @@ Great!!
 - [Padam Bhandari](https://github.com/Padam Bhandari)
 - [Arige Nikhil](https://github.com/nikari-hilge) Yo! :D
 - [Samar-2303](https://github.com/Samar-2303)
+- [yozoraSakurasou](https://github.com/yozoraSakurasou)
 - [asradadashi810-bit](https://github.com/asradadashi810-bit)
 - [Ved_aryan](https://github.com/vedaryan-28fx/StudentApp.git)
 - [basant_khadka](https://github.com/basantkhadka103-ship-it/first-contributions)
@@ -10692,3 +10695,7 @@ Rohit pasale my first step into open source contribution
 - [Param Patel](https://github.com/2007param)
 - [Ridam Bhargav](https://github.com/bhargavridam-alt)
 - [Akanksha Singh](https://github.com/Akanksha0802-ss)
+- [AdrewCHans](https://github.com/AdrewCHans)
+- [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
+C
+- [Anmol Raj](https://github.com/anmolbuilds)
