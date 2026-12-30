@@ -1,5 +1,6 @@
 Hello Everyone
 - [wz1746](https://github.com/wz1746)
+- [heuristiCSdev](https://github.com/heuristiCSdev)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
 - [Leo Liu](https://github.com/leol93233-afk)
 - [Tirtharaj Barma](https://github.com/TirtharajBarma)
