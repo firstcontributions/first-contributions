@@ -32,6 +32,9 @@ Date:   Mon Jun 3 23:06:05 2024 -0600
     `git log --all <filename>`
 - Limit number of commits in log: <i>(In this case, `5`)</i><br> 
     `git log -n 5`
-
+- Display each commit on a single line with a shortened commit hash and commit subject: <br>
+    `git log --oneline`
+- Display the last five commits in a compact format: <br>
+    `git log --oneline -5`
 ## Refer
 - [Official documentation](https://git-scm.com/docs/git-log)
