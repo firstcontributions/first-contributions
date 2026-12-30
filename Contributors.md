@@ -10721,6 +10721,8 @@ Rohit pasale my first step into open source contribution
 - [AdrewCHans](https://github.com/AdrewCHans)
 - [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
 C
+
+- [Nira](https://github.com/NIRA05)
 - [Anmol Raj](https://github.com/anmolbuilds)
 - [Vivek Kumar](https://github.com/Vivekkumarakko)
 - [Apoorva Choudhary](https://github.com/apoorvachy) -Hi! this is my first open-souce contribution.
