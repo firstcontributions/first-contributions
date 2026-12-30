@@ -26,6 +26,7 @@ Hello Everyone
 - [Uday Jain](https://github.com/udayjain06)
 - [raunak2007](https://github.com/raunak2007)
 - [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max)
+- [Tanaka Hiroto](https://github.com/tanahiro-20)
 - [Mohan Rukshika](https://github.com/MohanRukshika)
 - [Mohamad Z](https://github.com/2mzya)
 - [Ujjwal Mishra](https://github.com/ujjwalmishracse)
