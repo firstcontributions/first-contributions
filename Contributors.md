@@ -6966,6 +6966,7 @@ Twan Star
 - [Jahnavi Polasa](https://github.com/jahnavipolasa)
 - [Rijul Mehta](https://github.com/Rijulmehta531) My first contribution to OSS, so cool!
 - [yan](https://github.com/yqq1378813)
+- [Satish Kumar](https://github.com/satishkumar0410) - Iam Bored and found this
 - [Rammi17105](https://github.com/Rammi17501)
 - [mgmtapppirat-beep](https://github.com/mgmtapppirat-beep)
 - [Ellie Tran](https://github.com/etran13)
@@ -10705,4 +10706,4 @@ Rohit pasale my first step into open source contribution
 - [AdrewCHans](https://github.com/AdrewCHans)
 - [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
 C
-- [Anmol Raj](https://github.com/anmolbuilds)
+- [Anmol Raj](https://github.com/anmolbuilds) 
