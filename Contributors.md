@@ -10698,6 +10698,7 @@ Rohit pasale my first step into open source contribution
 - [Ash](https://github.com/ashyyhere)
 - [Shubham Maurya](https://github.com/shubham17290)
 - [Jeffrey](https://github.com/CloudNativeForge)
+- [Peter](https://github.com/peteraina772-stack)
 - [Param Patel](https://github.com/2007param)
 - [Ridam Bhargav](https://github.com/bhargavridam-alt)
 - [Akanksha Singh](https://github.com/Akanksha0802-ss)
