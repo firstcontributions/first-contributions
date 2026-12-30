@@ -10673,4 +10673,4 @@ Rohit pasale my first step into open source contribution
 - [Ash](https://github.com/ashyyhere)
 - [Shubham Maurya](https://github.com/shubham17290)
 - [Jeffrey](https://github.com/CloudNativeForge)
-- [Obaloluwa Olajide] (https://github.com/obaolajide)
+- [Obaloluwa Olajide](https://github.com/obaolajide)
