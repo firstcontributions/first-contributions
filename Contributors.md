@@ -19,6 +19,7 @@ Hello Everyone
 - [Rehan SHaikh]
 -luokaitao1
 - [JohnWesly] (https://github.com/JohnWeslyKurasa)
+- https://github.com/analeticiasampaio
 - [dCoder08](Striving For Internship :( ___)
 - [Saibharath](https://github.com/Saibharathofficial)
 - [Khushi Singh](https://github.com/khushi942) 
