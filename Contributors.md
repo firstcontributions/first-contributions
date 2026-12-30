@@ -17,6 +17,7 @@ Hello Everyone
   [VEnkatesh](https://github.com/venky78-ss)
 - [Rehan SHaikh]
 -luokaitao1
+- [JohnWesly] (https://github.com/JohnWeslyKurasa)
 - [dCoder08](Striving For Internship :( ___)
 - [Saibharath](https://github.com/Saibharathofficial)
 - [Khushi Singh](https://github.com/khushi942) 
@@ -8885,6 +8886,7 @@ Hello xyz
 - [Yumxl](https://github.com/yumxl)
 - [mani kanat](https://github.com/kmanikanta-mk)
 - [manasvi] (https://github.com/manasviii007) 
+- [Khushi] (https://github.com/KhushiGupta1801)
 - [mukul khanna] (https://github.com/crusader-knight)
 - KKA 😗
 - [Yumxl](https://github.com/yumxl)
@@ -10689,4 +10691,10 @@ Rohit pasale my first step into open source contribution
 - [Jeffrey](https://github.com/CloudNativeForge)
 - [Param Patel](https://github.com/2007param)
 - [Ridam Bhargav](https://github.com/bhargavridam-alt)
+<<<<<<< HEAD
 - [Akhmad Ardiansyah Amnur](https://github.com/akhmad-ardi)
+=======
+- [AdrewCHans](https://github.com/AdrewCHans)
+- [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
+C
+>>>>>>> upstream/main
