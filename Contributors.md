@@ -1,6 +1,5 @@
 Hello Everyone
 
-- [Kirti Goyal](https://github.com/kirti930)
 - [Jason Lu](https://github.com/jason-luuuuu)
 - [wz1746](https://github.com/wz1746)
 - [heuristiCSdev](https://github.com/heuristiCSdev)
@@ -10164,3 +10163,4 @@ Learning
 - [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
   C
 - [Anmol Raj](https://github.com/anmolbuilds)
+- [Kirti Goyal](https://github.com/kirti930)
