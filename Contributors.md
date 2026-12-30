@@ -217,6 +217,7 @@ source ...
 - [SohamAnnadate] (https://github.com/SohamAnnadate) Hello ..!
 - [f1nn2010](https://github.com/f1nn2010) - Hi, this is my first open source contribution!
 - [Priyanka Singh](https://github.com/priyanka09-stack) - First Open Source Contribution.]
+- [Gurjeet Singh] (https://github.com/Gurjeet-1002) - First Contribution....
 - [Divam Malik](https://github.com/DivamMalik) - Hello Coders!.
 - [Parth Gaba](https://github.com/M0dularGG) - Hello everyone! Excited to start contributing to open source.
 - [Abijeet Tomar](https://github.com/abijeetomar) - Starting my Open-Source journey
