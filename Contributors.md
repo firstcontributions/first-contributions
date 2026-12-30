@@ -7,6 +7,7 @@ Hello Everyone
 - [Ramamoorthy S](https://github.com/ramamoorthy07)
 - [Leo Liu](https://github.com/leol93233-afk)
 - [Tirtharaj Barma](https://github.com/TirtharajBarma)
+- - [sanjyotsingh](https://wsanjyot.github.io/)
 - [Mushaf Ali](https://github.com/mushafmirdev)
 - [Vahid Mehrgan](https://github.com/mehrv4-dev)
 - [Justin273532](https://github.com/Justin273532)
