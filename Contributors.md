@@ -4997,6 +4997,7 @@ andrewcodess
 - [Sean Cajigal](https://github.com/versean)
 - [Lokesh M](https://github.com/lokeshpuma) - ನನ್ನ ಮೊದಲ ಕೊಡುಗೆ
 - [Fadel Bantan](https://github.com/fadelbantan)
+- [Obaloluwa Olajide](https://github.com/obaolajide)
 - [Asif Shah](https://github.com/asifshah-Dev)
 - [Asif Shah](https://github.com/asifshah-Dev)
 - [Fahmiajik](https://github.com/fahmiajik12)
