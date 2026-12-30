@@ -27,11 +27,8 @@ Hello Everyone
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
 - [Uday Jain](https://github.com/udayjain06)
 - [raunak2007](https://github.com/raunak2007)
-- [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max)
-- [Tanaka Hiroto](https://github.com/tanahiro-20)
-- [Mohan Rukshika](https://github.com/MohanRukshika)
-- [Mohamad Z](https://github.com/2mzya)
-- [Ujjwal Mishra](https://github.com/ujjwalmishracse)
+- [tejasagar] {https://github.com/saitejasaagar}
+- [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max) 
 - [MalikBonneterre](https://github.com/MalikBonneterre)
 - [Sattvik Bhogade](https://github.com/sattvikbhogade)
 - [Utkarsh Keshari](https://github.com/utkarsh1906-keshari)
