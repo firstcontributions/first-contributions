@@ -10696,6 +10696,7 @@ Rohit pasale my first step into open source contribution
 - [Jeffrey](https://github.com/CloudNativeForge)
 - [Param Patel](https://github.com/2007param)
 - [Ridam Bhargav](https://github.com/bhargavridam-alt)
+- [Akanksha Singh](https://github.com/Akanksha0802-ss)
 - [AdrewCHans](https://github.com/AdrewCHans)
 - [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
 C
