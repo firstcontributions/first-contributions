@@ -10641,6 +10641,7 @@ Learning to open source
 - - [Sandeepta Mandal](https://github.com/sandeepta107)
 - [Maher Azam](https://github.com/azamlyh) - Hi, everyone this is my first contribution
 - [Bouzid Ilane](https://github.com/Bouzidilane) - Hi, everyone this is my first contribution
+-kanak
 -Luis
 [yashna](https://github.com/Yashna296)-my first open source 
 [Ayush](https://github.com/AyushC404)- :D
