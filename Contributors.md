@@ -99,6 +99,7 @@ Hello Everyone
 - [vanshika sharma](https://github.com/vanshikahh24)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Akshaya] (https://github.com/Akshaya313)
+- [Ryan Beck] (https://github.com/beckrma)
 - [Tyler Stull]
 -lkx31
 - [selimenver] (https://github.com/selimenver)
