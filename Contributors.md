@@ -10695,3 +10695,4 @@ Rohit pasale my first step into open source contribution
 - [AdrewCHans](https://github.com/AdrewCHans)
 - [Aditya-Singh](https://github.com/Aditya-singh626)- My first open-source contribution.
 C
+- [Anmol Raj](https://github.com/anmolbuilds)
