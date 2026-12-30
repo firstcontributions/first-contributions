@@ -137,6 +137,7 @@ Hello Everyone
 - [Kritika Walia](https://github.com/kritikawalia10)
 - [Maaz Khan (MAK)](https://github.com/itsmaazdev) My first contribution to open source!
 - [Kamal](https://github.com/kamal-S07) - My first contribution to open source :)
+- [Poorvi](https://github.com/poorviigargg-cmd)
 - [vastukala] - seize the day.
 - [Ankit](https://github.com/Ankxttt)
 - [Waseem Ashraf](https://github.com/Waseem989)
