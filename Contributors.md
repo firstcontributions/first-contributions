@@ -9997,6 +9997,7 @@ Study Things to Acquire Knowledge.
 - [Mallipeddi Bhavagna Sai](https://github.com/MBS-V) - Yaay, My first open source contribution 12/5/26
 - [Sai Shreenithi](https://github.com/saishreenithikamal-sketch)
 - [Felipe Soares Cavalcante](https://github.com/FelipeSC17)
+- [reyquza(Zimu Li)](https://github.com/reyquza)
 - [Sai](https://github.com/saikulkarni2501)
 - [Mridul Dhiman](https://github.com/mriduldhiman34) - There goes my first open-source contribution!
 - [charlybenassi5] (https://github.com/charlybenassi5-ai) - Making my first contribution
