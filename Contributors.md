@@ -16,7 +16,7 @@ Hello Everyone
 - [Vahid Mehrgan](https://github.com/mehrv4-dev)
 - [Justin273532](https://github.com/Justin273532)
 - [Utkarsh keshari](https://github.com/utkarsh1906-keshari)
-- <a href="https://github.com/MohamedElgobari"><img align="top" alt="Mohamed Elgobari" src="https://img.shields.io/badge/Mohamed_Elgobari-6f42c1?style=flat&logo=github&logoColor=white"></a>
+- <a href="https://github.com/MohamedElgobari"><img align="top" height="24" alt="Mohamed Elgobari" src="https://img.shields.io/badge/Mohamed_Elgobari-6f42c1?style=flat&logo=github&logoColor=white"></a>
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 [Sudhanshu](https://github.com/developer0771)
 -fuyouxin1
