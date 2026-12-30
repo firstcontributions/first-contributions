@@ -17,6 +17,7 @@ Hello Everyone
   [VEnkatesh](https://github.com/venky78-ss)
 - [Rehan SHaikh]
 -luokaitao1
+- [JohnWesly] (https://github.com/JohnWeslyKurasa)
 - [dCoder08](Striving For Internship :( ___)
 - [Saibharath](https://github.com/Saibharathofficial)
 - [Khushi Singh](https://github.com/khushi942) 
