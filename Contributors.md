@@ -5372,6 +5372,7 @@ andrewcodess
 - [Jonghoon Lee](https://github.com/hoony3207-web)
 - [LatentSpace-rgb](https://github.com/LatentSpace-rgb)
 - [Laura N](https://github.com/lnezsierra/)
+- [huangbinchen](https://github.com/huangbinchen)
 - [Usman Malik] (https://github.com/usmanmalik10/)
 - [Leandro R](http://github.com/leandrortavano)
 - [Ansh Prajapati](https://github.com/cseds0145)
