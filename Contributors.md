@@ -52,6 +52,7 @@ Hello Everyone
 - [Coragyps](https://github.com/coragyps)
 -stave1
 - [Sri Sathwika](https://github.com/Sri-Sathwika)
+- [Rajesh Shewale](https://github.com/rajnovix)
 - [NANDAVELAN SPS](https://github.com/NANDAVELAN)
 - [yogananda151](https://github.com/yogananda151)
 - [Kandru Satyendra](https://github.com/satya1211-gif)
