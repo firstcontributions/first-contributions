@@ -7,6 +7,7 @@ Hello Everyone
 - [Jason Lu](https://github.com/jason-luuuuu)
 - [wz1746](https://github.com/wz1746)
 - [Atharv Upadhyay](https://github.com/atharvio)
+- [Yashika Arora](https://github.com/26code706)
 - [heuristiCSdev](https://github.com/heuristiCSdev)
 [Keshav Raj] (https://github.com/keshavlks42-bit/first-contributions.git)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
