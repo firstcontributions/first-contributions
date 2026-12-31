@@ -1,3 +1,4 @@
+
 Hello Everyone
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
 - [Jason Lu](https://github.com/jason-luuuuu)
@@ -10757,7 +10758,8 @@ C
 - [prey-246](https://github.com/prey-246) Opensource contribution trial
 - [Saahil Sayed](https://github.com/Saahil306) - My first open-source contribution! 
 - [kayleachampion] verifying some instructions before teaching with them
-
+- [Rohit Kumar Yadav](https://github.com/rohitkumaryadav1) -My First contributions!!
 - [RawInference-cmd](https://github.com/RawInference-cmd) - My first open-source contribution!
 - [jacklive20](https://github.com/jacklive20) - My first open-source contribution!
 - [liyang (ddshxds-crypto)](https://github.com/ddshxds-crypto)
+
