@@ -76,6 +76,7 @@ Hello Everyone
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Nishita](https://github.com/nishita211)
 - [Asmita Banerjee](https://github.com/Asmita-Banerjee)
+- [Koushik Paramanik](https://github.com/iamkskdev)
 - [Ujjwal Chauhan ](https://github.com/Ujjwal-Chauhan)
 - [Shaik Noohi] (https://github.com/SHAIKNOOHI)
 - [Aditya Srivastava](https://github.com/aditya-srivastava010)
