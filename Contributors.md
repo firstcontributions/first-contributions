@@ -38,6 +38,7 @@ Hello Everyone
 - [rcwoshimao](https://github.com/rc_woshimao)
 - [mitchellplummer33-cell](https://github.com/mitchellplummer33-cell)
 - [Uday Jain](https://github.com/udayjain06)
+- [Insha Misbah](https://github.com/insha-codes)
 - [raunak2007](https://github.com/raunak2007)
 - [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max)
 - [Tanaka Hiroto](https://github.com/tanahiro-20)
