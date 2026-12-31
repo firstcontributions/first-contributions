@@ -10786,3 +10786,4 @@ C
 - [Bhumika Goyal](https://github.com/bhumi12319) - My first open-source contribution!
 - [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
 - [Shrinivas Dharmatti](https://github.com/Shrinivaas-Dharmati) - Contributing to open source for the first time.
+- [Hasan Ali](https://github.com/HasanAli-07)
