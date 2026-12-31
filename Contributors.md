@@ -48,6 +48,7 @@ Hello Everyone
 - [Coragyps](https://github.com/coragyps)
 -stave1
 - [Sri Sathwika](https://github.com/Sri-Sathwika)
+- [NANDAVELAN SPS](https://github.com/NANDAVELAN)
 - [yogananda151](https://github.com/yogananda151)
 - [Kandru Satyendra](https://github.com/satya1211-gif)
 - [Bhoma Ram](https://github.com/bhomarambeniwal75-sys)
@@ -56,6 +57,7 @@ Hello Everyone
 - [SrinivasTeleti](https://github.com/Srinu0725)
 - [micbro0323](https://github.com/micbro0323)
 - [Mojdeh Nasseri](https://github.com/moj8486-a11y)
+- [Devaprabha Anup](https://github.com/TECHLICHE)
 - [B00DT](https://github.com/B00DT)
 - [Conor Byrne](https://github.com/conorbyrne-commits)
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
@@ -76,6 +78,7 @@ Hello Everyone
 - [panzhanle] (https://github.com/panzhanle)
 - [Darshan Girase](https://github.com/Darshan-1812)
 -[Neelabh Shukla]
+- [Dhuliya](https://github.com/dhuliya)
 - [Sanyam Tyagi](https://github.com/sanyamtyagi229)
 - [Janhavi Maurya](https://github.com/janhavi-2011)
 - [Harsh Dubey](https://github.com/harshhdubeyy)
@@ -1524,6 +1527,7 @@ This is my first open source contribution.
 -[Aditya Kumbhar] (https://github.com/IMMORTAL-ADI)
 - [Aditya Kashyap](https://github.com/adityak-2727)
 -[Amaravathi Abuthiren] (https://github.com/SimplySignificant )
+- [Zimmaru](https://github.com/Zunairakhan10) Hey This is my first open-source contribution using code social.
 -[Parimala_B](https://github.com/Parimala2705)
 -[yvs-krishna](https://github.com/yvs-prasanna)
 -[Dhurgham Alsaadi](https://github.com/dhurghamCreation).
@@ -5368,6 +5372,7 @@ andrewcodess
 - [Jonghoon Lee](https://github.com/hoony3207-web)
 - [LatentSpace-rgb](https://github.com/LatentSpace-rgb)
 - [Laura N](https://github.com/lnezsierra/)
+- [huangbinchen](https://github.com/huangbinchen)
 - [Usman Malik] (https://github.com/usmanmalik10/)
 - [Leandro R](http://github.com/leandrortavano)
 - [Ansh Prajapati](https://github.com/cseds0145)
@@ -10740,4 +10745,8 @@ C
 - [Dheepan Karthik](https://github.com/dheepankarthik) Hi. Learning forking in Git, and making my first contribution...
 - [chkyul95](https://github.com/chkyul95)
 - [prey-246](https://github.com/prey-246) Opensource contribution trial
+<<<<<<< HEAD
 - [Saahil Sayed](https://github.com/Saahil306) - My first open-source contribution! 
+=======
+- [kayleachampion] verifying some instructions before teaching with them
+>>>>>>> upstream/main
