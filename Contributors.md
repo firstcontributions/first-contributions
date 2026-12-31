@@ -10781,4 +10781,4 @@ C
 - [Asowad](https://github.com/asowadnoor-cpu)
 - [Bhumika Goyal](https://github.com/bhumi12319) - My first open-source contribution!
 - [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
-- [Hasan Ali] (https://github.com/HasanAli-07/)
+- [Hasan Ali](https://github.com/HasanAli-07/)
