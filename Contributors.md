@@ -17,6 +17,7 @@ Hello Everyone
 - [Ramamoorthy S](https://github.com/ramamoorthy07)
 - [Neha](https://github.com/curiousNEHA)
 - [Leo Liu](https://github.com/leol93233-afk)
+- [Sanika Parkhe](https://github.com/SanikaParkhe)
 - ThePaintedStork (https://github.com/Paintedstork28)
 - [Dhruv Mehta](https://github.com/dhruvmehta123)
 - [Tirtharaj Barma](https://github.com/TirtharajBarma)
