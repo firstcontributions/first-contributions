@@ -25,10 +25,10 @@ Agora clone este repositório para a sua máquina. Clique no botão "_Code_" e, 
 Abra um terminal e execute o seguinte comando do git:
 
 ```bash
-git clone "url que copiou"
+git clone "url_que_copiou"
 ```
 
-onde "url que copiou" (sem as aspas) é a URL deste repositório (seu fork deste projeto). Consulte as etapas anteriores para obter a URL.
+onde "url_que_copiou" (sem as aspas) é a URL deste repositório (seu fork deste projeto). Consulte as etapas anteriores para obter a URL.
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/copy-to-clipboard.png" alt="copiar URL" />
 
