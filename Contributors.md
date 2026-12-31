@@ -20,6 +20,7 @@ Hello Everyone
 - [Piyush Yadav](https://github.com/PiyushYadv)
 - [Ramamoorthy S](https://github.com/ramamoorthy07)
 - [Neha](https://github.com/curiousNEHA)
+- [Qirong Wu](https://github.com/WhoThisPerson)
 - [Leo Liu](https://github.com/leol93233-afk)
 - ThePaintedStork (https://github.com/Paintedstork28)
 - [Dhruv Mehta](https://github.com/dhruvmehta123)
