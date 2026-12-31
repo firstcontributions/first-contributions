@@ -297,6 +297,7 @@ source ...
 - [Elgoumri Yassine] (https://github.com/ELGOUMRIYASSINE) - Hello, open source world
 - [Shorya Taneja] (https://github.com/shoryataneja) - Hey !!!!
 - [Akshit Gupta](https://github.com/akshitgupta0901) - Hello Akshit here!
+- [Adi Rawat](https://github.com/adirawat-cmd/)
 - [Prince Singh Chauhan](https://github.com/ROBO-LAB1O) - Hello:)
 - [Pallavi Nawander](https://github.com/PallaviNawander) - I guess this is my welcome into the world of open source
 - [Aman](https://github.com/theamankumarsingh) - Hey there :wave:
