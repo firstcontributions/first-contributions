@@ -1,6 +1,9 @@
 
 Hello Everyone
-- [Litheswar M](https://github.com/Litheswar)
+
+
+- [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy/first-contributions-fork-by-me)
+- [Litheswar M](https://github.com/Litheswar)- [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
 - [Kresha Jain](https://github.com/KreshaJain)
