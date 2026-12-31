@@ -5382,6 +5382,7 @@ andrewcodess
 - [Lucas Trombini](https://github.com/Lucastrombini567)
 - [Connor Sea](https://github.com/connortist) My first open-source contribution, made with Claude Code!
 - [Ravikant Pandit](https://github.com/codewithravikant) - Full-stack developer in Helsinki; first open source contribution via first-contributions
+- [Dev Singh](https://github.com/ds3898949-boop)
 - [Gabriel Villanueva](https://github.com/gabeamv)
 - [LaskaaaD](https://github.com/LaskaaaD)
 - [Jonghoon Lee](https://github.com/hoony3207-web)
