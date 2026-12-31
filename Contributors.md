@@ -1524,6 +1524,7 @@ This is my first open source contribution.
 -[Aditya Kumbhar] (https://github.com/IMMORTAL-ADI)
 - [Aditya Kashyap](https://github.com/adityak-2727)
 -[Amaravathi Abuthiren] (https://github.com/SimplySignificant )
+- [Zimmaru](https://github.com/Zunairakhan10) Hey This is my first open-source contribution using code social.
 -[Parimala_B](https://github.com/Parimala2705)
 -[yvs-krishna](https://github.com/yvs-prasanna)
 -[Dhurgham Alsaadi](https://github.com/dhurghamCreation).
