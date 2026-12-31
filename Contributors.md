@@ -6521,6 +6521,7 @@ andrewcodess
 - [Pedro Alex](https://github.com/PedroAlexSMC)
 - [Rishabh Mathur]
 - [krishnaswamykv](https://github.com/krishnaswamykv)
+- [Arush Nayar](https://github.com/arushnayar)
 - [DeathToNatsuki](https://github.com/deathtonatsuki)
 - [SurajKumar] (https://github.com/Suraj0x7)
 - Trương Lê Đình Bảo
