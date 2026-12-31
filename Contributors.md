@@ -1311,6 +1311,7 @@ piyush[Tanvi](https://github.com/tanvisingh20073004-star)
 -[pradeep](https://github.com/vyavaharapupradeepsai-bot)my first project
 -[kalyan](https://github.com/kalyan08-hub)"this is my first project"
 - [jingyin623](https://github.com/jingyin623)
+- [CSSuren](https://github.com/CSSuren/first-contributions)
 - [Nimi-Nox](https://github.com/Nimi-Nox/first-contributions)
 - [Suyash Pimpalshende](https://github.com/foxyll1919)"First Contrubution"
 -[Kiran](https://github.com/kalepuravikiran-ai/S-K-D.git)
