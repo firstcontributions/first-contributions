@@ -5451,7 +5451,7 @@ andrewcodess
 - [Daniel](https://github.com/daniel-2145)
 - [Luiz Eduardo Oliveira Mendes](https://github.com/DuduBz7)
 - [Jason Smevog](https://github.com/JCline11)
-- - [黄开心](https://github.com/huangkaixin521)
+- [黄开心](https://github.com/huangkaixin521)
 - J333ack
 - [Luka](https://github.com/LukachuPro88)
 - [Luohino](https://github.com/Luohino)
