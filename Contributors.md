@@ -235,6 +235,7 @@ source ...
 - [akash tushir](https://github.com/akashtushir1) - Hello Coders!.
 - [Kyle Snegrove] (https://github.com/krsnelgrove-del) - Hi 
 - [Suhas](https://github.com/ThePeruCoder) - My first contribution to open source 
+- [Shreya](https://github.com/Shreya01-source) - My first Contribution
 - [Devang Gupta](https://github.com/DEVANG1257)
 - [Mahesh Royal](https://github.com/maheshroyall) hey this is my first contribution
 - [Deepak Kumar](https://github.com/deepak5671) - Hello! Java/Spring Boot developer from IIITDM Jabalpur, starting my open-source journey.
