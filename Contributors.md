@@ -9811,6 +9811,7 @@ Lakshay Kumar
 - [Victor Bouleau](adopte-ton-canard.org)
 -laurenne
   [2HB25CS077](https://github.com/rakshitapawar2007)
+  - [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
   [2HB25CS118] (https://github.com/srushtiaski16)
 - [2HB25CS093](https://github.com/2HB25CS093)
 -[124](https://github.com/124) 
@@ -10776,3 +10777,4 @@ C
 - [liyang (ddshxds-crypto)](https://github.com/ddshxds-crypto)
 - [Asowad](https://github.com/asowadnoor-cpu)
 - [Bhumika Goyal](https://github.com/bhumi12319) - My first open-source contribution!
+- [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
