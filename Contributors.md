@@ -60,6 +60,7 @@ Hello Everyone
 - [Devaprabha Anup](https://github.com/TECHLICHE)
 - [B00DT](https://github.com/B00DT)
 - [Conor Byrne](https://github.com/conorbyrne-commits)
+- [Laiba Azeem](https://github.com/laibaazeem3250-ship-it)
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Nishita](https://github.com/nishita211)
