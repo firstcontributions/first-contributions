@@ -6,6 +6,7 @@ Hello Everyone
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
 - [Kresha Jain](https://github.com/KreshaJain)
 - [Jason Lu](https://github.com/jason-luuuuu)
+- [Reviva-group](https://github.com/Reviva-group)
 - [wz1746](https://github.com/wz1746)
 - [Atharv Upadhyay](https://github.com/atharvio)
 - [Yashika Arora](https://github.com/26code706)
