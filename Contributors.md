@@ -10789,3 +10789,4 @@ C
 - [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
 - [Shrinivas Dharmatti](https://github.com/Shrinivaas-Dharmati) - Contributing to open source for the first time.
 - [Hasan Ali](https://github.com/HasanAli-07)
+- [Harsh Raj](https://github.com/Harsh496-rajput)
