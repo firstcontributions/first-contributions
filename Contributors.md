@@ -1,5 +1,6 @@
 
 Hello Everyone
+- [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
