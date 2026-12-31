@@ -98,6 +98,7 @@ Hello Everyone
 - [Vanshika Verma](https://github.com/Vanshika1215)
 - [Gautam Bhushan](https://github.com/gautam-1612) - Starting.
 - [Atul Singh](https://github.com/BladeJustice) let me cook
+- [Afeef Sadman](https://github.com/afeef-sadman) - No, I'm not sad
 - [A.Benedict Fernando](https://github.com/Benedict-a11079)
 - [Adhyan Shrivastava](https://github.com/adhyanshrivastava1-dot)
 - [Paulo Kanagusto](https://github.com/Paulo-Kanagusto)
