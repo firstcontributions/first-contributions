@@ -1,5 +1,6 @@
 
 Hello Everyone
+- [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
@@ -7,6 +8,7 @@ Hello Everyone
 - [Jason Lu](https://github.com/jason-luuuuu)
 - [wz1746](https://github.com/wz1746)
 - [Atharv Upadhyay](https://github.com/atharvio)
+- [Yashika Arora](https://github.com/26code706)
 - [heuristiCSdev](https://github.com/heuristiCSdev)
 [Keshav Raj] (https://github.com/keshavlks42-bit/first-contributions.git)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
@@ -52,6 +54,7 @@ Hello Everyone
 - [Mohan Rukshika](https://github.com/MohanRukshika)
 - [Mohamad Z](https://github.com/2mzya)
 - [Ujjwal Mishra](https://github.com/ujjwalmishracse)
+- Tejaswiniii(https://github.com/Tejaswini-tech1)
 - [MalikBonneterre](https://github.com/MalikBonneterre)
 - [Sattvik Bhogade](https://github.com/sattvikbhogade)
 - [Utkarsh Keshari](https://github.com/utkarsh1906-keshari)
@@ -76,6 +79,7 @@ Hello Everyone
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Nishita](https://github.com/nishita211)
 - [Asmita Banerjee](https://github.com/Asmita-Banerjee)
+- [Koushik Paramanik](https://github.com/iamkskdev)
 - [Ujjwal Chauhan ](https://github.com/Ujjwal-Chauhan)
 - [Shaik Noohi] (https://github.com/SHAIKNOOHI)
 - [Aditya Srivastava](https://github.com/aditya-srivastava010)
@@ -9808,6 +9812,7 @@ Lakshay Kumar
 - [Victor Bouleau](adopte-ton-canard.org)
 -laurenne
   [2HB25CS077](https://github.com/rakshitapawar2007)
+  - [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
   [2HB25CS118] (https://github.com/srushtiaski16)
 - [2HB25CS093](https://github.com/2HB25CS093)
 -[124](https://github.com/124) 
@@ -10658,6 +10663,7 @@ Learning to open source
 - ⁠[Mario Medhat](https://github.com/MarioMedhat10) - Hi everyone !!! This is my first open-source contribution, so hope you all be well, and wish me luck for my future journey.
 - [Nicolas Ferreira] (https://github.com/NicolasBayeux) - Hey! good luck to everybody here '>' and nice Christmas!!! 1:38 AM, 12/14/26
 - [Murasame-Chyan] (https://github.com/Murasame-Chyan) - Hey everyone! Hope it’s not too late for me to make my first contribution to someone else’s repo at age 20.
+- [Prerana] (https://github.com/Prerana-001)
 -[GoofyParrot] Hi!!!!
 - [Cristina Bartha](https://github.com/CristinaBartha) - My first open-source contribution!
 -[Marz-chan] Hiiii!!
@@ -10773,4 +10779,5 @@ C
 - [liyang (ddshxds-crypto)](https://github.com/ddshxds-crypto)
 - [Asowad](https://github.com/asowadnoor-cpu)
 - [Bhumika Goyal](https://github.com/bhumi12319) - My first open-source contribution!
-- [Shrinivas Dharmatti](https://github.com/Shrinivaas-Dharmati) - Contributing to open source for the first time....
+- [Rishit Kamboj](https://github.com/rishitkam) - Going to start open source contributions now
+- [Shrinivas Dharmatti](https://github.com/Shrinivaas-Dharmati) - Contributing to open source for the first time.
