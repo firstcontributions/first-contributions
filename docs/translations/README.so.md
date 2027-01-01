@@ -6,6 +6,8 @@
 
 Mashruucan ujeedadiisu waxey tahay in la fududeyo iyo in la hago kuwa bilawga ah si ay usameyan wax ku biirintooda kowaad "First contribution". Hadii aad raadinayso sida aad usameyn laheyd wax ku biirintaada kowaad, talaabooyinkan soo socda raac.
 
+_Haddii aadan ku raaxaysan isticmaalka command line-ka, [halkan waxaa ku yaal casharro isticmaalaya aalado GUI ah.](#casharrada-isticmaalka-aalado-kale)_
+
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/fork.png" alt="Sawir muujinaya badhanka fork ee kaydkan " />
 
@@ -20,7 +22,7 @@ Tani waxay ciwaankaga kudhax abuuri doontaa koobiga kaydkan
 
 <img align="right" width="300" src="https://firstcontributions.github.io/assets/Readme/clone.png" alt="Sawir muujinaya sida loo soo dejiyo kaydkan adiga oo clone ka samaynaya" />
 
-Hadda ku koobbi kaydkan kombiyuutarkaaga.Tag Akoonkaaga GitHub, Waxaad furtaa kaydki aad Kala qeybisay, Waxaad gujisa badhanka ku qoran "Code" ka dibna taabo koobiga sumadda sabuuradda.
+Hadda ku koobbi kaydkan kombiyuutarkaaga. Tag akoonkaaga GitHub, waxaad furtaa kaydkii aad kala qeybisay, waxaad gujisaa badhanka ku qoran "Code", ka dibna taabo tabka "SSH", ka dibna guji sumadda koobiga url-ka ee sabuuradda.
 
 Waxaad furta "Teminal" ka kadib waxad ku qorta amarada git-ka soo socda:
 
@@ -35,7 +37,7 @@ Iyadoo "url-ka aad hadda soo koobbiyeysay"  (oo aan lahayn calaamadaha xigashada
 Tusaale:
 
 ```
-git clone https://github.com/magaca-isticmalaha/first-contributions.git
+git clone git@github.com:magaca-isticmalaha/first-contributions.git
 ```
 
 Halka `magaca-isticmalaha` uu yahay magacaaga aad ku isticmasho Github.Halkan waxa aad kombayutarkaaga ku koobiyaynaysaa waxa ku jira kaydka wax ku biirinta koowaad ee GitHub.
@@ -48,17 +50,22 @@ Haddii aadan weli ku jirin galka (folder), u gudub halka uu kaaga yaalo galka ko
 cd first-contributions
 ```
 
-Abuur laan cusub adigoo isticmaalaya amarka `git checkout`:
+Abuur laan cusub adigoo isticmaalaya amarka `git switch`:
 
 ```
-git checkout -b <magacaada-cusub-ee-laanta>
+git switch -c <magacaada-cusub-ee-laanta>
 ```
 
 Tusaale:
 
 ```
-git checkout -b kudar-nur-farah-omar
+git switch -c kudar-nur-farah-omar
 ```
+
+<details>
+<summary> <strong>Haddii aad qalad aragto markaad isticmaalayso git switch, guji halkan:</strong> </summary> Haddii fariinta qaladku tahay "Git: `switch` is not a git command. See `git –help`", waxay u badan tahay inaad isticmaalayso nooc hore oo git ah. Xaaladdaas, isku day inaad isticmaasho `git checkout` beddelkeeda: `git checkout -b <magacaada-cusub-ee-laanta>`
+
+</details>
 
 Waajib ma ahan inaad ku darto ereyga `kudar` magaca laanta, laakin waxey uyeleysa micno maadama laantaan loo sameeyay in aad magacaada ku darto listiga wax kubiiriyasha.
 
@@ -120,6 +127,8 @@ Adigoo `magaca-laantaada` ku badalaya magaca laanta aad hore u abuurtay.
   fatal: Authentication failed for 'https://github.com/&lt;your-username&gt;/first-contributions.git/'</pre>
   Tag [casharrada GitHub](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) ee ku saabsan abuuritaanka iyo habaynta furaha SSH ee akoonkaaga
 
+  Sidoo kale, waxaa laga yaabaa inaad rabto inaad socodsiiso 'git remote -v' si aad u hubiso cinwaankaaga fog (remote). Haddii uu u eg yahay sidan: `origin https://github.com/magaca-isticmalaha/kaydkaaga.git (fetch)` / `(push)` — ku beddel adigoo isticmaalaya amarkan: `git remote set-url origin git@github.com:magaca-isticmalaha/kaydkaaga.git`. Haddii kale weli waxaa lagu weydiin doonaa magaca isticmaalaha iyo erayga sirta ah, waxaadna heli doontaa qaladka xaqiijinta.
+
 </details>
 
 ## Soo gudbi isbeddelladaada si dib loogu eego
@@ -144,10 +153,10 @@ Haddii aad rabto tababar dheeraad ah, eeg [code contributions](https://github.co
 
 Hadda aan kuu bilowno ka qayb qaadashada mashaariicda kale. Waxaan soo diyaarinay liis mashruucyo ah oo leh qaladaad sahlan oo aad ku bilaabi karto. Fiiri [liiska mashaariicda ku jira abka shabakada](https://firstcontributions.github.io/#project-list).
 
-### [Waxyaabo dheeraad ah](additional-material/git_workflow_scenarios/additional-material.md)
+### [Waxyaabo dheeraad ah](../additional-material/git_workflow_scenarios/additional-material.md)
 
 ## Casharrada Isticmaalka Aalado Kale
 
-| <a href="gui-tool-tutorials/github-desktop-tutorial.md"><img alt="GitHub Desktop" src="https://desktop.github.com/images/desktop-icon.svg" width="100"></a> | <a href="gui-tool-tutorials/github-windows-vs2017-tutorial.md"><img alt="Visual Studio 2017" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Visual_Studio_2017_Logo.svg" width="100"></a> | <a href="gui-tool-tutorials/gitkraken-tutorial.md"><img alt="GitKraken" src="https://firstcontributions.github.io/assets/gui-tool-tutorials/gitkraken-tutorial/gk-icon.png" width="100"></a> | <a href="gui-tool-tutorials/github-windows-vs-code-tutorial.md"><img alt="VS Code" src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Visual_Studio_Code_1.35_icon.png" width=100></a> | <a href="gui-tool-tutorials/sourcetree-macos-tutorial.md"><img alt="Sourcetree App" src="https://wac-cdn.atlassian.com/dam/jcr:81b15cde-be2e-4f4a-8af7-9436f4a1b431/Sourcetree-icon-blue.svg" width=100></a> | <a href="gui-tool-tutorials/github-windows-intellij-tutorial.md"><img alt="IntelliJ IDEA" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/512px-IntelliJ_IDEA_Icon.svg.png" width=100></a> |
+| <a href="../gui-tool-tutorials/github-desktop-tutorial.md"><img alt="GitHub Desktop" src="https://desktop.github.com/images/desktop-icon.svg" width="100"></a> | <a href="../gui-tool-tutorials/github-windows-vs2017-tutorial.md"><img alt="Visual Studio 2017" src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Visual_Studio_2017_Logo.svg" width="100"></a> | <a href="../gui-tool-tutorials/gitkraken-tutorial.md"><img alt="GitKraken" src="https://firstcontributions.github.io/assets/gui-tool-tutorials/gitkraken-tutorial/gk-icon.png" width="100"></a> | <a href="../gui-tool-tutorials/github-windows-vs-code-tutorial.md"><img alt="VS Code" src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Visual_Studio_Code_1.35_icon.png" width=100></a> | <a href="../gui-tool-tutorials/sourcetree-macos-tutorial.md"><img alt="Sourcetree App" src="https://wac-cdn.atlassian.com/dam/jcr:81b15cde-be2e-4f4a-8af7-9436f4a1b431/Sourcetree-icon-blue.svg" width=100></a> | <a href="../gui-tool-tutorials/github-windows-intellij-tutorial.md"><img alt="IntelliJ IDEA" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/IntelliJ_IDEA_Icon.svg/512px-IntelliJ_IDEA_Icon.svg.png" width=100></a> |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [GitHub Desktop](gui-tool-tutorials/github-desktop-tutorial.md)                                                                                             | [Visual Studio 2017](gui-tool-tutorials/github-windows-vs2017-tutorial.md)                                                                                                                          | [GitKraken](gui-tool-tutorials/gitkraken-tutorial.md)                                                                                                                                        | [Visual Studio Code](gui-tool-tutorials/github-windows-vs-code-tutorial.md)                                                                                                                  | [Atlassian Sourcetree](gui-tool-tutorials/sourcetree-macos-tutorial.md)                                                                                                                                      | [IntelliJ IDEA](gui-tool-tutorials/github-windows-intellij-tutorial.md)                                                                                                                                                          |
+| [GitHub Desktop](../gui-tool-tutorials/github-desktop-tutorial.md)                                                                                             | [Visual Studio 2017](../gui-tool-tutorials/github-windows-vs2017-tutorial.md)                                                                                                                          | [GitKraken](../gui-tool-tutorials/gitkraken-tutorial.md)                                                                                                                                        | [Visual Studio Code](../gui-tool-tutorials/github-windows-vs-code-tutorial.md)                                                                                                                  | [Atlassian Sourcetree](../gui-tool-tutorials/sourcetree-macos-tutorial.md)                                                                                                                                      | [IntelliJ IDEA](../gui-tool-tutorials/github-windows-intellij-tutorial.md)                                                                                                                                                          |
