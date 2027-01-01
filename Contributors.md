@@ -1459,6 +1459,7 @@ Arise
 -[chandu](https://github.com/chanduanga/first-contributions.git) my first code....
 -[Sachin](https://github.com/sachingupta20097-cloud/)my first git !
 - [Stefan Petrovici](https://github.com/petrovicistefan)
+-[Ajay Pradeep](https://github.com/spajaypradeep)My first contribution, I hope this will be the beginning of my awesome carrier
 - [Akeo](https://github.com/Maced78)
 -[Artharta19](https://github.com/Artharta19) My first contribution, I hope this will be the beginning of my awesome carrier
 -[Manjusha](https://github.com/manjushapirati030) my first contribution
