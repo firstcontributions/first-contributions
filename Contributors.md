@@ -390,6 +390,7 @@ open-source contribution on github, more to come
 - [Rakshanda Noor](https://github.com/rakshanda33) - My first open source contribution! 🙌
 - [Nagam Sai Pavan Kumar] - Hello All
 - [Karen Brown] - Added my comments
+- [Kosi Onyia](https://github.com/kosionyia) - Helo guyssss, first open source and this is fun i must say.
 - [Vivek Pethkar](https://github.com/vivekpethkar19) - Hello, this is my first open-source contribution!
 Yo, I'm Samriddhya and this is my first open-source contribution!!
 - [ANILanil1234](https://github.com/ANILanil1234) - My first open-source contribution!
