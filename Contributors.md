@@ -790,6 +790,7 @@ kyle-xa
 - [qouwe](https://github.com/qouwe) - First open-source contribution
 - [AyushKumar](Hey it's my open source contribution trial)
 - [bethhaysom]
+- [Manish Mandrai](https://github.com/ManishMandrai) - My first open source contribution
 - [aevon](https://github.com/aaevonn) - Aight, time to make the next iPhone!
 - [Idhanth Karthik](https://github.com/idhanth17) - My first open source contribution! Cheers!
 - [matiasad] (https://github.com/matiasad) - My first openSource contribution. 
