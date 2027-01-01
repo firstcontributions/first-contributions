@@ -1,5 +1,6 @@
-abduly
 Hello Everyone
+- [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
+abduly
 - [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
 - [Prruthvi] (https://github.com/Pruthvi-YSET/first-contributions.git)
   "**Taking my first step into open source! Explore my first contributions here."** 🌱
@@ -7,7 +8,6 @@ Hello Everyone
 - [![GitHub](https://img.shields.io/badge/VedantTiwari23-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VedantTiwari23)
   **Vedant Tiwari: my first step into open source!** 🌱
   [**My First Contribution**](https://github.com/VedantTiwari23/first-contributions/tree/main)
-- [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
 - [Paras Suryavanshi](https://github.com/Paras-Suryavanshi)
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
