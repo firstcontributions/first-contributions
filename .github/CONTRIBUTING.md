@@ -23,3 +23,4 @@ It's best to use them as a tool for learning and not to do your work for you.
 2. Take a look at our design decisions before suggesting changes https://github.com/firstcontributions/first-contributions/issues/35892.
 3. Create new branches for different changes. Check out the main branch and create new branches from there
 4. Keep pull requests small. A pull request that has one file change is way easier to review than 20 files.
+5. don't just randomly change anything!!
