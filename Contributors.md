@@ -998,6 +998,9 @@ https://github.com/mzubairmashal/first-contributions/blob/main/Contributors.md
   exeeeee748-ctrl
 - [Gowri](https://github.com/Gowry11) -  my first step towards the world of open source
 - [Abhiram Kosuru](https://github.com/abhiram274) - be kind, curious, explore.
+<<<<<<< HEAD
+- [KRISHNAVENI P](https://github.com/KRISHNAVENI-P-2006) - My first step towards contributions, kinda confused
+=======
 - [Tejas] - first contribution
 - [Aishwar Mishra](https://github.com/aishwar-mr)
 - [Muhammad Auf](https://github.com/Mfauf) - My first PR
@@ -1005,6 +1008,7 @@ https://github.com/mzubairmashal/first-contributions/blob/main/Contributors.md
 - [m3](https://github.com/focusedmuse) - First signed commit from fw13.
 - [Gustavo Fraga Apellaniz](https://github.com/GustavoApellaniz)
 - [Shivanshu Shukla](https://github.com/instodia)
+>>>>>>> c5f3e7dacaeca4587d6d79c7c82fbec8773d5ffe
 -  [Mehnaz Tabassum](https://github.com/mtabassum)
 -  [Naradhrishi Kumar]( https://github.com/Naradhrishi )
 -  [Zorochan](https://github.com/zorochanuwu) - WORLD HERE I COME TO CONQUER THE OPENSOURCE
