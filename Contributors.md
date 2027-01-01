@@ -8374,6 +8374,7 @@ Shreyansh
 - [JebastineE](https://github.com/JebastineE)
 - [Ishana Dajal] wassup
 - [Vithun T R](https://github.com/Vithun06)
+- [Mohamed Ali](https://github.com/mo7amed3ali)
 - [Muhammad Anas](https://github.com/codebyanas)
 - [Md Sultan Mahmud Munna](https://github.com/munnaa0)
 - [dilettanteee](https://github.com/briankunkoh)
