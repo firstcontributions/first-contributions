@@ -5000,6 +5000,7 @@ andrewcodess
 - [DonnieJ](https://github.com/jdmade)
 - [Markus Baumann](https://github.com/eybmits)
 - [Lennox Wambu](https://github.com/lennox909)
+- [Bharat Patidar](https://github.com/Bharat2514) - This is my first open source contribution.
 - [GMAPLE777](https://github.com/GMAPLE777)
 - [Petros] [just for fun hehe]
 - Aakash Gupta
