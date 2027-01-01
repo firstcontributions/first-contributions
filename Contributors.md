@@ -17,6 +17,7 @@ Hello Everyone
 [Keshav Raj] (https://github.com/keshavlks42-bit/first-contributions.git)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
 - [Yash Rajora](https://github.com/RajoraYash)
+- [Akshath Singh](https://github.com)
 - [Keval Vora](https://github.com/KevalVora09)
 - [Piyush Yadav](https://github.com/PiyushYadv)
 - [Ramamoorthy S](https://github.com/ramamoorthy07)
