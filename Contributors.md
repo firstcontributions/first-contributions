@@ -11,6 +11,7 @@ Hello Everyone
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
 - [Niharika Singh ]
+- [Sonal Bansal](https://github.com/sonalb050/first-contributions.git)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [violet0486](https://github.com/violet0486)
