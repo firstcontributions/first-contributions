@@ -10839,3 +10839,4 @@ C
 - [Anumeh Patil](https://github.com/QuantumRusk)
 - [Akshay Bhuvanagiri](https://github.com/akshayb9871-svg/first-contributions.git)
 - [Harsh Jha](https://github.com/HarshJha790)
+- [Aryan Jaiswal](https://github.com/AryanJaiswalDev)
