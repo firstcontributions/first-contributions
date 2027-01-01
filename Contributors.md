@@ -95,6 +95,7 @@ Hello Everyone
 - [Mojdeh Nasseri](https://github.com/moj8486-a11y)
 - [Devaprabha Anup](https://github.com/TECHLICHE)
 - [B00DT](https://github.com/B00DT)
+- [Prathamesh](https://github.com/Prathamesh148)
 - [Conor Byrne](https://github.com/conorbyrne-commits)
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
 - [Anindita Bhowmik](https://github.com/aninditabk)
