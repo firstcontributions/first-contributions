@@ -490,6 +490,7 @@ Hi this is Leuni here! my first ever contribution. Nervous AND excited! Work Har
 - [Sai Ganesh](https://github.com/gitdevelopers007) - Building, learning, and contributing to open source, one step at a time!
 Alliance Ngoy Muya
 - This will be my first open source contribution, such a great guide! YAAAAAAAAAAAAAAAAYYYYYYYYYYYYYYYYY!!!!!!!!!!!!l
+- [samdeveloper210-creator]
 - [Smriti Tamang ](https://github.com/Ismrititmg)-yayyy first contribution
 - [Álvaro Hernández](https://github.com/WeelJak)-first contribution, hooray!
 - [Anik Jana](https://github.com/anik-jana)
