@@ -24,7 +24,7 @@ Look for files listed under "Unmerged paths."
 
 Open each conflicted file in your preferred text editor. Git sets boundaries for conflicts using the following markers:
 
-```text
+```plaintext
 <<<<<<< HEAD
 Your changes
 =======
@@ -54,7 +54,7 @@ Once you've resolved the conflicts in a file, use:
 git add <filename>
 ```
 
-Repeat this for each conflicted file.
+**Repeat this for each conflicted file.**
 
 ### Step 5: Commit the Merge
 
@@ -64,11 +64,11 @@ After staging all resolved files, use:
 git commit -m "Resolved merge conflicts"
 ```
 
-This finalizes the merge process.
+🎉 This finalizes the merge process. 🎉
 
 ---
 
-# Additional Information
+# Additional information
 
 ## Tools to Assist in Conflict Resolution
 
@@ -78,7 +78,7 @@ This finalizes the merge process.
   git mergetool
   ```
 
-  Note: Ensure you have a merge tool installed (e.g., Meld, KDiff3, Beyond Compare).
+  > Note: Ensure you have a merge tool installed (e.g., Meld, KDiff3, Beyond Compare).
 
 - **Abort a Merge:** If you wish to cancel the merge process:
 
@@ -104,4 +104,6 @@ git checkout -b feature-branch
 
 - [GitHub: Resolving Merge Conflicts via Command Line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line)
 - [Atlassian: Git Merge Conflicts Tutorial](https://www.atlassian.com/git/tutorials/using-branches/merge-conflicts)
+- [FreeCodeCamp: Practical Guide to Merge Conflicts](https://www.freecodecamp.org/news/resolve-merge-conflicts-in-git-a-practical-guide/)
+
 By following this guide, you'll be well-equipped to handle merge conflicts confidently, ensuring a smoother contribution process to any open-source project!
