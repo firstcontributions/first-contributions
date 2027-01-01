@@ -3,6 +3,7 @@
 - [Aisha](https://github.com/adalviacd-pixel)
 - [M. Wahyu Dian Nesa](https://github.com/mobilewahyu85-dev)
 - [Shourya Rode](https://github.com/shouryamrode7-ship-it)
+- [Kagitha lohith ram gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
 - - [Pritam Panigrahi](https://github.com/smith026)
 - [Yash Gupta](https://github.com/AlgoArchitect3005) 
 - [moussa Karembe](https://github.com/mkare078)
