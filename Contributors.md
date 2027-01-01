@@ -1,6 +1,7 @@
 
 Hello Everyone
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
+- [Danish P](https://github.com/Danish1923)
 - [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
