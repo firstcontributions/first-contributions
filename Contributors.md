@@ -5397,6 +5397,7 @@ andrewcodess
 - [Larson](https://github.com/lixianphy)
 - [Laryssa](https://github.com/krystall8778)
 - [Lucas Trombini](https://github.com/Lucastrombini567)
+- [Mritunjay](https://github.com/mritunjaykumar-1011)
 - [Connor Sea](https://github.com/connortist) My first open-source contribution, made with Claude Code!
 - [Ravikant Pandit](https://github.com/codewithravikant) - Full-stack developer in Helsinki; first open source contribution via first-contributions
 - [Dev Singh](https://github.com/ds3898949-boop)
