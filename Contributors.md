@@ -1,4 +1,5 @@
 Hello Everyone
+- [Andrea De Vita](https://github.com/nakfiejai-create)
 - [Kirtan Kyada](https://github.com/Kirtan026)
 - [Divye Garg](https://github.com/atheismisthesaviour)
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
