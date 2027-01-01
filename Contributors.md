@@ -1,5 +1,9 @@
 
 Hello Everyone
+- [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
+  "**Taking my first step into open source! Explore my first contributions here."** 🌱
+[**First Source Contributions**](https://github.com/Shakthivelk24/first-contributions/tree/main)
+- [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
