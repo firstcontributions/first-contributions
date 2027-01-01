@@ -35,7 +35,7 @@ Hello Everyone
 - [Utkarsh keshari](https://github.com/utkarsh1906-keshari)
 - [![Mohamed Elgobari](https://img.shields.io/badge/Mohamed_Elgobari-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MohamedElgobari)
 - [Jeferson Lazari](https://github.com/jefersonlazari)
-
+- [Anish Gupta](https://github.com/anish7896)
 [Sudhanshu](https://github.com/developer0771)
 -fuyouxin1
 -[Vaibhav Tiwari](https://github.com/buildwith-vaibhav)
