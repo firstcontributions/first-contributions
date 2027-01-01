@@ -997,6 +997,7 @@ https://github.com/mzubairmashal/first-contributions/blob/main/Contributors.md
 - [Abhiram Kosuru](https://github.com/abhiram274) - be kind, curious, explore.
 - [Tejas] - first contribution
 - [Aishwar Mishra](https://github.com/aishwar-mr)
+- [Utkarsh Anand](https://github.com/reach-utkarsh) -  just getting started....!
 - [Muhammad Auf](https://github.com/Mfauf) - My first PR
 - [Mursal Hayat](https://github.com/mursalhayat1) - My first open-source contribution!
 - [m3](https://github.com/focusedmuse) - First signed commit from fw13.
