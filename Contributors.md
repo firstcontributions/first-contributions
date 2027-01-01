@@ -1790,6 +1790,7 @@ John Doe 2026
 - [Krishival](https://github.com/krishival09)
 - [fergomes76](https://github.com) - My first open source contribution!
 - [Mohitha G](https://github.com/Mohitha-Gm) - My first One! Gotta do more contibutions from now on.
+- [Pawan Pandey](https://github.com/0pawanpandey1) - My first open source contributions, will do more this year.
 - [saveitinstant.site] (YouTube Thumbnail Downloader)
 new change
 - [AymanGosh] (https://github.com/AymanGosh)
