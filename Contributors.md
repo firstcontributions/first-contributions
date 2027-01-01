@@ -2,6 +2,7 @@ Hello Everyone
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
 
 - [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
+- [Agrima jain](https://github.com/agrima0711)
 - [Prruthvi] (https://github.com/Pruthvi-YSET/first-contributions.git)
   "**Taking my first step into open source! Explore my first contributions here."** 🌱
 [**First Source Contributions**](https://github.com/Shakthivelk24/first-contributions/tree/main)
