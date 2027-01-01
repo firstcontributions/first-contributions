@@ -26,6 +26,7 @@ Hello Everyone
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
 - [Moksha](https://github.com/mokshalakkur24)
 - [Kresha Jain](https://github.com/KreshaJain)
+- [Labdhi Jain](https://github.com/Labdhi-j)
 - [Jason Lu](https://github.com/jason-luuuuu)
 - [Reviva-group](https://github.com/Reviva-group)
 - [wz1746](https://github.com/wz1746)
