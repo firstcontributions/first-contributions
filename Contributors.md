@@ -10837,3 +10837,4 @@ C
 - [Aditya Patil](https://github.com/AdityaPatil2727)
 - [Anumeh Patil](https://github.com/QuantumRusk)
 - [Akshay Bhuvanagiri](https://github.com/akshayb9871-svg/first-contributions.git)
+- [Harsh Jha](https://github.com/HarshJha790)
