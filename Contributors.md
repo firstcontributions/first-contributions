@@ -1,8 +1,7 @@
 Hello Everyone
 - [Kirtan Kyada](https://github.com/Kirtan026)
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
-
-- [Shivanand Varpe](https://github.com/Shivanand-Varpe)
+- 
 - [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
 - [Agrima jain](https://github.com/agrima0711)
 - [Prruthvi] (https://github.com/Pruthvi-YSET/first-contributions.git)
@@ -207,6 +206,7 @@ Hello Everyone
 - [Harsh Srivastava](https://github.com/harshgzp11)
 - [Chandrababu Namani](https://github.com/Chandrababu-Namani)
 - [Ayyappan](https://github.com/ayyappan1221)
+- [Shivanand Varpe]
 - [Geetansh Singh](https://github.com/venomstack14)
 - [Sriya A](https://github.com/whysriya0)
 - [Vandana Kumari](https://github.com/Vandana4346)
