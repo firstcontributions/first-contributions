@@ -1,11 +1,10 @@
 - Hello Everyone
--[Lohith Ram Gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
 - [Aisha](https://github.com/adalviacd-pixel)
 - [M. Wahyu Dian Nesa](https://github.com/mobilewahyu85-dev)
 - [Shourya Rode](https://github.com/shouryamrode7-ship-it)
-- [Kagitha lohith ram gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
 - - [Pritam Panigrahi](https://github.com/smith026)
 - [Yash Gupta](https://github.com/AlgoArchitect3005) 
+- [Kagitha lohith ram gowd](https://github.com/lohithramgowd-bit/first-contributions.git)
 - [moussa Karembe](https://github.com/mkare078)
 - [Krishna Jha](https://github.com/kosmoscpp) - This is not my first contribution, but if merged will be my first PR merged!
 - [Kritika Walia](https://github.com/kritikawalia10)
