@@ -303,7 +303,6 @@ source ...
 - [Karunya Jella] (https://github.com/Jkaru1108)
 - [Phanendra999](https://github.com/phanendra999)
 - [shaiksha810](https://github.com/shaiksha810)
-- [Mopons1](https://github.com/Mopons1)
 - [Chanel Benard](https://github.com/chanelbenard)
 - [Devansh Panwar](https://github.com/DevanshTECHAI) - My first open-source contribution!
 - [Devipriya](https://github.com/devipriyaa1037)
@@ -10856,3 +10855,4 @@ C
 - [![Minecraft](https://img.shields.io/badge/anshulchauhan--01-198754?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4IDgiPjxwYXRoIGZpbGw9IndoaXRlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDBoOHY4SDB6TTEgMmgydjJIMXpNNSAyaDJ2Mkg1ek0zIDRoMnYxaDF2M0g1VjdIM3YxSDJWNWgxeiIvPjwvc3ZnPg%3D%3D)](https://github.com/anshulchauhan-01)
 - [Abbsar Bhat](https://github.com/mhabsarbhat)
 - [Bilal Murtaza](https://github.com/bilalmurtaza-ops)
+- [Mopons1](https://github.com/Mopons1)
