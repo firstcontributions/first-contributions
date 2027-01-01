@@ -8,6 +8,7 @@ Hello Everyone
   [**My First Contribution**](https://github.com/VedantTiwari23/first-contributions/tree/main)
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
+- [Niharika Singh ]
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [Danish P](https://github.com/Danish1923)
