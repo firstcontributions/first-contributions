@@ -1,5 +1,6 @@
 
 Hello Everyone
+- [Argha Karmakar](https://github.com/arghak-one)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [Litheswar M](https://github.com/Litheswar)
@@ -14,7 +15,7 @@ Hello Everyone
 - [Yashika Arora](https://github.com/26code706)
 - [Kavya Arunkumar](https://github.com/kavyaarunkumar006-aru)
 - [heuristiCSdev](https://github.com/heuristiCSdev)
-[Keshav Raj] (https://github.com/keshavlks42-bit/first-contributions.git)
+- [Keshav Raj](https://github.com/keshavlks42-bit/first-contributions.git)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
 - [Yash Rajora](https://github.com/RajoraYash)
 - [Keval Vora](https://github.com/KevalVora09)
