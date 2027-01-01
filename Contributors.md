@@ -3868,6 +3868,7 @@ niceshowmini
 - [Muhammad Bilal Saeed](https://github.com/mbsaharan)
 - [CodeNecromancer](https://github.com/jdzjfdbq2k-tech)
 - [doorwell](https://github.com/doorwell)
+- [Kristians_Dudans]
 - [Milosz Kordzinski](https://github.com/milekv)
 - [Cong Vu Zuro Bui](https://github.com/zurozira)
 - [MohammadAli](https://github.com/Horneteater)
