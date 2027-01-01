@@ -8,6 +8,7 @@ Hello Everyone
   **Vedant Tiwari: my first step into open source!** 🌱
   [**My First Contribution**](https://github.com/VedantTiwari23/first-contributions/tree/main)
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
+- [kapilsingh09](https://github.com/kapilsingh09)
 - [Paras Suryavanshi](https://github.com/Paras-Suryavanshi)
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
