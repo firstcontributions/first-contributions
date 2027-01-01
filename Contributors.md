@@ -1,7 +1,7 @@
 Hello Everyone
 - [Kirtan Kyada](https://github.com/Kirtan026)
 - [Pruthvi Krishna N G](https://github.com/pruthvikrishnang)
-
+- [Deepanshu Pandey] (https://github.com/dpanshupandey-19/first-contributions.git)
 - [![GitHub](https://img.shields.io/badge/Shakthivelk24-198754?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shakthivelk24)
 - [Agrima jain](https://github.com/agrima0711)
 - [Prruthvi] (https://github.com/Pruthvi-YSET/first-contributions.git)
