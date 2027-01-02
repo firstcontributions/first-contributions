@@ -3,6 +3,7 @@
 - [Chundru Mohith Shashank](https://github.com/MohithShashankChundru-08)
 - [Rajvardhan Patil] (https://github.com/patilrajvardhan473-collab/first-contributions.git)
 - [oury bary](https://github.com/oury-git)
+- [Wang](https://github.com/Duskva)
 - [David Soto Lee](https://github.com/ten10-hybrid)
 - [Andrea De Vita](https://github.com/nakfiejai-create)
 - [Kirtan Kyada](https://github.com/Kirtan026)
