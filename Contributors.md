@@ -5454,6 +5454,7 @@ andrewcodess
 - [Khushi Singh](https://github.com/thekhushicode)
 - [Krish Jariwala](https://github.com/krishj17)
 - [kpstasikowska](https://github.com/kpstasikowska)
+- [Tatenda Manuel](https://github.com/manueltatenda2-ai)
 - [Nate Hu](https://github.com/nightflow2439)
 - [Afrizz](https://github.com/afrizz19)
 - [Krishan Malhotra](https://github.com/krishan2005op)
