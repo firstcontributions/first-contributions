@@ -4997,7 +4997,6 @@ ooo
 - [Dharshan Sai Kalavakunta](https://github.com/Dharshansai-k)
 - [Dharun R](https://github.com/dharun36)
 - [Joaquin Potocki](https://github.com/joaquinpotocki)
-- [Keapkernel](https://github.com/Keapkernel)
 - [Dhairya Kumar](https://github.com/dhairyakumar018)
 - [DhirajB05](https://github.com/DhirajB05)
 - [ZZ](https://github.com/zetabitx)
@@ -10872,3 +10871,4 @@ C
 - [Ethan](https://github.com/shaohengchao91-dotcom)
 - [brononian](https://github.com/brononian)
 - [Sunidhi MISHRA](https://github.com/SUNIDHIMISHRA-dev)
+- [Ariyarathna](https://github.com/cypherhorizon)
