@@ -164,6 +164,7 @@
 - [Nancy Kumari](https://github.com/Nancy727)
 - [vanshika sharma](https://github.com/vanshikahh24)
 - [Ansh Pandey] (https://github.com/ansh-pandey5/) - Hi, I am Ansh
+-[Osmar Gonzalez](https://github.com/manteco16)
 - [Visshaal Ramachandran](https://github.com/visshaalpvt)
 - [Akshaya] (https://github.com/Akshaya313)
 - [Ryan Beck] (https://github.com/beckrma)
