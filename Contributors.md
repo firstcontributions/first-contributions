@@ -1,3 +1,4 @@
+- [Adarsh Singh](https://github.com/adarshsingh2312)
 - [oury bary](https://github.com/oury-git)
 - [David Soto Lee](https://github.com/ten10-hybrid) 
 - [Andrea De Vita](https://github.com/nakfiejai-create)
@@ -319,6 +320,7 @@ source ...
 - [Adyan Yuwono](https://github.com/adyan-y)
 - [Cristina] - Hello!
   [BasilYassin] - Hello all!
+  [Induchoodan] - hella
 - [vastukala] - The world is not in you computers; it's  outside. go ou:t live it.
 - [Janavi Paranivel](https://github.com/janavipvel) - "Hardwork never betrays"
 - [Emila] (https://github.com)
@@ -1018,6 +1020,7 @@ https://github.com/mzubairmashal/first-contributions/blob/main/Contributors.md
 =======
 - [Tejas] - first contribution
 - [Aishwar Mishra](https://github.com/aishwar-mr)
+- [Utkarsh Anand](https://github.com/reach-utkarsh) -  just getting started....!
 - [Muhammad Auf](https://github.com/Mfauf) - My first PR
 - [Mursal Hayat](https://github.com/mursalhayat1) - My first open-source contribution!
 - [m3](https://github.com/focusedmuse) - First signed commit from fw13.
@@ -3281,6 +3284,7 @@ Ridwan Umar- [Nico]
 - [Azan khan](https://github.com/Azankham)
 - [Praveen Thanvi](https://github.com/pthanvi10)
 - [Yashraj Pal](https://github.com/yashraj013)
+- [Sri](https://github.com/ArunaSri29)
 - [Kundan Dhage](https://github.com/KundanDhage)
 - [River Karnas](https://github.com/riverkarnas)
 - [Praveen Bishnoi](https://github.com/parveen0029)
@@ -5436,6 +5440,7 @@ andrewcodess
 - [syncop3](https://github.com/syncop3)
 - [Kishan Pokar](https://github.com/Kishan-Pokar)
 - [Kevin Liao](https://github.com/kevintheliao)
+- [离暗](https://github.com/LJP3315)
 - [Kevin Nguyen](https://github.com/kevinNguyen101) They don't know I did my first contributions here
 - [Khushi Singh](https://github.com/thekhushicode)
 - [Krish Jariwala](https://github.com/krishj17)
@@ -10872,3 +10877,7 @@ C
 - [Ethan](https://github.com/shaohengchao91-dotcom)
 - [brononian](https://github.com/brononian)
 - [Sunidhi MISHRA](https://github.com/SUNIDHIMISHRA-dev)
+<<<<<<< HEAD
+=======
+- [Ariyarathna](https://github.com/cypherhorizon)
+>>>>>>> upstream/main
