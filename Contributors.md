@@ -885,6 +885,7 @@ kyle-xa
 - [Akash Yadav](https://github.com/akashyadav1284)-This is my first contribution with open source .
 - [Varshith Julakanti](https://github.com/Varshith0105) - This is my profile vist this!
 - [Bilel Bouzaiane](https://github.com/bilelbouz)
+- [Dev Sonawane](https://github.com/aiopswithdev) - I am in 3rd year of my UG programme. It's still not too late. My magic is never giving up!
 - [Andrew D'Amico](https://github.com/Rocket-Sandrew) - Here goes, my first open-source contribution!
 - [Kadri Abderazik](https://github.com/kadrirazik50-rgb) - Ma première contribution open source !
 - [Raunit Giri](https://github.com/rauni5) - First open source contribution.
