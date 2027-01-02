@@ -1,3 +1,4 @@
+- [oury bary](https://github.com/oury-git)
 - [David Soto Lee](https://github.com/ten10-hybrid) 
 - [Andrea De Vita](https://github.com/nakfiejai-create)
 - [Kirtan Kyada](https://github.com/Kirtan026)
