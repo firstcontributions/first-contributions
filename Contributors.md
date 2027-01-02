@@ -117,6 +117,7 @@
 - [Mohammed Rayyan](https://github.com/mohammedrayyandev)
 - [Anindita Bhowmik](https://github.com/aninditabk)
 - [Nishita](https://github.com/nishita211)
+- [Kartik Banswal](https://github.com/KarTik-772)
 - [Asmita Banerjee](https://github.com/Asmita-Banerjee)
 - [Koushik Paramanik](https://github.com/iamkskdev)
 - [Ujjwal Chauhan ](https://github.com/Ujjwal-Chauhan)
