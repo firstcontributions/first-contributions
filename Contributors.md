@@ -4935,6 +4935,7 @@ Florent
 - [Cang Li](https://github.com/s0raLin)
 - [CapyBaraTheKing](https://github.com/molangmalang) -[Mateo Cortina](https://github.com/fonta81/fonta81)
 - [Carburio](https://github.com/Carburio)
+- [Devapriya S](https://github.com/devapriyasuraj)
 - [Carter Lewis](https://github.com/carter-lewis)
 - [cbkkkkk](https://github.com/cbkkkkk)
 - [Celin Mampilly](https://github.com/celin-mampilly)
