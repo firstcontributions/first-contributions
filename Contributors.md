@@ -34,6 +34,7 @@
 - [Kresha Jain](https://github.com/KreshaJain)
 - [Labdhi Jain](https://github.com/Labdhi-j)
 - [Jason Lu](https://github.com/jason-luuuuu)
+- [Rushikesh Shirwalkar](https://github.com/Rushikesh54)
 - [Reviva-group](https://github.com/Reviva-group)
 - [wz1746](https://github.com/wz1746)
 - [Atharv Upadhyay](https://github.com/atharvio)
