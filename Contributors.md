@@ -49,6 +49,7 @@
 - [Keshav Raj](https://github.com/keshavlks42-bit/first-contributions.git)
 - [Anassaifi7845](https://github.com/Anassaifi7845) - My first open-source contribution!
 - [Sasmit Mishra](https://github.com/SusMyth)
+- [npc](https://github.com/npc-p)
 - [Yash Rajora](https://github.com/RajoraYash)
 - [Akshath Singh](https://github.com)
 - [varshni](https://github.com/varshnikannan-eng/first-contributions.git)
