@@ -25,6 +25,7 @@
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
 - [Niharika Singh ]
+- [Yogesh Sachdeva](https://github.com/theindianczar/first-contributions.git)
 - [Sonal Bansal](https://github.com/sonalb050/first-contributions.git)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
