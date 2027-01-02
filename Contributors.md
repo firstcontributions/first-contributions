@@ -56,6 +56,7 @@
 - [Leo Liu](https://github.com/leol93233-afk)
 - ThePaintedStork (https://github.com/Paintedstork28)
 - [Dhruv Mehta](https://github.com/dhruvmehta123)
+- [Ayush Chand](https://github.com/ayushchand2408)
 - [skatehy](https://github.com/skatehy)
 - [Tirtharaj Barma](https://github.com/TirtharajBarma)
 - [Mushaf Ali](https://github.com/mushafmirdev)
