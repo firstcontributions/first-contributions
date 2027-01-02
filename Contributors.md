@@ -33,6 +33,7 @@
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
 - [violet0486](https://github.com/violet0486)
 - [Danish P](https://github.com/Danish1923)
+- [Mandadi Satwika](https://github.com/Satwika-Mandadi)
 - [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
