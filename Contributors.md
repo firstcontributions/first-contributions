@@ -25,6 +25,7 @@
 - [Jeferson Lazari](https://github.com/jefersonlazari)
 - [Argha Karmakar](https://github.com/arghak-one)
 - [Niharika Singh ]
+- [Yogesh Sachdeva](https://github.com/theindianczar/first-contributions.git)
 - [Sonal Bansal](https://github.com/sonalb050/first-contributions.git)
 - [reheiscool1239-maker](https://github.com)
 - [Precious Nwadinobi](https://github.com/Precious-nwadinobi-damzzy)
@@ -9989,6 +9990,7 @@ Lakshay Kumar
  [varun vishwanath](https://github.com/varun178-ash) -My first open source contribution!
 - [TrpleD](https://github.com/TrpleD)
 - [jaiskavya1947-stack](https://github.com/jaiskavya1947-stack)
+- [Mukund Nigam](https://github.com/mukuuund) - My first contribution
 - [Kavya Jaiswal])(https://github.com/Sflores155) - This is for my assignment
 - [Rangesh Kumar])(https://github.com/babusaheb0001) - This is for my assignment
 - [Resshh](https://github.com/Ressh)
@@ -10885,3 +10887,4 @@ C
 - [Mohammad Afnan](https://github.com/afnan-42)
 - [Md Umar Zahid](https://github.com/zahidmdumar-design)
 - [Bhupesh](https://www.linkedin.com/in/bhupesh-011194316/)
+- [Pradeep](https://github.com/Pradeeeeeeeep)
