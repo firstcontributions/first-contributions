@@ -91,6 +91,7 @@
 - [Insha Misbah](https://github.com/insha-codes)
 - [raunak2007](https://github.com/raunak2007)
 - [Ramya Krishna Banka](https://github.com/ramyakrishna0426-max)
+- [Nihal Alapati](https://github.com/nihalalapaty-ops)
 - [Tanaka Hiroto](https://github.com/tanahiro-20)
 - [Mohan Rukshika](https://github.com/MohanRukshika)
 - [Mohamad Z](https://github.com/2mzya)
