@@ -1,3 +1,4 @@
+- [Diwakr Singh](https://github.com/thewalkersingh)
 - [Adarsh Singh](https://github.com/adarshsingh2312)
 - [Chundru Mohith Shashank](https://github.com/MohithShashankChundru-08)
 - [oury bary](https://github.com/oury-git)
