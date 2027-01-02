@@ -253,6 +253,7 @@ Heyy buddies ... This is my first ever contribution ... Lets root for better yya
 - [Pawel Myrta](https://github.com/pawelo339)
 - [Azar] (https://github.com/azar-byte)
 - [Naveed Abbasi](https://github.com/devnaveedabbasi)
+- [Bhargav](https://github.com/bhargavsai123)
 - [RAKHI](https://github.com/Rakhi)
 - [ADITYA SAINI](https://github.com/adityasaini-devx)
 - [Shubham Korgaonkar](https://github.com/DynamicShubham) -- Hi this is my first open 
